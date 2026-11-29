@@ -4,7 +4,103 @@ Public register of business audit reports selected for publication.
 
 ## Audit reports
 
-No reports have been published yet.
+### Annuaires
+
+- [Starter Story Business Directory](audit/annuaires/starter-story-business-directory.md)
+
+### Apprentissage parole voix
+
+- [Calculator and Math-Solver Apps Research Audit](audit/apprentissage-parole-voix/audit-calculator-math-solver-app-competitors.md)
+- [Recorded Course Distribution Marketplaces Research Audit](audit/apprentissage-parole-voix/audit-course-marketplace-competitors.md)
+- [English Accent and Pronunciation Improvement Apps Research Audit](audit/apprentissage-parole-voix/audit-english-accent-improvement-app-competitors.md)
+- [Homework-Help Apps Including Brainly Research Audit](audit/apprentissage-parole-voix/audit-homework-help-app-competitors.md)
+- [Foreign Language Learning Apps Research Audit](audit/apprentissage-parole-voix/audit-language-learning-app-competitors.md)
+- [Live Tutoring Marketplace Competitors Research Audit](audit/apprentissage-parole-voix/audit-live-tutoring-marketplace-competitors.md)
+- [Spoken Communication and Voice Improvement Research Audit](audit/apprentissage-parole-voix/audit-public-speaking-competitors.md)
+- [Sign-Language Learning App Competitors](audit/apprentissage-parole-voix/audit-sign-language-learning-app-competitors.md)
+- [Speech Therapy Research Audit](audit/apprentissage-parole-voix/audit-speech-therapy-competitors.md)
+- [Singing Training Research Audit](audit/apprentissage-parole-voix/audit-voice-training-competitors.md)
+
+### Batiment habitat logiciels metiers
+
+- [US Homeowner Project-Request Marketplace Research Audit](audit/batiment-habitat-logiciels-metiers/audit-us-home-project-request-marketplaces.md)
+- [US Locksmith Business Software Competitor Audit](audit/batiment-habitat-logiciels-metiers/audit-us-locksmith-software-competitors.md)
+- [US Window, Door and Renovation Business Models Research Audit](audit/batiment-habitat-logiciels-metiers/audit-us-window-door-renovation-business-models.md)
+- [US Window and Door Software Competitor Audit](audit/batiment-habitat-logiciels-metiers/audit-us-window-door-software-competitors.md)
+
+### Communication documents productivite
+
+- [Chatbot Competitor Research Audit](audit/communication-documents-productivite/audit-agentic-chatbot-competitors.md)
+- [Agentic Email Competitor Audit](audit/communication-documents-productivite/audit-agentic-email-competitors.md)
+- [Business Phone Lines Research Audit](audit/communication-documents-productivite/audit-business-phone-competitors.md)
+- [Document Request and Collection Competitor Research](audit/communication-documents-productivite/audit-document-collection-competitors.md)
+- [Compact Note-Recording Devices and Apps Research Audit](audit/communication-documents-productivite/audit-note-recording-devices-and-apps-competitors.md)
+- [Online Form Builder Competitor Research](audit/communication-documents-productivite/audit-online-form-builder-competitors.md)
+- [Mobile Document Scanner Research Audit](audit/communication-documents-productivite/audit-pdf-competitors.md)
+- [Mobile Physical Scanner Control App Research Audit](audit/communication-documents-productivite/audit-scanner-control-app-competitors.md)
+- [Second-Number Telephony Research Audit](audit/communication-documents-productivite/audit-second-number-competitors.md)
+- [Smartphone Virtual Keyboard Apps Research Audit](audit/communication-documents-productivite/audit-smartphone-virtual-keyboard-app-competitors.md)
+- [Spam Call Blocking Apps Research Audit](audit/communication-documents-productivite/audit-spam-call-blocking-app-competitors.md)
+- [Windows Voice-Dictation Apps Research Audit](audit/communication-documents-productivite/audit-windows-voice-dictation-app-competitors.md)
+
+### Image video creation visuelle
+
+- [AI-Native Visual Editors Research Audit](audit/image-video-creation-visuelle/audit-ai-native-visual-editors-competitors.md)
+- [Audit du découpage vidéo et du sous-titrage automatiques](audit/image-video-creation-visuelle/audit-automated-clipping-competitors.md)
+- [Instagram & TikTok Slideshow Generation Research Audit](audit/image-video-creation-visuelle/audit-automatic-slideshow-generation-competitors.md)
+- [Fun AI Photo Editing Mobile Apps Research Audit](audit/image-video-creation-visuelle/audit-fun-ai-photo-editing-competitors.md)
+- [Audit de la création et du montage vidéo grand public avec IA](audit/image-video-creation-visuelle/audit-fun-ai-video-creation-app-competitors.md)
+- [Mobile and Simple Web Image Editing Competitor Audit](audit/image-video-creation-visuelle/audit-image-editing-competitors.md)
+- [Mobile and Web Photo Enhancement Research Audit](audit/image-video-creation-visuelle/audit-professional-photo-enhancement-competitors.md)
+- [Professional Customer Preview Visualization Across Sectors Research Audit](audit/image-video-creation-visuelle/audit-professional-visualization-competitors.md)
+- [YouTube Thumbnail Creation Competitor Audit](audit/image-video-creation-visuelle/audit-youtube-thumbnail-competitors.md)
+
+### Marketing prospection services b2b
+
+- [AI Copyright Protection Agency Research Audit](audit/marketing-prospection-services-b2b/audit-ai-copyright-protection-agency-competitors.md)
+- [AI-Native SEO SaaS Research Audit](audit/marketing-prospection-services-b2b/audit-ai-native-seo-competitors.md)
+- [Appointment Setting Automation Research Audit](audit/marketing-prospection-services-b2b/audit-appointment-setting-automation-competitors.md)
+- [Barcode Competitor Research](audit/marketing-prospection-services-b2b/audit-barcode-competitors.md)
+- [Chrome AI Agent Extension Research Audit](audit/marketing-prospection-services-b2b/audit-chrome-ai-agent-extension-competitors.md)
+- [Chrome Prospecting Extension Research Audit](audit/marketing-prospection-services-b2b/audit-chrome-prospecting-extension-competitors.md)
+- [Customer Review Collection Research Audit](audit/marketing-prospection-services-b2b/audit-customer-review-collection-competitors.md)
+- [Social Publishing Market Research Audit](audit/marketing-prospection-services-b2b/audit-social-publishing-market.md)
+
+### Recherche technique
+
+- [Tiny Single-Voice TTS Training: Technical Research Audit](audit/recherche-technique/audit-tiny-single-voice-tts-training.md)
+
+### Sante sommeil alimentation habitudes
+
+- [Sleep Audio — Audit des applications et logiciels concurrents](audit/sante-sommeil-alimentation-habitudes/audit-bedtime-story-app-competitors.md)
+- [Meal-Photo Calorie and Macronutrient Estimation Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-calorie-tracking-competitors.md)
+- [Food Ingredient Scanner Apps — Superseded Scope](audit/sante-sommeil-alimentation-habitudes/audit-food-ingredient-scanner-app-competitors.md)
+- [Recipe Saving and Organization Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-recipe-saving-app-competitors.md)
+- [Screen Time Apps Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-screen-time-app-competitors.md)
+- [Sleep Tracking and Measurement Apps Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-sleep-app-competitors.md)
+
+### Utilitaires mobiles securite
+
+- [Family Location Sharing and Safety Apps Research Audit](audit/utilitaires-mobiles-securite/audit-family-location-safety-app-competitors.md)
+- [Hidden-Camera Detector Apps Research Audit](audit/utilitaires-mobiles-securite/audit-hidden-camera-detector-app-competitors.md)
+- [Sound-Based Phone Speaker Cleaning Research Audit](audit/utilitaires-mobiles-securite/audit-phone-cleaning-app-competitors.md)
+- [Replacement Remote Control Apps · Market Assessment](audit/utilitaires-mobiles-securite/audit-remote-control-app-competitors.md)
+- [Physical Phone-Port Cleaning and Water-Ejection Research Audit](audit/utilitaires-mobiles-securite/audit-speaker-cleaning-water-ejection-app-competitors.md)
+- [Top 200 Mobile Subscription Utility Apps Research Audit](audit/utilitaires-mobiles-securite/audit-top-200-mobile-subscription-apps.md)
+
+### Voyage mobilite assurances
+
+- [B2B Airport-Lounge Access Providers Research Audit](audit/voyage-mobilite-assurances/audit-airport-lounge-access-providers.md)
+- [Airport lounge consumer access and sales, including airport Fast Track niches Research Audit](audit/voyage-mobilite-assurances/audit-airport-lounge-access-sales-competitors.md)
+- [Coworking directories and related digital services Research Audit](audit/voyage-mobilite-assurances/audit-coworking-directory-competitors.md)
+- [B2B Travel eSIM Wholesale and API Providers Research Audit](audit/voyage-mobilite-assurances/audit-esim-wholesale-api-providers.md)
+- [Flight fare alerts and expressly requested adjacent flight services Research Audit](audit/voyage-mobilite-assurances/audit-flight-price-alert-competitors.md)
+- [Mobile Flight Tracking and Passenger Flight Assistants Research Audit](audit/voyage-mobilite-assurances/audit-flight-tracking-app-competitors.md)
+- [International Health Insurance Comparators Research Audit](audit/voyage-mobilite-assurances/audit-international-health-insurance-comparators.md)
+- [Onward-Ticket Services and Airline Reservation Holds Research Audit](audit/voyage-mobilite-assurances/audit-onward-ticket-reservation-competitors.md)
+- [B2B Travel Insurance Distribution APIs Research Audit](audit/voyage-mobilite-assurances/audit-travel-insurance-distribution-api-competitors.md)
+- [Post-booking Travel Refund and Savings Recovery Research Audit](audit/voyage-mobilite-assurances/audit-travel-refund-savings-recovery-competitors.md)
+- [Annuaire des compagnies aériennes : réservation en attente avant paiement](audit/voyage-mobilite-assurances/onward-ticket-airline-directory.md)
 
 ## Publishing
 
