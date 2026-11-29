@@ -114,7 +114,7 @@ Prices are USD monthly equivalents for the documented first paid offer. Annual c
 
 ## 4. Notes and limitations
 
-Detailed evidence follows the canonical research schema. The retained comparison contains 17 principal criteria and 782 individual assessments; 17 criteria have confirmed support among at least three generalists and appear above. Each retained offer has a concise, source-backed functional synthesis in SQL.
+The comparison covers 17 principal criteria and 782 individual assessments. All 17 displayed criteria have confirmed support among at least three generalists.
 
 Compatible historical research is preserved with its original dates and exact provenance, alongside the new checks of 31 October 2026. A removed incompatible browser-page representation does not erase the underlying traceable research action. Direct directory searches, native search fallbacks and page reads remain distinct. Technical failures, denied access, unavailable figures and unresolved identity or scope questions are recorded without claiming successful access or complete knowledge.
 

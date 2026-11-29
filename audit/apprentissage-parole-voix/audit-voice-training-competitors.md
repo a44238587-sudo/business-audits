@@ -66,7 +66,7 @@ Prices are USD monthly equivalents of the lowest recurring offers whose amount a
 
 ## 4. Notes and limitations
 
-Detailed evidence uses the unchanged canonical research schema: 15 tables, 137 columns and 10 views. Compatible earlier observations retain exact Git/source provenance and their actual dates; they are not presented as newly executed research. Shared observations can satisfy multiple requirements without becoming multiple real searches.
+Compatible earlier observations retain their original dates and are not presented as newly executed research. Shared observations can satisfy multiple requirements without counting as separate searches.
 
 - **Coverage:** 77 candidates considered, 18 retained; 22 excluded and 37 unresolved. All 23 feature definitions were researched; 23 have verified support in at least one retained product; 10 meet the three-generalist display threshold. Below-threshold and negative/unconfirmed findings remain in SQL.
 - **Financial limits:** all 26 exact profiles for identified, confirmed mobile stores were read with Worldwide visible. Voice Alchemy's exact mobile IDs remain unverified. Sensor Tower's $30K iOS estimate for Sing Sharp and $6K Android estimate for Estill Exercises are rounded. GetLatka's Singing Carrots $105.6K annual company revenue refers to March 2024, not ARR; it and the older founder/company figures are excluded from the current comparison. Riyaz company revenue is not allocated to its app.

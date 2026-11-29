@@ -104,8 +104,6 @@ Family subscriptions and individual plans are not interchangeable. Verizon’s a
 
 ## 4. Notes and limitations
 
-Detailed evidence follows the canonical research schema. Detailed functional syntheses, billing terms, owner relationships, sources, dates, ratings and source limitations remain in SQL; the report does not duplicate them.
-
 **Coverage.** 50 retained products: 26 generalists and 24 niches; 750 feature evaluations and 50 functional-synthesis records. All 15 principal criteria were researched and have support from at least one product; 13 qualify for the matrix. Missed check-in escalation and professional response remain below the three-generalist threshold and stay in SQL. Geo Family — Makank has a blocked synthesis and unconfirmed feature cells, not verified absence. Pending discovery leads are not silently excluded.
 
 **Revenue and price scope.** Life360 reported $111.1 million in core app subscription revenue for April–June 2026; this quarterly figure is not MRR and is not divided into a monthly ranking. Its $9.99 Silver offer is a verified US monthly tariff, not a confirmed lowest annualized price.

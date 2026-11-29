@@ -55,8 +55,6 @@ Only capabilities supported by at least three generalists appear. Support may re
 
 ## 4. Notes and limitations
 
-Detailed evidence and canonical SQL. Sources, exact searches, identity decisions, prices, dates, feature restrictions, review controls and unavailable checks are recorded there.
-
 ### Requested reference: Olive Food Scanner
 
 The requested [Olive](https://olivefoodscanner.com/) is [Julio Pliego's Apple app 6752362475](https://apps.apple.com/gb/app/olive-food-scanner/id6752362475). Its advertised workflow covers barcode lookup, ingredient flags, a food score and suggested alternatives. The US listing offers one free scan daily and $24.99/year ($2.08/month), $9.99/month or $4.99/week; the weekly plan advertises a three-day trial and automatic renewal. The US score observed is App Store: 4.7/5 from 84 ratings; the UK observation is 4.5/5 from 33. No matching Android identity or admissible revenue was verified. Julio Pliego is the verified publisher, without a separately verified founder role.

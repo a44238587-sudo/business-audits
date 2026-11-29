@@ -52,7 +52,7 @@ US-facing software primarily built for window/door dealers, sellers and installe
 
 ## 4. Notes and limitations
 
-Detailed evidence uses the unchanged canonical schema: 324 research contexts, 272 contextual page results, 13 principal criteria, 195 assessed retained-product/criterion pairs and 15 sourced syntheses. 13 criteria are supported by at least one retained product; 11 meet the three-generalist display threshold. Compatible earlier facts retain their exact Git provenance. 11 candidates are excluded and 12 remain pending; these are not unresearched placeholders.
+The review logged 324 research contexts and 272 page results. It covers 13 principal criteria, 195 product–criterion assessments and 15 product summaries. All 13 criteria have support from at least one retained product; 11 meet the display threshold of three generalists. Eleven candidates were excluded and 12 remain pending.
 
 - **Prices and scope:** WindSketch’s $63.33/month is $760/year ÷ 12; monthly billing is $79, with Enterprise/add-on restrictions. PATH includes six users/one location; setup costs $995–2,995. WindowEdge’s $99 location plan excludes separately priced Quoting, Projects and Canvassing; setup/usage terms apply. DoorWin is $49.90 once, not a subscription. Measure’s $16.99 iOS purchase lacks a verified official billing duration. Feature checks describe advertised support, not independent tests or cheapest-plan entitlement.
 - **¹ Store revenue:** eleven exact Sensor Tower profiles show Worldwide, “Last Month”, **< $5k per store**. No calendar month is exposed. Bounds are neither point estimates nor MRR and are not summed. Free companion-app revenue does not measure the related SaaS business.
