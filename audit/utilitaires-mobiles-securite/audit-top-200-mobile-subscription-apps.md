@@ -416,9 +416,9 @@ Only features with verified documentary support from at least three of the **178
 | [Speak English with Loora AI](https://www.loora.ai) | Observed $5.00/month<br>annual billing<br>Previously sourced subscription · current eligibility unverified<br>minimum / eligibility unverified | [> $5M · 2025](https://appmagic.rocks/top-charts/apps?aggregation=year&date=2025-01-01&tag=9,35)<br>Worldwide · All Stores<br>mixed store/IAP lower bound | Roy Mor<br>Yonti Levin | App Store: 4.9/5<br>Google Play: 4.9/5 | am-com-loora-app |
 | Visify: AI Photo Generator | First-tier minimum not established<br>First tier minimum not established · priced recurring SKUs observed<br>secondary catalogue | [> $5M · 2025](https://appmagic.rocks/top-charts/apps?aggregation=year&date=2025-01-01&tag=9,31)<br>Worldwide · All Stores<br>mixed store/IAP lower bound | Yaroslav Morozov | App Store: 4.7/5 | am-6472172759 |
 
-## 4. Evidence
+## 4. Notes and limitations
 
-Detailed canonical SQL evidence. Candidate IDs in the comparison link to their exact SQL record. The SQL retains primary URLs, actual queries and dates, original financial labels, complete feature evidence, exclusions, latest fetch outcomes and unresolved checks.
+Candidate IDs in the comparison link to their exact SQL record. The SQL retains primary URLs, actual queries and dates, original financial labels, complete feature evidence, exclusions, latest fetch outcomes and unresolved checks.
 
 ### Selection and source coverage
 

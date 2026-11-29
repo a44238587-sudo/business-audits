@@ -11,15 +11,15 @@ Les prix USD mensuels correspondent aux durées publiquement établies, parfois 
 
 ## 1. Generalists
 
-| Produit<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> | Preuves<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Sleepiest](https://www.sleepiest.com/) | $4.17/mois | iOS: $100K recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Hayden Bailey, Adam Green, Michael Kirby | App Store: 4.6/5 | Preuves détaillées (privées) |
-| [Slumber](https://slumberstudios.com/slumber/) | $9.99/mois | iOS: $40K recettes de store estimées<br>Android: $6K recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Michael Brandon, Huxley Seidman | App Store: 4.7/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [BetterSleep](https://www.bettersleep.com/) | Non communiqué | Non communiqué | Philippe Lapierre, Simon Alex Bérubé | App Store: 4.7/5<br>Google Play: 4.3/5<br>Trustpilot: 3.1/5 | Preuves détaillées (privées) |
-| [Dark Noise](https://darknoise.app/) | $1.67/mois | Non communiqué | Charlie Chapman | App Store: 4.8/5 | Preuves détaillées (privées) |
-| [myNoise](https://mynoise.net/) | — | Non communiqué | Stéphane Pigeon | App Store: 4.7/5<br>Google Play: 4.6/5<br>Trustpilot: 3.8/5 | Preuves détaillées (privées) |
-| [Noisli](https://www.noisli.com/) | $10.00/mois | Non communiqué | Stefano Merlo, Sabine Staggl | App Store: 4.2/5 | Preuves détaillées (privées) |
-| [Rain Rain](https://www.rainrainapp.com/) | $2.50/mois | Non communiqué | Tim Gostony | App Store: 4.8/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
+| Produit<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Sleepiest](https://www.sleepiest.com/) | $4.17/mois | iOS: $100K recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Hayden Bailey, Adam Green, Michael Kirby | App Store: 4.6/5 |
+| [Slumber](https://slumberstudios.com/slumber/) | $9.99/mois | iOS: $40K recettes de store estimées<br>Android: $6K recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Michael Brandon, Huxley Seidman | App Store: 4.7/5<br>Google Play: 4.6/5 |
+| [BetterSleep](https://www.bettersleep.com/) | Non communiqué | Non communiqué | Philippe Lapierre, Simon Alex Bérubé | App Store: 4.7/5<br>Google Play: 4.3/5<br>Trustpilot: 3.1/5 |
+| [Dark Noise](https://darknoise.app/) | $1.67/mois | Non communiqué | Charlie Chapman | App Store: 4.8/5 |
+| [myNoise](https://mynoise.net/) | — | Non communiqué | Stéphane Pigeon | App Store: 4.7/5<br>Google Play: 4.6/5<br>Trustpilot: 3.8/5 |
+| [Noisli](https://www.noisli.com/) | $10.00/mois | Non communiqué | Stefano Merlo, Sabine Staggl | App Store: 4.2/5 |
+| [Rain Rain](https://www.rainrainapp.com/) | $2.50/mois | Non communiqué | Tim Gostony | App Store: 4.8/5<br>Google Play: 4.7/5 |
 
 ### 1.1. Features
 
@@ -37,29 +37,27 @@ Les prix USD mensuels correspondent aux durées publiquement établies, parfois 
 
 ## 2. Niches
 
-| Produit<br> | Niche<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> | Preuves<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Readmio](https://www.readmio.com/) | Lecture familiale sonorisée | $3.33/mois | iOS: $200K recettes de store estimées<br>Android: $100K recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Jozef Šimko, Ilya Novodvorskiy, Radoslav Rajčan, Erik Nota | App Store: 4.9/5<br>Google Play: 5/5 | Preuves détaillées (privées) |
-| [Little Stories](https://diveomedia.com/) | Récits personnalisés enfants | $4.99/mois | iOS: $70K recettes de store estimées<br>Android: $8K recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Non vérifiés | App Store: 4.7/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Alma Studio](https://www.almastudio.com/en) | Audio enfants, écran éteint | $5.00/mois | iOS: $50K recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Non vérifiés | App Store: 4.6/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Goldminds](https://getgoldminds.com/) | Récits et détente enfants | $3.33/mois | iOS: $20K recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Cynthia Arscott | App Store: 4.8/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Storyboat](https://storyboat.app/) | Histoires illustrées narrées | $2.50/mois | iOS: < $5,000 recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Non vérifiés | App Store: 5/5<br>Google Play: 5/5 | Preuves détaillées (privées) |
-| [Tap to Sleep](https://www.bedtimestoryco.com/interactive-app) | Histoires interactives 2–5 ans | $1.25/mois | iOS: < $5,000 recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Mark, Gemma (noms de famille non établis) | App Store: 4.3/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Lull](https://lullstories.com/) | Récits documentaires adultes | Non communiqué | iOS: < $5,000 recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Wayne Zhao | Aucune note attribuable | Preuves détaillées (privées) |
-| [Portal](https://portal.app/) | Ambiances naturelles spatialisées | $2.50/mois | Non communiqué | Non vérifiés | App Store: 4.8/5 | Preuves détaillées (privées) |
-| [Pzizz](https://pzizz.com/) | Séances sommeil / sieste | Dollar ISO non confirmé¹ | Non communiqué | Non vérifiés | App Store: 4.8/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [Sleep Aid Fan - White Noise](https://apps.apple.com/us/app/sleep-aid-fan-white-noise/id1125321779) | Bruit de ventilateur — App Magna LLC | Non communiqué | Non communiqué | Non vérifiés | App Store: 4.8/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
+| Produit<br> | Niche<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Readmio](https://www.readmio.com/) | Lecture familiale sonorisée | $3.33/mois | iOS: $200K recettes de store estimées<br>Android: $100K recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Jozef Šimko, Ilya Novodvorskiy, Radoslav Rajčan, Erik Nota | App Store: 4.9/5<br>Google Play: 5/5 |
+| [Little Stories](https://diveomedia.com/) | Récits personnalisés enfants | $4.99/mois | iOS: $70K recettes de store estimées<br>Android: $8K recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Non vérifiés | App Store: 4.7/5<br>Google Play: 4.5/5 |
+| [Alma Studio](https://www.almastudio.com/en) | Audio enfants, écran éteint | $5.00/mois | iOS: $50K recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Non vérifiés | App Store: 4.6/5<br>Google Play: 4.2/5 |
+| [Goldminds](https://getgoldminds.com/) | Récits et détente enfants | $3.33/mois | iOS: $20K recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Cynthia Arscott | App Store: 4.8/5<br>Google Play: 4.5/5 |
+| [Storyboat](https://storyboat.app/) | Histoires illustrées narrées | $2.50/mois | iOS: < $5,000 recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Non vérifiés | App Store: 5/5<br>Google Play: 5/5 |
+| [Tap to Sleep](https://www.bedtimestoryco.com/interactive-app) | Histoires interactives 2–5 ans | $1.25/mois | iOS: < $5,000 recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Mark, Gemma (noms de famille non établis) | App Store: 4.3/5<br>Google Play: 4.2/5 |
+| [Lull](https://lullstories.com/) | Récits documentaires adultes | Non communiqué | iOS: < $5,000 recettes de store estimées<br>Android: < $5,000 recettes de store estimées<br>Worldwide · Last Month<br>Relevé historique, 10–11/10/2026 | Wayne Zhao | Aucune note attribuable |
+| [Portal](https://portal.app/) | Ambiances naturelles spatialisées | $2.50/mois | Non communiqué | Non vérifiés | App Store: 4.8/5 |
+| [Pzizz](https://pzizz.com/) | Séances sommeil / sieste | Dollar ISO non confirmé¹ | Non communiqué | Non vérifiés | App Store: 4.8/5<br>Google Play: 4.4/5 |
+| [Sleep Aid Fan - White Noise](https://apps.apple.com/us/app/sleep-aid-fan-white-noise/id1125321779) | Bruit de ventilateur — App Magna LLC | Non communiqué | Non communiqué | Non vérifiés | App Store: 4.8/5<br>Google Play: 4.6/5 |
 
 ## 3. AI-Native
 
-| Produit<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> | Preuves<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Dreamtime](https://trydreamtime.com/) | $9.25/mois | iOS: < $5,000 recettes de store estimées · Worldwide · Last Month<br>Android: non communiqué (profil non résolu)<br>Relevé historique, 10–11/10/2026 | Non vérifiés | Aucune note attribuable | Preuves détaillées (privées) |
-| [Endel](https://endel.io/) | $2.92/mois | Non communiqué en USD¹ | Oleg Stavitsky, Dmitry Evgrafov, Protey Temen, Kirill Bulatsev, Dmitry Bezugly, Philip Petrenko | App Store: 4.6/5<br>Google Play: 4.6/5<br>Trustpilot: 2.2/5<br>G2: 4.2/5 | Preuves détaillées (privées) |
+| Produit<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Dreamtime](https://trydreamtime.com/) | $9.25/mois | iOS: < $5,000 recettes de store estimées · Worldwide · Last Month<br>Android: non communiqué (profil non résolu)<br>Relevé historique, 10–11/10/2026 | Non vérifiés | Aucune note attribuable |
+| [Endel](https://endel.io/) | $2.92/mois | Non communiqué en USD¹ | Oleg Stavitsky, Dmitry Evgrafov, Protey Temen, Kirill Bulatsev, Dmitry Bezugly, Philip Petrenko | App Store: 4.6/5<br>Google Play: 4.6/5<br>Trustpilot: 2.2/5<br>G2: 4.2/5 |
 
-## 4. Evidence
-
-Preuves détaillées et schéma canonique.
+## 4. Notes and limitations
 
 - **Sleep Aid Fan – White Noise / App Magna LLC est retenu.** Capture Appkittie : $321K/mois estimés, période/devise ISO/géographie non établies ; non-MRR, non comparable. Achats $0.99/$1.99 sans cadence vérifiée.
 - **¹ Devises et finances :** Pzizz affiche $49.99/an sans code ISO établi ; aucune conversion USD n’est inventée. GetLatka estime pour Endel un revenu annuel d’entreprise de $15.8M, référence juillet 2025, sans exercice fiscal ni devise ISO confirmés : ce n’est pas de l’ARR. Les chiffres de société, estimations contradictoires, périodes inconnues et achats uniques restent dans le SQL, sans moyenne artificielle.

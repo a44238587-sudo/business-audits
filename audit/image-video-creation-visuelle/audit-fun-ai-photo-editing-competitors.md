@@ -9,20 +9,20 @@ Portrait effects and cartoon styles dominate the specialist group; broader edito
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [FaceApp](https://www.faceapp.com/) | Unverified | Undisclosed | Yaroslav Goncharov | App Store: 4.7/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [FaceLab](https://lyrebirdstudio.net/apps/facelab) | $5.83/month | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | App Store: 4.6/5<br>Google Play: 3.8/5 | Preuves détaillées (privées) |
-| [FacePlay](https://play.google.com/store/apps/details?hl=en-US&id=com.ai.face.play) | $15.56/month<br>(historical: 9 October 2026) | Undisclosed | Unverified | App Store: 4.5/5<br>Google Play: 4/5 | Preuves détaillées (privées) |
-| [Fotor](https://www.fotor.com/mobile.html) | $4/month | Undisclosed | Jiang Duan<br>(Everimaging company) | App Store: 4.7/5<br>Google Play (US): 4.3/5 | Preuves détaillées (privées) |
-| [Funpack](https://funpack.cc/) | Unverified | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [Gluely](https://www.gluely.ai/) | $6.67/month | Undisclosed | Michael Aubry | App Store: 4/5 | Preuves détaillées (privées) |
-| [ImagineArt](https://www.imagine.art/) | $6.67/month | Undisclosed | Abdullah Rafique; Ahmed Abubakr; Zain-ul-Abedein<br>(parent Vyro) | App Store: 4.4/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Lensa](https://lensa.app/) | $12.96/month | Undisclosed | Alexey Moiseenkov; Andrey Usoltsev; Aram Hardy; Ilya Frolov; Oleg Poyaganov<br>(parent Prisma Labs) | App Store: 4.7/5<br>Google Play: 4.1/5 | Preuves détaillées (privées) |
-| [Photix](https://photix.app/) | $5/month | Undisclosed | Igor Perciuleac<br>(AI PHOTO JOURNEY company) | App Store: 4.7/5 | Preuves détaillées (privées) |
-| [Picsart](https://picsart.com/) | $4.75/month | Undisclosed | Artavazd Mehrabyan; Hovhannes Avoyan<br>(Picsart company) | App Store: 4.7/5<br>Google Play: 4/5 | Preuves détaillées (privées) |
-| [Pixelcut](https://www.pixelcut.ai/) | Unverified | Undisclosed | Dominique Yahyavi; Prasanth Veerina<br>(Pixelcut company) | App Store: 4.7/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Wondershot](https://wondershot.art/) | $2.50/month | Undisclosed | Unverified | App Store: 4.9/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [FaceApp](https://www.faceapp.com/) | Unverified | Undisclosed | Yaroslav Goncharov | App Store: 4.7/5<br>Google Play: 4.3/5 |
+| [FaceLab](https://lyrebirdstudio.net/apps/facelab) | $5.83/month | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | App Store: 4.6/5<br>Google Play: 3.8/5 |
+| [FacePlay](https://play.google.com/store/apps/details?hl=en-US&id=com.ai.face.play) | $15.56/month<br>(historical: 9 October 2026) | Undisclosed | Unverified | App Store: 4.5/5<br>Google Play: 4/5 |
+| [Fotor](https://www.fotor.com/mobile.html) | $4/month | Undisclosed | Jiang Duan<br>(Everimaging company) | App Store: 4.7/5<br>Google Play (US): 4.3/5 |
+| [Funpack](https://funpack.cc/) | Unverified | Undisclosed | Unverified | Unverified |
+| [Gluely](https://www.gluely.ai/) | $6.67/month | Undisclosed | Michael Aubry | App Store: 4/5 |
+| [ImagineArt](https://www.imagine.art/) | $6.67/month | Undisclosed | Abdullah Rafique; Ahmed Abubakr; Zain-ul-Abedein<br>(parent Vyro) | App Store: 4.4/5<br>Google Play: 4.2/5 |
+| [Lensa](https://lensa.app/) | $12.96/month | Undisclosed | Alexey Moiseenkov; Andrey Usoltsev; Aram Hardy; Ilya Frolov; Oleg Poyaganov<br>(parent Prisma Labs) | App Store: 4.7/5<br>Google Play: 4.1/5 |
+| [Photix](https://photix.app/) | $5/month | Undisclosed | Igor Perciuleac<br>(AI PHOTO JOURNEY company) | App Store: 4.7/5 |
+| [Picsart](https://picsart.com/) | $4.75/month | Undisclosed | Artavazd Mehrabyan; Hovhannes Avoyan<br>(Picsart company) | App Store: 4.7/5<br>Google Play: 4/5 |
+| [Pixelcut](https://www.pixelcut.ai/) | Unverified | Undisclosed | Dominique Yahyavi; Prasanth Veerina<br>(Pixelcut company) | App Store: 4.7/5<br>Google Play: 4.2/5 |
+| [Wondershot](https://wondershot.art/) | $2.50/month | Undisclosed | Unverified | App Store: 4.9/5 |
 
 ### 1.1. Features
 
@@ -45,43 +45,43 @@ Portrait effects and cartoon styles dominate the specialist group; broader edito
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [AI Aging Booth](https://lyrebirdstudio.net/apps/ai-aging-booth) | Age simulation | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Anime Maker](https://lyrebirdstudio.net/apps/anime-maker) | Anime portraits | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Artisan Cartoon Photo Editor](https://lyrebirdstudio.net/apps/artisan) | Cartoon portraits | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | App Store: 3.2/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [ArtistA](https://lyrebirdstudio.net/apps/artista) | Art filters | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | App Store: 4.3/5 | Preuves détaillées (privées) |
-| [Bangs Filter App](https://lyrebirdstudio.net/apps/bangs-filter) | Hair previews | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Unverified | Preuves détaillées (privées) |
-| [Beard Photo Editor](https://lyrebirdstudio.net/apps/beard-photo-editor) | Beard previews | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 3/5 | Preuves détaillées (privées) |
-| [Cartoonify](https://lyrebirdstudio.net/apps/cartoonify) | Caricatures | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Dawn AI](https://dawnai.app/) | Selfie avatars | $12.96/month | Undisclosed | [Luca Ferrari](https://x.com/luke10ferrari); Matteo Danieli<br>(original parent Bending Spoons) | App Store: 4.7/5<br>Google Play: 2/5 | Preuves détaillées (privées) |
-| [Dream by WOMBO](https://dream.ai/) | Text-to-image art | $3.33/month | Undisclosed | Akshat Jagga; Angad Arneja; Ben-Zion Benkhin; Parshant Loungani; Paul Pavel; Vivek Bhakta<br>(WOMBO company) | App Store: 4.8/5<br>Google Play: 3.7/5 | Preuves détaillées (privées) |
-| [Emolfi](https://3s.pho.to/emolfi) | Selfie stickers | Unverified | Undisclosed | Unverified | App Store: 3.8/5<br>Google Play: 4/5 | Preuves détaillées (privées) |
-| [FaceMagic](https://www.facemagic.ai/) | Face transformations | Unverified | Undisclosed | Unverified | Google Play: 2.1/5 | Preuves détaillées (privées) |
-| [Future Baby Generator](https://lyrebirdstudio.net/apps/future-baby-generator) | Baby portraits | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Gotcha: AI Prank Photo & Video](https://apps.apple.com/us/app/gotcha-ai-prank-photo-video/id6760717843) | Photo pranks | $5.83/month | Undisclosed | Unverified | App Store: 5/5 | Preuves détaillées (privées) |
-| [HairApp](https://lyrebirdstudio.net/apps/hairapp) | Hairstyle previews | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 2.3/5 | Preuves détaillées (privées) |
-| [NewProfilePic](https://newprofilepic.com/) | Profile portraits | Unverified | Undisclosed | Unverified | App Store: 4.8/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Photo Lab](https://photolab.me/) | Photo effects | $1.67/month | Undisclosed | Victor Sazhin | App Store: 4.7/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Photoroom](https://www.photoroom.com/) | Product image editing | Unverified | Undisclosed | Eliot Andres; Matt Rouif<br>(Photoroom company) | App Store: 4.8/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Picsi.Ai](https://www.picsi.ai/en/) | Face swapping | $9.99/month | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [Pixerist](https://pixerist.com/editor/) | Art filters | Unverified | Undisclosed | Unverified | Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Prisma](https://prisma-ai.com/) | Art filters | $0.83/month | Undisclosed | Alexey Moiseenkov; Andrey Usoltsev; Aram Hardy; Ilya Frolov; Oleg Poyaganov<br>(Prisma Labs company) | App Store: 4.7/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Reface](https://reface.app/) | Face swapping | $2.08/month | Undisclosed | Denys Dmytrenko; Dmytro Shvets; Ivan Altsybieiev; Kyrylo Syhyda; Oles Petriv; Roman Mohylny; Yaroslav Boiko<br>(Reface company) | App Store: 4.8/5<br>Google Play: 3.8/5 | Preuves détaillées (privées) |
-| [Reswap](https://reswap.me/) | Face swapping | $8.33/month | Undisclosed | Unverified | App Store: 3.7/5 | Preuves détaillées (privées) |
-| [SnapEdit](https://snapedit.app/) | Object removal | $2.08/month | Undisclosed | Nam Le<br>(parent SilverAI) | App Store: 4.8/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [ToonApp](https://lyrebirdstudio.net/apps/toonapp) | Cartoon portraits | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | App Store: 4.7/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [ToonApp AI+](https://lyrebirdstudio.net/apps/toonapp-ai-plus) | Cartoon generation | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [ToonArt](https://lyrebirdstudio.net/apps/toonart) | Cartoon portraits | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | App Store: 2.6/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [ToonMe](https://3s.pho.to/toonme) | Cartoon portraits | Unverified | Undisclosed | Unverified | App Store: 4.7/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [TouchRetouch](https://adva-soft.com/touchretouch/) | Object removal | $1.25/month | Undisclosed | Unverified | App Store: 4.7/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [Voilà AI Artist](https://www.wemagine.ai/) | Cartoon portraits | $4.17/month | Undisclosed | Lim Eliska; Wilson Tjoa<br>(Wemagine; reported cofounders) | App Store: 4.8/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [Wedding & Big Day Look Studio](https://lyrebirdstudio.net/apps/wedding-look-studio) | Wedding looks | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Unverified | Preuves détaillées (privées) |
-| [Wonder](https://wonderai.app/) | Text-to-image art | Unverified | Undisclosed | Unverified | App Store: 4.3/5<br>Google Play: 3.3/5 | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [AI Aging Booth](https://lyrebirdstudio.net/apps/ai-aging-booth) | Age simulation | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 4.3/5 |
+| [Anime Maker](https://lyrebirdstudio.net/apps/anime-maker) | Anime portraits | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 4.7/5 |
+| [Artisan Cartoon Photo Editor](https://lyrebirdstudio.net/apps/artisan) | Cartoon portraits | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | App Store: 3.2/5<br>Google Play: 4.7/5 |
+| [ArtistA](https://lyrebirdstudio.net/apps/artista) | Art filters | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | App Store: 4.3/5 |
+| [Bangs Filter App](https://lyrebirdstudio.net/apps/bangs-filter) | Hair previews | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Unverified |
+| [Beard Photo Editor](https://lyrebirdstudio.net/apps/beard-photo-editor) | Beard previews | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 3/5 |
+| [Cartoonify](https://lyrebirdstudio.net/apps/cartoonify) | Caricatures | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 4.5/5 |
+| [Dawn AI](https://dawnai.app/) | Selfie avatars | $12.96/month | Undisclosed | [Luca Ferrari](https://x.com/luke10ferrari); Matteo Danieli<br>(original parent Bending Spoons) | App Store: 4.7/5<br>Google Play: 2/5 |
+| [Dream by WOMBO](https://dream.ai/) | Text-to-image art | $3.33/month | Undisclosed | Akshat Jagga; Angad Arneja; Ben-Zion Benkhin; Parshant Loungani; Paul Pavel; Vivek Bhakta<br>(WOMBO company) | App Store: 4.8/5<br>Google Play: 3.7/5 |
+| [Emolfi](https://3s.pho.to/emolfi) | Selfie stickers | Unverified | Undisclosed | Unverified | App Store: 3.8/5<br>Google Play: 4/5 |
+| [FaceMagic](https://www.facemagic.ai/) | Face transformations | Unverified | Undisclosed | Unverified | Google Play: 2.1/5 |
+| [Future Baby Generator](https://lyrebirdstudio.net/apps/future-baby-generator) | Baby portraits | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 4.5/5 |
+| [Gotcha: AI Prank Photo & Video](https://apps.apple.com/us/app/gotcha-ai-prank-photo-video/id6760717843) | Photo pranks | $5.83/month | Undisclosed | Unverified | App Store: 5/5 |
+| [HairApp](https://lyrebirdstudio.net/apps/hairapp) | Hairstyle previews | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 2.3/5 |
+| [NewProfilePic](https://newprofilepic.com/) | Profile portraits | Unverified | Undisclosed | Unverified | App Store: 4.8/5<br>Google Play: 4.2/5 |
+| [Photo Lab](https://photolab.me/) | Photo effects | $1.67/month | Undisclosed | Victor Sazhin | App Store: 4.7/5<br>Google Play: 4.5/5 |
+| [Photoroom](https://www.photoroom.com/) | Product image editing | Unverified | Undisclosed | Eliot Andres; Matt Rouif<br>(Photoroom company) | App Store: 4.8/5<br>Google Play: 4.7/5 |
+| [Picsi.Ai](https://www.picsi.ai/en/) | Face swapping | $9.99/month | Undisclosed | Unverified | Unverified |
+| [Pixerist](https://pixerist.com/editor/) | Art filters | Unverified | Undisclosed | Unverified | Google Play: 4.5/5 |
+| [Prisma](https://prisma-ai.com/) | Art filters | $0.83/month | Undisclosed | Alexey Moiseenkov; Andrey Usoltsev; Aram Hardy; Ilya Frolov; Oleg Poyaganov<br>(Prisma Labs company) | App Store: 4.7/5<br>Google Play: 4.5/5 |
+| [Reface](https://reface.app/) | Face swapping | $2.08/month | Undisclosed | Denys Dmytrenko; Dmytro Shvets; Ivan Altsybieiev; Kyrylo Syhyda; Oles Petriv; Roman Mohylny; Yaroslav Boiko<br>(Reface company) | App Store: 4.8/5<br>Google Play: 3.8/5 |
+| [Reswap](https://reswap.me/) | Face swapping | $8.33/month | Undisclosed | Unverified | App Store: 3.7/5 |
+| [SnapEdit](https://snapedit.app/) | Object removal | $2.08/month | Undisclosed | Nam Le<br>(parent SilverAI) | App Store: 4.8/5<br>Google Play: 4.4/5 |
+| [ToonApp](https://lyrebirdstudio.net/apps/toonapp) | Cartoon portraits | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | App Store: 4.7/5<br>Google Play: 4.5/5 |
+| [ToonApp AI+](https://lyrebirdstudio.net/apps/toonapp-ai-plus) | Cartoon generation | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Google Play: 4.3/5 |
+| [ToonArt](https://lyrebirdstudio.net/apps/toonart) | Cartoon portraits | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | App Store: 2.6/5<br>Google Play: 4.7/5 |
+| [ToonMe](https://3s.pho.to/toonme) | Cartoon portraits | Unverified | Undisclosed | Unverified | App Store: 4.7/5<br>Google Play: 4.5/5 |
+| [TouchRetouch](https://adva-soft.com/touchretouch/) | Object removal | $1.25/month | Undisclosed | Unverified | App Store: 4.7/5<br>Google Play: 4.4/5 |
+| [Voilà AI Artist](https://www.wemagine.ai/) | Cartoon portraits | $4.17/month | Undisclosed | Lim Eliska; Wilson Tjoa<br>(Wemagine; reported cofounders) | App Store: 4.8/5<br>Google Play: 4.4/5 |
+| [Wedding & Big Day Look Studio](https://lyrebirdstudio.net/apps/wedding-look-studio) | Wedding looks | Unverified | Undisclosed | Ömer Gündeşli<br>(parent Lyrebird Studio) | Unverified |
+| [Wonder](https://wonderai.app/) | Text-to-image art | Unverified | Undisclosed | Unverified | App Store: 4.3/5<br>Google Play: 3.3/5 |
 
-## 4. Evidence
+## 4. Notes and limitations
 
-Detailed evidence. The final evidence uses the unchanged canonical 15 tables, 137 fields and 10 views. The bounded comparison retains 43 apps and records 11 exclusions in one candidate register. Compatible prior observations keep their original provenance and dates; incompatible material is removed from the final SQL, with earlier versions recoverable in Git history. Older observations are not presented as new research. Material limitations remain open:
+The final evidence uses the unchanged canonical 15 tables, 137 fields and 10 views. The bounded comparison retains 43 apps and records 11 exclusions in one candidate register. Compatible prior observations keep their original provenance and dates; incompatible material is removed from the final SQL, with earlier versions recoverable in Git history. Older observations are not presented as new research. Material limitations remain open:
 
 - **Research order:** Research batches were sequenced internally but overlapped; the prescribed global one-company-at-a-time order was not met. Actual actions and source dates remain recorded.
 - **Revenue:** Undisclosed means no admissible, comparable current mobile-app revenue was established. TrustMRR reports Gluely's $1,344 MRR through a RevenueCat connection, updated 12 October 2026 at 4 PM with timezone unspecified; the economic period, store allocation and revenue geography are unstated, so it remains an unranked snapshot. Company-wide figures and regional, weekly or undated estimates stay contextual. The earliest eligible revenue-period date is 12 October 2024.

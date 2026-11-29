@@ -11,19 +11,19 @@ Prices are USD monthly equivalents where verifiable; annual commitments, regiona
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Bazaart](https://www.bazaart.com/) | $7/month | [Observed store estimates](#observed-store-revenue) | Stas Goferman, Gili Golander, Uri Kogan, Dror Yaffe | App Store: 4.8/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [iLoveIMG](https://www.iloveimg.com/) | Unverified | Undisclosed | Marco Grossi (iLovePDF founder) | Trustpilot: 4.9/5<br>G2: 4/5 | Preuves détaillées (privées) |
-| [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | — | [Observed store estimates](#observed-store-revenue) | Not verified | Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Instasize](https://instasize.com/) | Web $40/month; mobile unverified | Undisclosed | Hector Lopez, Eddy Homez, Omar Arambula | App Store: 4.7/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Photo Editor by dev.macgyver](https://www.iudesk.com/) | Unverified | [Observed store estimates](#observed-store-revenue) | Not verified | Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [PhotoDirector](https://apps.apple.com/us/app/photodirector-ai-photo-editor/id907366587?platform=iphone&see-all=reviews) | Unverified | Undisclosed | Jau Huang (CyberLink founder) | App Store: 4.5/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Photoshop Express](https://www.adobe.com/products/photoshop-express.html) | $4.99/month | Undisclosed | John Warnock, Charles Geschke (Adobe founders) | App Store: 4.7/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [Picsart](https://picsart.com/) | $5.42/month | Undisclosed | Hovhannes Avoyan, Artavazd Mehrabyan | App Store: 4.7/5<br>Google Play: 4/5 | Preuves détaillées (privées) |
-| [Polish](https://play.google.com/store/apps/details?id=photo.editor.photoeditor.photoeditorpro) | Unverified | Undisclosed | Not verified | App Store: 4.8/5<br>Google Play: 4.8/5 | Preuves détaillées (privées) |
-| [Snapseed](https://support.google.com/snapseed/) | — | Undisclosed | Nils Kokemohr (Nik Software founder) | App Store: 4.9/5<br>Google Play: 4.8/5 | Preuves détaillées (privées) |
-| [WorkInProcess](https://workinprocess.app/) | — | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Bazaart](https://www.bazaart.com/) | $7/month | [Observed store estimates](#observed-store-revenue) | Stas Goferman, Gili Golander, Uri Kogan, Dror Yaffe | App Store: 4.8/5<br>Google Play: 4.6/5 |
+| [iLoveIMG](https://www.iloveimg.com/) | Unverified | Undisclosed | Marco Grossi (iLovePDF founder) | Trustpilot: 4.9/5<br>G2: 4/5 |
+| [Image Toolbox](https://github.com/T8RIN/ImageToolbox) | — | [Observed store estimates](#observed-store-revenue) | Not verified | Google Play: 4.7/5 |
+| [Instasize](https://instasize.com/) | Web $40/month; mobile unverified | Undisclosed | Hector Lopez, Eddy Homez, Omar Arambula | App Store: 4.7/5<br>Google Play: 4.7/5 |
+| [Photo Editor by dev.macgyver](https://www.iudesk.com/) | Unverified | [Observed store estimates](#observed-store-revenue) | Not verified | Google Play: 4.3/5 |
+| [PhotoDirector](https://apps.apple.com/us/app/photodirector-ai-photo-editor/id907366587?platform=iphone&see-all=reviews) | Unverified | Undisclosed | Jau Huang (CyberLink founder) | App Store: 4.5/5<br>Google Play: 4.2/5 |
+| [Photoshop Express](https://www.adobe.com/products/photoshop-express.html) | $4.99/month | Undisclosed | John Warnock, Charles Geschke (Adobe founders) | App Store: 4.7/5<br>Google Play: 4.4/5 |
+| [Picsart](https://picsart.com/) | $5.42/month | Undisclosed | Hovhannes Avoyan, Artavazd Mehrabyan | App Store: 4.7/5<br>Google Play: 4/5 |
+| [Polish](https://play.google.com/store/apps/details?id=photo.editor.photoeditor.photoeditorpro) | Unverified | Undisclosed | Not verified | App Store: 4.8/5<br>Google Play: 4.8/5 |
+| [Snapseed](https://support.google.com/snapseed/) | — | Undisclosed | Nils Kokemohr (Nik Software founder) | App Store: 4.9/5<br>Google Play: 4.8/5 |
+| [WorkInProcess](https://workinprocess.app/) | — | Undisclosed | Not verified | Not verified |
 
 ### 1.1. Features
 
@@ -45,43 +45,43 @@ Prices are USD monthly equivalents where verifiable; annual commitments, regiona
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Afterlight](https://afterlight.co/) | Film effects | $2/month | Undisclosed | Not verified | App Store: 4.7/5<br>Google Play: 2.7/5 | Preuves détaillées (privées) |
-| [AirBrush](https://airbrush.com/) | Portrait retouch | $8/month | Undisclosed | Not verified | App Store: 4.8/5<br>Google Play: 4.1/5 | Preuves détaillées (privées) |
-| [BeautyPlus](https://www.beautyplus.com/) | Portrait retouch | $4.17/month | Undisclosed | Not verified | App Store: 4.8/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Facetune](https://www.facetuneapp.com/) | Portrait retouch | $6.5/month | Undisclosed | Zeev Farbman, Nir Pochter, Yaron Inger, Amit Goldstein, Itai Tsiddon (Lightricks founders) | App Store: 4.6/5<br>Google Play: 4.4/5<br>Trustpilot: 1.3/5 | Preuves détaillées (privées) |
-| [Meitu](https://www.meitu.com/) | Selfie / social | $3.5/month | Undisclosed | Cai Wensheng, Wu Xinhong | App Store: 4.8/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Squoosh](https://squoosh.app/) | Compression / conversion | — | Undisclosed | Not verified | Trustpilot: 3.1/5 | Preuves détaillées (privées) |
-| [TinyPNG / Tinify](https://tinypng.com/) | Compression / conversion | $3.25/month | Undisclosed | Michiel Verkoijen | Trustpilot: 4.7/5<br>G2 seller: 4.7/5 | Preuves détaillées (privées) |
-| [TouchRetouch](https://adva-soft.com/) | Object removal | $1.25/month | Undisclosed | Not verified | App Store: 4.7/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [YouCam Perfect](https://www.perfectcorp.com/consumer/apps/ycp) | Selfie / social | $3.33/month | Undisclosed | Alice H. Chang (Perfect Corp founder) | App Store: 4.8/5<br>Google Play: 3.5/5 | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Afterlight](https://afterlight.co/) | Film effects | $2/month | Undisclosed | Not verified | App Store: 4.7/5<br>Google Play: 2.7/5 |
+| [AirBrush](https://airbrush.com/) | Portrait retouch | $8/month | Undisclosed | Not verified | App Store: 4.8/5<br>Google Play: 4.1/5 |
+| [BeautyPlus](https://www.beautyplus.com/) | Portrait retouch | $4.17/month | Undisclosed | Not verified | App Store: 4.8/5<br>Google Play: 4.5/5 |
+| [Facetune](https://www.facetuneapp.com/) | Portrait retouch | $6.5/month | Undisclosed | Zeev Farbman, Nir Pochter, Yaron Inger, Amit Goldstein, Itai Tsiddon (Lightricks founders) | App Store: 4.6/5<br>Google Play: 4.4/5<br>Trustpilot: 1.3/5 |
+| [Meitu](https://www.meitu.com/) | Selfie / social | $3.5/month | Undisclosed | Cai Wensheng, Wu Xinhong | App Store: 4.8/5<br>Google Play: 4.5/5 |
+| [Squoosh](https://squoosh.app/) | Compression / conversion | — | Undisclosed | Not verified | Trustpilot: 3.1/5 |
+| [TinyPNG / Tinify](https://tinypng.com/) | Compression / conversion | $3.25/month | Undisclosed | Michiel Verkoijen | Trustpilot: 4.7/5<br>G2 seller: 4.7/5 |
+| [TouchRetouch](https://adva-soft.com/) | Object removal | $1.25/month | Undisclosed | Not verified | App Store: 4.7/5<br>Google Play: 4.4/5 |
+| [YouCam Perfect](https://www.perfectcorp.com/consumer/apps/ycp) | Selfie / social | $3.33/month | Undisclosed | Alice H. Chang (Perfect Corp founder) | App Store: 4.8/5<br>Google Play: 3.5/5 |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Boothie](https://boothieapp.com/) | $19.99/month | $50,898 MRR | Keremcan Şeker | App Store: 4.5/5 | Preuves détaillées (privées) |
-| [AI Mirror](https://apps.apple.com/us/app/ai-mirror-ai-photo-editor/id6444888896) | $2.5/month | Undisclosed | Steven Guo Xuan, Queena Qiu Zijun | App Store: 4.7/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Cleanup.pictures](https://cleanup.pictures/) | $3/month | Undisclosed | Cyril Diagne, Jonathan Blanchet, Damien Henry (InitML founders) | Trustpilot: 2/5<br>G2 seller: 4/5 | Preuves détaillées (privées) |
-| [Clipdrop](https://clipdrop.co/) | Unverified | Undisclosed | Cyril Diagne, Jonathan Blanchet, Damien Henry (InitML founders) | Trustpilot: 3.2/5 | Preuves détaillées (privées) |
-| [Cutout.pro](https://www.cutout.pro/) | $5/month | Undisclosed | Yong Tang | Trustpilot: 1.6/5<br>Capterra: 5/5<br>G2 seller: 4.4/5 | Preuves détaillées (privées) |
-| [FaceApp](https://www.faceapp.com/) | Unverified | Undisclosed | Yaroslav Goncharov | App Store: 4.7/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Halo AI](https://halo.camera/) | Unverified | Undisclosed | Dillion Verma | App Store: 4.2/5 | Preuves détaillées (privées) |
-| [Lensa](https://lensa.app/) | Unverified | Undisclosed | Alexey Moiseenkov, Oleg Poyaganov, Ilya Frolov, Andrey Usoltsev, Aram Hardy (Prisma Labs founders) | App Store: 4.7/5<br>Google Play: 4.1/5 | Preuves détaillées (privées) |
-| [Let's Enhance](https://letsenhance.io/) | $9/month | Undisclosed | Sofiia Shvets, Vladislav Pranskevičius | Trustpilot: 4.1/5<br>Capterra: 4.5/5<br>G2 seller: 4.6/5 | Preuves détaillées (privées) |
-| [Photoleap](https://www.photoleapapp.com/) | Unverified | Undisclosed | Amit Goldstein, Itai Tsiddon, Nir Pochter, Yaron Inger, Zeev Farbman (Lightricks founders) | App Store: 4.7/5 | Preuves détaillées (privées) |
-| [Photoroom](https://www.photoroom.com/) | $7.5/month | [Observed store estimates](#observed-store-revenue) | Matt Rouif, Eliot Andres | App Store: 4.8/5<br>Google Play: 4.7/5<br>Trustpilot: 2.2/5<br>G2 seller: 4.4/5 | Preuves détaillées (privées) |
-| [PicWish](https://picwish.com/) | $5/month | Undisclosed | Not verified | App Store: 4/5<br>Google Play: 2.8/5<br>Trustpilot: 4.2/5<br>G2 seller: 4.8/5 | Preuves détaillées (privées) |
-| [Pixelcut](https://www.pixelcut.ai/) | $8/month | Undisclosed | Dominique Yahyavi, Prasanth Veerina | App Store: 4.7/5<br>Google Play: 4.2/5<br>Trustpilot: 1.7/5 | Preuves détaillées (privées) |
-| [Remini](https://remini.ai/) | $9.99/month | Undisclosed | Shuo Huang (Original Dagong founder) | App Store: 4.6/5<br>Google Play: 4.1/5 | Preuves détaillées (privées) |
-| [remove.bg](https://www.remove.bg/) | Unverified | Undisclosed | Benjamin Groessing, David Fankhauser | Google Play: 3.5/5<br>Trustpilot: 2.7/5<br>G2: 4.4/5 | Preuves détaillées (privées) |
-| [Upscale.media](https://www.upscale.media/) | Unverified | Undisclosed | Farooq Adam, Harsh Shah, Sreeraman MG (Fynd founders) | App Store: 4.3/5<br>Google Play: 3.7/5<br>Trustpilot: 2.7/5<br>G2: 4.6/5 | Preuves détaillées (privées) |
-| [VanceAI](https://vanceai.com/) | $15/month | Undisclosed | Tao Feng | Trustpilot: 4.2/5<br>G2 (online module; see evidence): 4.5/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Boothie](https://boothieapp.com/) | $19.99/month | $50,898 MRR | Keremcan Şeker | App Store: 4.5/5 |
+| [AI Mirror](https://apps.apple.com/us/app/ai-mirror-ai-photo-editor/id6444888896) | $2.5/month | Undisclosed | Steven Guo Xuan, Queena Qiu Zijun | App Store: 4.7/5<br>Google Play: 4.3/5 |
+| [Cleanup.pictures](https://cleanup.pictures/) | $3/month | Undisclosed | Cyril Diagne, Jonathan Blanchet, Damien Henry (InitML founders) | Trustpilot: 2/5<br>G2 seller: 4/5 |
+| [Clipdrop](https://clipdrop.co/) | Unverified | Undisclosed | Cyril Diagne, Jonathan Blanchet, Damien Henry (InitML founders) | Trustpilot: 3.2/5 |
+| [Cutout.pro](https://www.cutout.pro/) | $5/month | Undisclosed | Yong Tang | Trustpilot: 1.6/5<br>Capterra: 5/5<br>G2 seller: 4.4/5 |
+| [FaceApp](https://www.faceapp.com/) | Unverified | Undisclosed | Yaroslav Goncharov | App Store: 4.7/5<br>Google Play: 4.3/5 |
+| [Halo AI](https://halo.camera/) | Unverified | Undisclosed | Dillion Verma | App Store: 4.2/5 |
+| [Lensa](https://lensa.app/) | Unverified | Undisclosed | Alexey Moiseenkov, Oleg Poyaganov, Ilya Frolov, Andrey Usoltsev, Aram Hardy (Prisma Labs founders) | App Store: 4.7/5<br>Google Play: 4.1/5 |
+| [Let's Enhance](https://letsenhance.io/) | $9/month | Undisclosed | Sofiia Shvets, Vladislav Pranskevičius | Trustpilot: 4.1/5<br>Capterra: 4.5/5<br>G2 seller: 4.6/5 |
+| [Photoleap](https://www.photoleapapp.com/) | Unverified | Undisclosed | Amit Goldstein, Itai Tsiddon, Nir Pochter, Yaron Inger, Zeev Farbman (Lightricks founders) | App Store: 4.7/5 |
+| [Photoroom](https://www.photoroom.com/) | $7.5/month | [Observed store estimates](#observed-store-revenue) | Matt Rouif, Eliot Andres | App Store: 4.8/5<br>Google Play: 4.7/5<br>Trustpilot: 2.2/5<br>G2 seller: 4.4/5 |
+| [PicWish](https://picwish.com/) | $5/month | Undisclosed | Not verified | App Store: 4/5<br>Google Play: 2.8/5<br>Trustpilot: 4.2/5<br>G2 seller: 4.8/5 |
+| [Pixelcut](https://www.pixelcut.ai/) | $8/month | Undisclosed | Dominique Yahyavi, Prasanth Veerina | App Store: 4.7/5<br>Google Play: 4.2/5<br>Trustpilot: 1.7/5 |
+| [Remini](https://remini.ai/) | $9.99/month | Undisclosed | Shuo Huang (Original Dagong founder) | App Store: 4.6/5<br>Google Play: 4.1/5 |
+| [remove.bg](https://www.remove.bg/) | Unverified | Undisclosed | Benjamin Groessing, David Fankhauser | Google Play: 3.5/5<br>Trustpilot: 2.7/5<br>G2: 4.4/5 |
+| [Upscale.media](https://www.upscale.media/) | Unverified | Undisclosed | Farooq Adam, Harsh Shah, Sreeraman MG (Fynd founders) | App Store: 4.3/5<br>Google Play: 3.7/5<br>Trustpilot: 2.7/5<br>G2: 4.6/5 |
+| [VanceAI](https://vanceai.com/) | $15/month | Undisclosed | Tao Feng | Trustpilot: 4.2/5<br>G2 (online module; see evidence): 4.5/5 |
 
-## 4. Evidence
+## 4. Notes and limitations
 
-Detailed evidence. Sources, actual native queries/reads, directory outcomes, original financial metrics, price calculations, ownership, founder-X checks, ratings and the complete feature inventory use the canonical research schema. Compatible earlier facts retain exact Git provenance; excluded editions and unresolved leads remain explicit decisions.
+Sources, actual native queries/reads, directory outcomes, original financial metrics, price calculations, ownership, founder-X checks, ratings and the complete feature inventory use the canonical research schema. Compatible earlier facts retain exact Git provenance; excluded editions and unresolved leads remain explicit decisions.
 
 <a id="observed-store-revenue"></a>
 

@@ -7,15 +7,15 @@ US-facing software primarily built for window/door dealers, sellers and installe
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Business Pilot](https://businesspilot.co.uk/usa-construction-contractor-crm/) | Not published | Store revenue: iOS < $5k; Android < $5k¹ | Jim Breslin | No aggregate (BPsite) | Preuves détaillées (privées) |
-| [PATH](https://www.pathwd.com/) | $1,295/month | Store revenue: iOS < $5k; Android < $5k¹ | Not verified | No aggregate (PATHwd) | Preuves détaillées (privées) |
-| [SureFire ISS](https://www.surefiresys.com/software/software-for-dealers-distributers/) | Not published | Undisclosed | Richard Schilke | No verified rating | Preuves détaillées (privées) |
-| [WindSketch](https://windsketch.com/) | $63.33/month | Store revenue: iOS < $5k; Android < $5k¹ | Not verified | Capterra: 5/5 (1)²<br>G2: 5/5 (1)² | Preuves détaillées (privées) |
-| [Windowmaker Cloud](https://windowmaker.com/windowmaker-cloud/) | On request | Undisclosed | Not verified | No verified rating | Preuves détaillées (privées) |
-| [Window Perfect](https://windowperfect.com/) | On request | Undisclosed | Not verified | No verified rating | Preuves détaillées (privées) |
-| [EW Tech Solutions](https://ewtechsolutions.com/) | Not published | Undisclosed | Not verified | No verified rating | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Business Pilot](https://businesspilot.co.uk/usa-construction-contractor-crm/) | Not published | Store revenue: iOS < $5k; Android < $5k¹ | Jim Breslin | No aggregate (BPsite) |
+| [PATH](https://www.pathwd.com/) | $1,295/month | Store revenue: iOS < $5k; Android < $5k¹ | Not verified | No aggregate (PATHwd) |
+| [SureFire ISS](https://www.surefiresys.com/software/software-for-dealers-distributers/) | Not published | Undisclosed | Richard Schilke | No verified rating |
+| [WindSketch](https://windsketch.com/) | $63.33/month | Store revenue: iOS < $5k; Android < $5k¹ | Not verified | Capterra: 5/5 (1)²<br>G2: 5/5 (1)² |
+| [Windowmaker Cloud](https://windowmaker.com/windowmaker-cloud/) | On request | Undisclosed | Not verified | No verified rating |
+| [Window Perfect](https://windowperfect.com/) | On request | Undisclosed | Not verified | No verified rating |
+| [EW Tech Solutions](https://ewtechsolutions.com/) | Not published | Undisclosed | Not verified | No verified rating |
 
 ### 1.1. Features
 
@@ -33,24 +33,24 @@ US-facing software primarily built for window/door dealers, sellers and installe
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Logikal](https://www.logikal-software.com/en/) | Technical configuration / quoting | Not published | $3.221M average monthly company turnover (2024)³ | Bernd Gooßmann; Bernd Hillbrands; Axel Giertz (Orgadata AG, 1999) | No verified rating | Preuves détaillées (privées) |
-| [A+W Cantor Dealer Cloud](https://www.a-w.com/aw-cantor/aw-dealer-cloud/) | Manufacturer dealer portal | Not published | $1.525M estimated monthly average company revenue (2025)³ | Renate Albat; Bernd Wirsam (A+W) | No verified rating | Preuves détaillées (privées) |
-| [DoorWin](https://doorwin.app/) | Mobile drawing / quotes | — | Store revenue: iOS < $5k; Android < $5k¹ | Not verified | No aggregate exposed | Preuves détaillées (privées) |
-| [FeneVision WEB](https://www.cyncly.com/products/fenevision/modules) | Manufacturer dealer portal | Not published | Undisclosed | Ronald Crowl (FeneTech co-founder) | No verified rating | Preuves détaillées (privées) |
-| [OpenJanela](https://openjanela.com/window-and-door-mobile-sales-apps/) | Web dealer sales / CPQ | Not published | Undisclosed | Sherif ElDibany | Capterra: 5.0/5 (2)²<br>G2: 5.0/5 (1)² | Preuves détaillées (privées) |
-| [Soft Tech V6 Advantage](https://www.cyncly.com/products/soft-tech-v6) | Dealer configuration / orders | Not published | Undisclosed | Not verified | No verified rating | Preuves détaillées (privées) |
-| [Windowmaker Measure](https://windowmaker.com/windomaker-measure/) | On-site measurement / quotes | Not verified | Store revenue: iOS < $5k; Android < $5k¹ | Not verified | Google Play: 3.1/5 (478) | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Logikal](https://www.logikal-software.com/en/) | Technical configuration / quoting | Not published | $3.221M average monthly company turnover (2024)³ | Bernd Gooßmann; Bernd Hillbrands; Axel Giertz (Orgadata AG, 1999) | No verified rating |
+| [A+W Cantor Dealer Cloud](https://www.a-w.com/aw-cantor/aw-dealer-cloud/) | Manufacturer dealer portal | Not published | $1.525M estimated monthly average company revenue (2025)³ | Renate Albat; Bernd Wirsam (A+W) | No verified rating |
+| [DoorWin](https://doorwin.app/) | Mobile drawing / quotes | — | Store revenue: iOS < $5k; Android < $5k¹ | Not verified | No aggregate exposed |
+| [FeneVision WEB](https://www.cyncly.com/products/fenevision/modules) | Manufacturer dealer portal | Not published | Undisclosed | Ronald Crowl (FeneTech co-founder) | No verified rating |
+| [OpenJanela](https://openjanela.com/window-and-door-mobile-sales-apps/) | Web dealer sales / CPQ | Not published | Undisclosed | Sherif ElDibany | Capterra: 5.0/5 (2)²<br>G2: 5.0/5 (1)² |
+| [Soft Tech V6 Advantage](https://www.cyncly.com/products/soft-tech-v6) | Dealer configuration / orders | Not published | Undisclosed | Not verified | No verified rating |
+| [Windowmaker Measure](https://windowmaker.com/windomaker-measure/) | On-site measurement / quotes | Not verified | Store revenue: iOS < $5k; Android < $5k¹ | Not verified | Google Play: 3.1/5 (478) |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [WindowEdge AI](https://windowedge.ai/) | $99/month | Android store revenue < $5k¹ | Adrian Au; [Craig Kitterman](https://twitter.com/craigkitterman/with_replies) | G2: 5/5 (2) | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [WindowEdge AI](https://windowedge.ai/) | $99/month | Android store revenue < $5k¹ | Adrian Au; [Craig Kitterman](https://twitter.com/craigkitterman/with_replies) | G2: 5/5 (2) |
 
 
-## 4. Evidence
+## 4. Notes and limitations
 
 Detailed evidence uses the unchanged canonical schema: 324 research contexts, 272 contextual page results, 13 principal criteria, 195 assessed retained-product/criterion pairs and 15 sourced syntheses. 13 criteria are supported by at least one retained product; 11 meet the three-generalist display threshold. Compatible earlier facts retain their exact Git provenance. 11 candidates are excluded and 12 remain pending; these are not unresearched placeholders.
 

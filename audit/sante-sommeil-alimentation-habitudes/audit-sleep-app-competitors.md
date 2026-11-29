@@ -11,15 +11,15 @@ Prices below are observed paid subscription equivalents, usually annual commitme
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Sleep Cycle](https://www.sleepcycle.com/) | Unverified | Undisclosed‡ | Maciej Drejak | App Store†: 4.7/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Sleep Center / Sleep Tracker: Snore Recorder](https://www.apirox.com/sleep_center.html) | $2.00/month | Undisclosed‡ | Not identified | App Store†: 4.3/5 | Preuves détaillées (privées) |
-| [SleepScore](https://www.sleep.ai/sleepscore/) | $5.00/month | Undisclosed‡ | Colin Lawlor | App Store†: 4.4/5<br>Google Play: 3/5 | Preuves détaillées (privées) |
-| [SleepSpace](https://sleepspace.com/) | $6.58/month | Undisclosed‡ | Dan Gartenberg<br>Melissa Mueller | App Store†: 4.2/5<br>Google Play: 3.2/5 | Preuves détaillées (privées) |
-| [Sleepwave](https://sleepwave.com/) | Unverified | Undisclosed‡ | Jules Goldberg | App Store†: 4.7/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [sleep²](https://www.sleep2.com/en/) | $9.38/month | Undisclosed‡ | Manuel Schabus<br>Thomas Winkler | App Store: 3.6/5<br>Google Play: 3.6/5 | Preuves détaillées (privées) |
-| [Snollo](https://snollo.com/) | $3.33/month | Undisclosed‡ | Artsiom Pryshchepau | App Store: 3.1/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Sleep Cycle](https://www.sleepcycle.com/) | Unverified | Undisclosed‡ | Maciej Drejak | App Store†: 4.7/5<br>Google Play: 4.3/5 |
+| [Sleep Center / Sleep Tracker: Snore Recorder](https://www.apirox.com/sleep_center.html) | $2.00/month | Undisclosed‡ | Not identified | App Store†: 4.3/5 |
+| [SleepScore](https://www.sleep.ai/sleepscore/) | $5.00/month | Undisclosed‡ | Colin Lawlor | App Store†: 4.4/5<br>Google Play: 3/5 |
+| [SleepSpace](https://sleepspace.com/) | $6.58/month | Undisclosed‡ | Dan Gartenberg<br>Melissa Mueller | App Store†: 4.2/5<br>Google Play: 3.2/5 |
+| [Sleepwave](https://sleepwave.com/) | Unverified | Undisclosed‡ | Jules Goldberg | App Store†: 4.7/5<br>Google Play: 4.3/5 |
+| [sleep²](https://www.sleep2.com/en/) | $9.38/month | Undisclosed‡ | Manuel Schabus<br>Thomas Winkler | App Store: 3.6/5<br>Google Play: 3.6/5 |
+| [Snollo](https://snollo.com/) | $3.33/month | Undisclosed‡ | Artsiom Pryshchepau | App Store: 3.1/5 |
 
 ### 1.1. Features
 
@@ -37,34 +37,32 @@ Prices below are observed paid subscription equivalents, usually annual commitme
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [BabyNaps](https://babynaps.com/) | Infant sleep schedules | $4.58/month* | Undisclosed‡ | Evelina Åkerberg<br>Mattias Åkerberg | Unavailable | Preuves détaillées (privées) |
-| [Dein Schlaf](https://www.sleep.ai/dein-schlaf/) | Preventive sleep course and tracking | — | Undisclosed‡ | Colin Lawlor (parent) | Google Play DE†: 2.5/5 | Preuves détaillées (privées) |
-| [Do I Snore or Grind](https://apps.apple.com/us/app/do-i-snore-or-grind/id1154925543) | Snoring and teeth grinding | Unverified | Undisclosed‡ | Colin Lawlor (parent) | App Store†: 3.7/5<br>Google Play: 3.7/5 | Preuves détaillées (privées) |
-| [Kip](https://www.kipsnore.com/) | On-device snoring | $2.50/month | Undisclosed‡ | Not identified | Unavailable | Preuves détaillées (privées) |
-| [Napper](https://napper.app/) | Infant sleep prediction | $4.84/month | Undisclosed‡ | Espen Janson<br>Viktor Lindberg | App Store: 4.9/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Napple](https://getnapple.com/) | Infant sleep logging | $3.33/month | Undisclosed‡ | Not identified | App Store: 5/5 | Preuves détaillées (privées) |
-| [Noxogy (Prime Sleep Recorder)](https://www.apirox.com/prime_sleep_recorder.html) | Snoring and night recordings | Unverified | Undisclosed‡ | Not identified | App Store†: 4.5/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [RISE](https://www.risescience.com/) | Sleep debt and circadian timing | Unverified | Undisclosed‡ | Jeff Kahn<br>[Leon Sasson](https://mobile.twitter.com/leonsasson/with_replies) | Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Sleep Recorder Plus](https://www.apirox.com/sleep_recorder_plus.html) | Night sounds and movement alarm | $1.67/month | Undisclosed‡ | Not identified | App Store†: 4.2/5 | Preuves détaillées (privées) |
-| [Snore Control](https://www.apirox.com/snore_control.html) | Snoring and interventions | $1.33/month | Undisclosed‡ | Not identified | App Store†: 4.4/5 | Preuves détaillées (privées) |
-| [Snore Timeline](https://snoretimeline.com/) | Night sounds and timelines | — | Undisclosed‡ | Menelik Tucker | App Store: 4.9/5<br>Google Play: 4.9/5 | Preuves détaillées (privées) |
-| [SnoreLab](https://www.snorelab.com/) | Snoring and breathing | Unverified | Undisclosed‡ | Jules Goldberg | App Store†: 4.7/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Somnologs](https://somnologs.com/) | Manual sleep diary | — | Undisclosed‡ | Adrien Delannoy | Unavailable | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [BabyNaps](https://babynaps.com/) | Infant sleep schedules | $4.58/month* | Undisclosed‡ | Evelina Åkerberg<br>Mattias Åkerberg | Unavailable |
+| [Dein Schlaf](https://www.sleep.ai/dein-schlaf/) | Preventive sleep course and tracking | — | Undisclosed‡ | Colin Lawlor (parent) | Google Play DE†: 2.5/5 |
+| [Do I Snore or Grind](https://apps.apple.com/us/app/do-i-snore-or-grind/id1154925543) | Snoring and teeth grinding | Unverified | Undisclosed‡ | Colin Lawlor (parent) | App Store†: 3.7/5<br>Google Play: 3.7/5 |
+| [Kip](https://www.kipsnore.com/) | On-device snoring | $2.50/month | Undisclosed‡ | Not identified | Unavailable |
+| [Napper](https://napper.app/) | Infant sleep prediction | $4.84/month | Undisclosed‡ | Espen Janson<br>Viktor Lindberg | App Store: 4.9/5<br>Google Play: 4.7/5 |
+| [Napple](https://getnapple.com/) | Infant sleep logging | $3.33/month | Undisclosed‡ | Not identified | App Store: 5/5 |
+| [Noxogy (Prime Sleep Recorder)](https://www.apirox.com/prime_sleep_recorder.html) | Snoring and night recordings | Unverified | Undisclosed‡ | Not identified | App Store†: 4.5/5<br>Google Play: 4.3/5 |
+| [RISE](https://www.risescience.com/) | Sleep debt and circadian timing | Unverified | Undisclosed‡ | Jeff Kahn<br>[Leon Sasson](https://mobile.twitter.com/leonsasson/with_replies) | Google Play: 4.3/5 |
+| [Sleep Recorder Plus](https://www.apirox.com/sleep_recorder_plus.html) | Night sounds and movement alarm | $1.67/month | Undisclosed‡ | Not identified | App Store†: 4.2/5 |
+| [Snore Control](https://www.apirox.com/snore_control.html) | Snoring and interventions | $1.33/month | Undisclosed‡ | Not identified | App Store†: 4.4/5 |
+| [Snore Timeline](https://snoretimeline.com/) | Night sounds and timelines | — | Undisclosed‡ | Menelik Tucker | App Store: 4.9/5<br>Google Play: 4.9/5 |
+| [SnoreLab](https://www.snorelab.com/) | Snoring and breathing | Unverified | Undisclosed‡ | Jules Goldberg | App Store†: 4.7/5<br>Google Play: 4.3/5 |
+| [Somnologs](https://somnologs.com/) | Manual sleep diary | — | Undisclosed‡ | Adrien Delannoy | Unavailable |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Baby Soma](https://babysoma.app/en) | Unverified | Undisclosed‡ | Not identified | Unavailable | Preuves détaillées (privées) |
-| [Cocoo](https://cocooapp.com/) | $5.00/month* | Undisclosed‡ | Not identified | Unavailable | Preuves détaillées (privées) |
-| [Remy AI](https://www.sleepycoach.com/) | $7.99/month | Undisclosed‡ | Artem Zhuravlev<br>Stepan Solodnev | App Store†: 4.9/5 | Preuves détaillées (privées) |
-| [SleepTrace](https://sleeptrace.app/) | $3.75/month | Undisclosed‡ | Jan Kohlhaas | App Store DE: 5/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Baby Soma](https://babysoma.app/en) | Unverified | Undisclosed‡ | Not identified | Unavailable |
+| [Cocoo](https://cocooapp.com/) | $5.00/month* | Undisclosed‡ | Not identified | Unavailable |
+| [Remy AI](https://www.sleepycoach.com/) | $7.99/month | Undisclosed‡ | Artem Zhuravlev<br>Stepan Solodnev | App Store†: 4.9/5 |
+| [SleepTrace](https://sleeptrace.app/) | $3.75/month | Undisclosed‡ | Jan Kohlhaas | App Store DE: 5/5 |
 
-## 4. Evidence
-
-Detailed canonical SQL · Schema · Research rules.
+## 4. Notes and limitations
 
 **Coverage and provenance.** The full prior report and SQL at commit `d5b294e585761644b68279d2b2ffee915ac8ae25` were read. Compatible actions retain their real dates and source records; incompatible structures and raw archives are removed from the final SQL. The unchanged canonical DDL contains 15 tables, 137 columns and 10 views. The bounded corpus contains **139 candidates: 24 retained, 68 excluded and 47 pending**. Pending means examined but insufficiently qualified, not automatically rejected. Discovery results and rejected alternatives remain in the same candidate list. This is not a census of every store search suggestion. The pending cases’ dominant blockers are: 23 company-focus uncertainties, 7 identity/operator ambiguities, 15 insufficient current primary evidence or availability, and 2 unresolved tracking centrality. Individual records retain any secondary gaps.
 

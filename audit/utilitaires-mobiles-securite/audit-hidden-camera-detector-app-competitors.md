@@ -13,17 +13,15 @@ Last modified: 3 November 2026.
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Hidden Camera Detector (LSC)](https://hcdapp.com/) | $3.33/month | Undisclosed | Randy Andrews | App Store: 3.6/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Hidden Camera Detector (LSC)](https://hcdapp.com/) | $3.33/month | Undisclosed | Randy Andrews | App Store: 3.6/5 |
 
 ### 1.1. Features
 
 No feature meets the required three-retained-generalist threshold, so no feature columns are displayed. Eight dimensions were researched across 16 product-feature pairs, including the pending NextGenTech candidate. Seven have documented support somewhere, six for the retained specialist, and zero are displayed. Support denotes a documented offered function, not measured detection accuracy. Independent current-version efficacy validation remains unconfirmed.
 
-## 4. Evidence
-
-Detailed canonical SQL evidence.
+## 4. Notes and limitations
 
 The comparison uses US storefront prices and ratings. The displayed monthly price is the $39.99/year LSC plan divided by 12, billed annually and auto-renewing; its trial is excluded. NextGenTech’s researched pricing remains in SQL pending qualification. LSC's 1.9K rating count is rounded; NextGenTech has 314 ratings. Scores are customer sentiment, not detection tests. Device, offer and method restrictions remain in SQL; neither researched app was installed or independently lab-tested for this audit.
 

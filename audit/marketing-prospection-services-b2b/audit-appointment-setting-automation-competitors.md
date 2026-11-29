@@ -14,15 +14,15 @@ Last modified: 3 November 2026.
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [CloseBot](https://closebot.com/) | $80.83/month (annual) | $141,667 estimated average monthly turnover (company; 2025) | Bryce DeCora; Laura DeCora* | Trustpilot: 4.5/5<br>G2: 4.8/5 | Preuves détaillées (privées) |
-| [Appointwise](https://www.appointwise.io/) | $77.25/month† (annual) | $45,833 estimated average monthly turnover (company; 2025) | [Jordan Platten](https://x.com/JordanPlatten); Loughlan O'Brien*; Ollie King* | Trustpilot: 4.3/5<br>G2: 4.9/5 | Preuves détaillées (privées) |
-| [Astreaux AI](https://www.astreaux.ai/) | Undisclosed | Undisclosed | Unverified | — | Preuves détaillées (privées) |
-| [SetMore AI](https://setmore.ai/) | $150/month† | Undisclosed | Unverified | — | Preuves détaillées (privées) |
-| [Setter AI](https://www.trysetter.com/) | $40.83/month† (annual) | Undisclosed | [Josef Büttgen](https://x.com/josefbuettgen); [Timo Tzschetzsch](https://x.com/timonikolai) | — | Preuves détaillées (privées) |
-| [SetterFlow](https://www.setterflow.com/) | $80.83/month† (annual) | Undisclosed | Unverified | — | Preuves détaillées (privées) |
-| [Settr](https://settr.app/) | On request | Undisclosed | Unverified | — | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [CloseBot](https://closebot.com/) | $80.83/month (annual) | $141,667 estimated average monthly turnover (company; 2025) | Bryce DeCora; Laura DeCora* | Trustpilot: 4.5/5<br>G2: 4.8/5 |
+| [Appointwise](https://www.appointwise.io/) | $77.25/month† (annual) | $45,833 estimated average monthly turnover (company; 2025) | [Jordan Platten](https://x.com/JordanPlatten); Loughlan O'Brien*; Ollie King* | Trustpilot: 4.3/5<br>G2: 4.9/5 |
+| [Astreaux AI](https://www.astreaux.ai/) | Undisclosed | Undisclosed | Unverified | — |
+| [SetMore AI](https://setmore.ai/) | $150/month† | Undisclosed | Unverified | — |
+| [Setter AI](https://www.trysetter.com/) | $40.83/month† (annual) | Undisclosed | [Josef Büttgen](https://x.com/josefbuettgen); [Timo Tzschetzsch](https://x.com/timonikolai) | — |
+| [SetterFlow](https://www.setterflow.com/) | $80.83/month† (annual) | Undisclosed | Unverified | — |
+| [Settr](https://settr.app/) | On request | Undisclosed | Unverified | — |
 
 ### 1.1. Features
 
@@ -40,19 +40,19 @@ Last modified: 3 November 2026.
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Qualified](https://www.qualified.com/) | B2B inbound pipeline | On request | $2,683,333 estimated average monthly turnover (company; 2025) | Kraig Swensrud; [Sean Whiteley](https://x.com/seanwhiteley) | G2: 4.9/5<br>App Store (companion): 4.3/5<br>Google Play (companion): 3.9/5 | Preuves détaillées (privées) |
-| [Reply / Jason AI](https://reply.io/) | B2B email sales outreach | $500/month (annual) | $725,000 estimated average monthly turnover (company; annualized as of 2025-12) | [Oleg Bilozor (also known as Oleg Campbell)](https://x.com/olegtalk); Lee Gladish | Trustpilot: 4.6/5<br>Capterra: 4.6/5<br>G2: 4.6/5 | Preuves détaillées (privées) |
-| [11x](https://www.11x.ai/) | B2B digital SDRs — text workflows | $2,417/month† (annual) | Undisclosed | Hasan Sukkar; Harry Bryars* | Trustpilot: 4.2/5<br>G2: 4.5/5 | Preuves détaillées (privées) |
-| [AiSDR](https://aisdr.com/) | B2B outbound SDR | — | Undisclosed | [Yuriy Zaremba](https://x.com/yz_aisdr); [Oleg Zaremba](https://x.com/olzare) | Capterra: 5.0/5<br>G2: 4.6/5 | Preuves détaillées (privées) |
-| [DmSetter](https://dmsetter.app/) | Instagram DMs | $275.95/month (€247/month; FX) | Undisclosed | Unverified | — | Preuves détaillées (privées) |
-| [Setor AI](https://setor.ai/) | Instagram DMs | $299/month† | Undisclosed | Maciej Rak; Alex Godlewski | Trustpilot: 4.5/5 | Preuves détaillées (privées) |
-| [SetSmart](https://setsmart.io/) | Fitness-coach social DMs | $23.28/month (€250/year; FX) | Undisclosed | Victor (surname unverified) | Trustpilot: 4.7/5<br>G2: 4.5/5 | Preuves détaillées (privées) |
-| [Setterr](https://setterr.com/) | Instagram DMs | $250/month | Undisclosed | Unverified | — | Preuves détaillées (privées) |
-| [Underfive](https://underfive.ai/) | Email and LinkedIn reply-to-meeting automation | $48/month† (annual) | Undisclosed | Anirudh Walia; Karan Ahluwalia | G2: 5.0/5 | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Qualified](https://www.qualified.com/) | B2B inbound pipeline | On request | $2,683,333 estimated average monthly turnover (company; 2025) | Kraig Swensrud; [Sean Whiteley](https://x.com/seanwhiteley) | G2: 4.9/5<br>App Store (companion): 4.3/5<br>Google Play (companion): 3.9/5 |
+| [Reply / Jason AI](https://reply.io/) | B2B email sales outreach | $500/month (annual) | $725,000 estimated average monthly turnover (company; annualized as of 2025-12) | [Oleg Bilozor (also known as Oleg Campbell)](https://x.com/olegtalk); Lee Gladish | Trustpilot: 4.6/5<br>Capterra: 4.6/5<br>G2: 4.6/5 |
+| [11x](https://www.11x.ai/) | B2B digital SDRs — text workflows | $2,417/month† (annual) | Undisclosed | Hasan Sukkar; Harry Bryars* | Trustpilot: 4.2/5<br>G2: 4.5/5 |
+| [AiSDR](https://aisdr.com/) | B2B outbound SDR | — | Undisclosed | [Yuriy Zaremba](https://x.com/yz_aisdr); [Oleg Zaremba](https://x.com/olzare) | Capterra: 5.0/5<br>G2: 4.6/5 |
+| [DmSetter](https://dmsetter.app/) | Instagram DMs | $275.95/month (€247/month; FX) | Undisclosed | Unverified | — |
+| [Setor AI](https://setor.ai/) | Instagram DMs | $299/month† | Undisclosed | Maciej Rak; Alex Godlewski | Trustpilot: 4.5/5 |
+| [SetSmart](https://setsmart.io/) | Fitness-coach social DMs | $23.28/month (€250/year; FX) | Undisclosed | Victor (surname unverified) | Trustpilot: 4.7/5<br>G2: 4.5/5 |
+| [Setterr](https://setterr.com/) | Instagram DMs | $250/month | Undisclosed | Unverified | — |
+| [Underfive](https://underfive.ai/) | Email and LinkedIn reply-to-meeting automation | $48/month† (annual) | Undisclosed | Anirudh Walia; Karan Ahluwalia | G2: 5.0/5 |
 
-## 4. Evidence
+## 4. Notes and limitations
 
 Detailed evidence contains the canonical data, source dates, actual queries and reads, provenance, calculations, product syntheses and unresolved limits. Earlier incompatible inventories remain in Git history, not in this SQL.
 

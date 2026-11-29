@@ -9,14 +9,14 @@ Consumer mobile homework assistance and adjacent school-study workflows. **14 pr
 
 These products combine homework assistance with broader study workflows. AI features alone do not erase the distinction between community learning, self-study and human tutoring.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Brainly](https://brainly.com/) | Unverified | Undisclosed | Michał Borkowski, Tomek Kraus, Łukasz Haluch | App Store: 4.7/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [QANDA](https://qanda.ai/en) | Unverified | Undisclosed | Ray Lee, Jake Lee | App Store: 3.5/5<br>Google Play: 3.8/5 | Preuves détaillées (privées) |
-| [Knowunity](https://knowunity.com/) | $4.17/month | Undisclosed | Benedict Kurz, Lucas Hild, Gregor Weber, Julian Prigl, Yannik Prigl | App Store: 4.7/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [Quizlet](https://quizlet.com/) | Unverified | Undisclosed | Andrew Sutherland | App Store: 4.8/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Snapask](https://snapask.com/en-hk/) | Unverified | Undisclosed | Timothy Yu | App Store (HK): 2.6/5 | Preuves détaillées (privées) |
-| [Kunduz](https://kunduz.com/) | Unverified | Undisclosed | Barış Bilgiç, Başar Başaran, Melih Şener | App Store: 4.4/5<br>Google Play: 4/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Brainly](https://brainly.com/) | Unverified | Undisclosed | Michał Borkowski, Tomek Kraus, Łukasz Haluch | App Store: 4.7/5<br>Google Play: 4.5/5 |
+| [QANDA](https://qanda.ai/en) | Unverified | Undisclosed | Ray Lee, Jake Lee | App Store: 3.5/5<br>Google Play: 3.8/5 |
+| [Knowunity](https://knowunity.com/) | $4.17/month | Undisclosed | Benedict Kurz, Lucas Hild, Gregor Weber, Julian Prigl, Yannik Prigl | App Store: 4.7/5<br>Google Play: 4.6/5 |
+| [Quizlet](https://quizlet.com/) | Unverified | Undisclosed | Andrew Sutherland | App Store: 4.8/5<br>Google Play: 4.7/5 |
+| [Snapask](https://snapask.com/en-hk/) | Unverified | Undisclosed | Timothy Yu | App Store (HK): 2.6/5 |
+| [Kunduz](https://kunduz.com/) | Unverified | Undisclosed | Barış Bilgiç, Başar Başaran, Melih Şener | App Store: 4.4/5<br>Google Play: 4/5 |
 
 ### 1.1. Features
 
@@ -33,25 +33,23 @@ Only the 6 capabilities verified for at least three generalists are displayed. �
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Khan Academy](https://www.khanacademy.org/) | Curriculum practice and lessons | — | Undisclosed | Sal Khan | App Store: 4.6/5<br>Google Play: 4.1/5 | Preuves détaillées (privées) |
-| [AllenPrep](https://www.allenprep.com/) | School practice and exam question banks | Unverified | Undisclosed | Unverified | No verified aggregate | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Khan Academy](https://www.khanacademy.org/) | Curriculum practice and lessons | — | Undisclosed | Sal Khan | App Store: 4.6/5<br>Google Play: 4.1/5 |
+| [AllenPrep](https://www.allenprep.com/) | School practice and exam question banks | Unverified | Undisclosed | Unverified | No verified aggregate |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Solvely](https://solvely.ai/) | $5.67/month | Undisclosed | Du Zhang, Richard Weiqi Zhang | App Store: 4.8/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [StudyX](https://studyx.ai/) | Unverified | Undisclosed | Alex Li | App Store: 4.7/5<br>Google Play (Spain): 4.3/5 | Preuves détaillées (privées) |
-| [Studdy](https://studdy.ai/) | Unverified | Undisclosed | Michael Lam, Alex Lanzoni | App Store: 4.8/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [Homework Rabbit AI](https://www.homeworkrabbit.com/) | Unverified | Undisclosed | Unverified | No verified aggregate | Preuves détaillées (privées) |
-| [Study Buddy — Triangle Labs](https://studybuddy.so/) | Unverified | Undisclosed | Unverified | App Store: 4.8/5 | Preuves détaillées (privées) |
-| [Solvi — Clarif](https://solvi.study/) | Unverified | Undisclosed | Mert Özkul, Emir Özkök | App Store: 3.6/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Solvely](https://solvely.ai/) | $5.67/month | Undisclosed | Du Zhang, Richard Weiqi Zhang | App Store: 4.8/5<br>Google Play: 4.7/5 |
+| [StudyX](https://studyx.ai/) | Unverified | Undisclosed | Alex Li | App Store: 4.7/5<br>Google Play (Spain): 4.3/5 |
+| [Studdy](https://studdy.ai/) | Unverified | Undisclosed | Michael Lam, Alex Lanzoni | App Store: 4.8/5<br>Google Play: 4.6/5 |
+| [Homework Rabbit AI](https://www.homeworkrabbit.com/) | Unverified | Undisclosed | Unverified | No verified aggregate |
+| [Study Buddy — Triangle Labs](https://studybuddy.so/) | Unverified | Undisclosed | Unverified | App Store: 4.8/5 |
+| [Solvi — Clarif](https://solvi.study/) | Unverified | Undisclosed | Mert Özkul, Emir Özkök | App Store: 3.6/5 |
 
-## 4. Evidence
-
-Detailed evidence, following the commercial procedure, research schema and canonical SQL.
+## 4. Notes and limitations
 
 - **Feature coverage:** 18 distinct capabilities researched across all 14 retained products, or 252 product-feature assessments: 93 supported, 1 explicitly absent and 158 unconfirmed. All 18 capabilities have support from at least one retained product; 6 meet the three-generalist display threshold. All below-threshold findings remain in SQL. Kunduz practice/video evidence includes a Turkish regional plan and does not establish parity in every US mobile tier.
 - **Pricing:** Knowunity’s observed US web entry offer is USD 49.99/year, equivalent to USD 4.17/month (10 October); Solvely’s observed web entry offer is USD 67.99/year, equivalent to USD 5.67/month, versus USD 12.99 monthly (11 October). Solvely’s official terms independently confirm USD. These annual payments are upfront, not monthly billing or universal cross-store minimums. Solvi’s named US iOS annual offer is USD 49.99/year (USD 4.17 equivalent), but cheaper unperiodized SKU eligibility is unresolved, so its first paid tier remains Unverified. StudyX displays $69.99/year, but the currency remains unverified after official searches and terms review. Khan Academy’s main mobile app is free, hence —; paid Khanmigo is a separate offer. Other ambiguous store SKUs, regional promotions and browser-only plans are not converted into a first mobile subscription.

@@ -7,15 +7,15 @@ Dedicated software for US locksmith operations, from dispatch and inventory to c
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [KeyBolt](https://keybolt.tech/) | $99/month | Undisclosed | Not verified | App Store US: 5.0/5 | Preuves détaillées (privées) |
-| [LockBench](https://www.lockbench.app/) | $39.17/month | Undisclosed | James Hoffmann | Not verified | Preuves détaillées (privées) |
-| [Locksmith Drive](https://locksmithdrive.com/) | $19.99/month | Undisclosed | Steven Rowley | Not verified | Preuves détaillées (privées) |
-| [Smithscape](https://smithscape.live/) | $10.99/month | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [Unlokt](https://getunlokt.com/locksmith-software) | $79/month | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [LocksmithBook](https://locksmithbook.com/) | $23.40/month | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [AutoSmith Pro](https://autosmithpro.com/) | ~$40/month | Undisclosed | Not verified | App Store US: 5.0/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [KeyBolt](https://keybolt.tech/) | $99/month | Undisclosed | Not verified | App Store US: 5.0/5 |
+| [LockBench](https://www.lockbench.app/) | $39.17/month | Undisclosed | James Hoffmann | Not verified |
+| [Locksmith Drive](https://locksmithdrive.com/) | $19.99/month | Undisclosed | Steven Rowley | Not verified |
+| [Smithscape](https://smithscape.live/) | $10.99/month | Undisclosed | Not verified | Not verified |
+| [Unlokt](https://getunlokt.com/locksmith-software) | $79/month | Undisclosed | Not verified | Not verified |
+| [LocksmithBook](https://locksmithbook.com/) | $23.40/month | Undisclosed | Not verified | Not verified |
+| [AutoSmith Pro](https://autosmithpro.com/) | ~$40/month | Undisclosed | Not verified | App Store US: 5.0/5 |
 
 ### 1.1. Features
 
@@ -33,22 +33,20 @@ Annual billing applies to LockBench’s $39.17 ($470/year), Smithscape’s $10.9
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Lookeyz](https://lookeyz.com/) | Inventory and stock use | $20/month | Undisclosed | Not verified | App Store US: 5.0/5 | Preuves détaillées (privées) |
-| [JobBase](https://jobbase.pro/welcome) | Automotive dispatch and settlements | Not verified | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Lookeyz](https://lookeyz.com/) | Inventory and stock use | $20/month | Undisclosed | Not verified | App Store US: 5.0/5 |
+| [JobBase](https://jobbase.pro/welcome) | Automotive dispatch and settlements | Not verified | Undisclosed | Not verified | Not verified |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Jobigo AI](https://jobigoai.com/) | $555/month | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Jobigo AI](https://jobigoai.com/) | $555/month | Undisclosed | Not verified | Not verified |
 
 Jobigo AI advertises a lifetime-locked launch price for early subscribers; its $1 trial is excluded. Exact native store identities remain unverified.
 
-## 4. Evidence
-
-Detailed evidence, sources and unresolved checks.
+## 4. Notes and limitations
 
 The comparison retains 10 of 53 candidates; 41 are excluded and 2 remain awaiting qualification. All 28 features were researched across the ten retained products; 26 have documented support and 16 qualify for the generalist matrix.
 

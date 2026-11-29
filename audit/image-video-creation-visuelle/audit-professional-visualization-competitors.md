@@ -15,21 +15,21 @@ A useful entry point is a narrow professional decision with a clear input, a con
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [ATLATL / Dopple](https://docs.dopple.io/platform/) | Unverified | $5M company historical reported revenue / ARR ambiguity (2018); ISO unverified; not comparable | Unverified | G2: 4.5/5 | Preuves détaillées (privées) |
-| [Emersya](https://emersya.com/) | On request | $2.8M company annual revenue estimate (2025); ISO unverified; not comparable | Aurélien Vaysset; Régis Richard | Unverified | Preuves détaillées (privées) |
-| [Expivi](https://www.expivi.com/) | On request | $2.1M company annual revenue estimate (2024); ISO unverified<br>$1M–$10M annual estimate (period unknown); ISO unverified; not comparable | Babak M. Mirzaie; Jur Rademakers; Siamak M. Mirzaie | G2: 4.2/5 | Preuves détaillées (privées) |
-| [Kickflip](https://gokickflip.com/) | $59/month | $2.3M company annual revenue estimate (2025); ISO unverified; not comparable | Christian Painchaud; Malo Guertin; Renaud Teasdale; Simon Vallieres | Capterra: 4.3/5<br>G2: 4.6/5<br>Trustpilot: 3.4/5 | Preuves détaillées (privées) |
-| [Roomle](https://www.roomle.com/) | $793.9/month | $2.8M company annual revenue estimate (2025); ISO unverified; not comparable | Albert Ortig | App Store: 4.2/5<br>Capterra: 4.8/5<br>G2: 4.3/5 | Preuves détaillées (privées) |
-| [Sayduck](https://www.sayduck.com/) | Unverified | $550K company annual revenue estimate (2025); ISO unverified; not comparable | Niklas Slotte | G2: 4.5/5 | Preuves détaillées (privées) |
-| [Threekit](https://www.threekit.com/) | On request | $21M company annual revenue estimate (estimate as of 2024-11); ISO unverified; not comparable | Unverified | Capterra: 5/5<br>G2: 4.4/5 | Preuves détaillées (privées) |
-| [Twikit](https://www.twikit.com/) | Unverified | $2.6M company annual revenue estimate (2025); ISO unverified; not comparable | Georges Lieben; Gijs Hoppenbrouwers; Martijn Joris | Unverified | Preuves détaillées (privées) |
-| [VividWorks](https://www.vividworks.com/) | $547/month | $11.4M company annual revenue estimate (2024); ISO unverified<br>$1M–$10M annual estimate (period unknown); ISO unverified; not comparable | Henrikki Saraspää; Miska Visuri | G2: 4.5/5 | Preuves détaillées (privées) |
-| [Zakeke](https://www.zakeke.com/) | $59/month | $12.6M company annual revenue estimate (estimate as of 2024-11); ISO unverified; not comparable | Alvise Biffi | Capterra: 4.9/5<br>G2: 4.6/5 | Preuves détaillées (privées) |
-| [Apviz](https://apviz.io/) | Unverified | Undisclosed | Henri Foucaud; Hugo Rimélé; Lionel Liebe; Loïc Muhlmann | Unverified | Preuves détaillées (privées) |
-| [AR Code](https://ar-code.com/) | $34.99/month (Object Capture app; web suite Standard $74.17/month annual) | Undisclosed | Unverified | App Store: 4.5/5 | Preuves détaillées (privées) |
-| [Zolak](https://zolak.tech/) | On request | Undisclosed | Andrey Koziachiy; Anna Gerish | Unverified | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [ATLATL / Dopple](https://docs.dopple.io/platform/) | Unverified | $5M company historical reported revenue / ARR ambiguity (2018); ISO unverified; not comparable | Unverified | G2: 4.5/5 |
+| [Emersya](https://emersya.com/) | On request | $2.8M company annual revenue estimate (2025); ISO unverified; not comparable | Aurélien Vaysset; Régis Richard | Unverified |
+| [Expivi](https://www.expivi.com/) | On request | $2.1M company annual revenue estimate (2024); ISO unverified<br>$1M–$10M annual estimate (period unknown); ISO unverified; not comparable | Babak M. Mirzaie; Jur Rademakers; Siamak M. Mirzaie | G2: 4.2/5 |
+| [Kickflip](https://gokickflip.com/) | $59/month | $2.3M company annual revenue estimate (2025); ISO unverified; not comparable | Christian Painchaud; Malo Guertin; Renaud Teasdale; Simon Vallieres | Capterra: 4.3/5<br>G2: 4.6/5<br>Trustpilot: 3.4/5 |
+| [Roomle](https://www.roomle.com/) | $793.9/month | $2.8M company annual revenue estimate (2025); ISO unverified; not comparable | Albert Ortig | App Store: 4.2/5<br>Capterra: 4.8/5<br>G2: 4.3/5 |
+| [Sayduck](https://www.sayduck.com/) | Unverified | $550K company annual revenue estimate (2025); ISO unverified; not comparable | Niklas Slotte | G2: 4.5/5 |
+| [Threekit](https://www.threekit.com/) | On request | $21M company annual revenue estimate (estimate as of 2024-11); ISO unverified; not comparable | Unverified | Capterra: 5/5<br>G2: 4.4/5 |
+| [Twikit](https://www.twikit.com/) | Unverified | $2.6M company annual revenue estimate (2025); ISO unverified; not comparable | Georges Lieben; Gijs Hoppenbrouwers; Martijn Joris | Unverified |
+| [VividWorks](https://www.vividworks.com/) | $547/month | $11.4M company annual revenue estimate (2024); ISO unverified<br>$1M–$10M annual estimate (period unknown); ISO unverified; not comparable | Henrikki Saraspää; Miska Visuri | G2: 4.5/5 |
+| [Zakeke](https://www.zakeke.com/) | $59/month | $12.6M company annual revenue estimate (estimate as of 2024-11); ISO unverified; not comparable | Alvise Biffi | Capterra: 4.9/5<br>G2: 4.6/5 |
+| [Apviz](https://apviz.io/) | Unverified | Undisclosed | Henri Foucaud; Hugo Rimélé; Lionel Liebe; Loïc Muhlmann | Unverified |
+| [AR Code](https://ar-code.com/) | $34.99/month (Object Capture app; web suite Standard $74.17/month annual) | Undisclosed | Unverified | App Store: 4.5/5 |
+| [Zolak](https://zolak.tech/) | On request | Undisclosed | Andrey Koziachiy; Anna Gerish | Unverified |
 
 ### 1.1. Features
 
@@ -53,54 +53,52 @@ A cross means support is not credited; verified absence, unconfirmed and unresea
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [3D Cloud](https://3dcloud.com/) | Furniture and building-product commerce | Unverified | $16.5M company annual revenue estimate (estimate as of 2025-12); ISO unverified; not comparable | Barry Besecker; Beck Besecker | Capterra: 5/5<br>G2: 4.3/5 | Preuves détaillées (privées) |
-| [Cedreo](https://cedreo.com/) | construction, remodeling | $129/month; ISO unverified | $10.5M company annual revenue estimate (estimate as of 2024-10); ISO unverified; not comparable | Mickaël Keromnes | Capterra: 4.4/5<br>G2: 4.6/5<br>Trustpilot: 4.4/5 | Preuves détaillées (privées) |
-| [Customily](https://www.customily.com/) | Made-to-order print, engraving and embroidery preview | $49/month | $3.5M company annual revenue estimate (estimate as of 2024-06); ISO unverified; not comparable | Alejandro Lozdziejski; Martina Möring | G2: 4/5<br>Trustpilot: 4.2/5 | Preuves détaillées (privées) |
-| [EventDraw](https://www.eventdraw.com/) | events, weddings, hotels, conferences | On request | $990K company annual revenue estimate (estimate as of 2025-09); ISO unverified; not comparable | Unverified | Capterra: 4.7/5<br>G2: 5/5 | Preuves détaillées (privées) |
-| [Fittingbox](https://www.fittingbox.com/) | eyewear | $49.17/month | €14.2M company annual revenue (2025); ≈$1,326,280/month average company revenue, not MRR; not comparable | Ariel Choukroun; Benjamin Hakoun | G2: 4.7/5 | Preuves détaillées (privées) |
-| [iScape](https://www.iscapeit.com/) | Landscape design proposals | $25/month | $1.3M company annual revenue estimate (estimate as of 2025-12); ISO unverified; not comparable | Patrick Pozzuto | App Store: 4.6/5<br>Google Play: 2.8/5 | Preuves détaillées (privées) |
-| [mirrAR](https://www.mirrar.com/) | Fashion and beauty virtual try-on | $149/month; ISO unverified | $4M company annual revenue estimate (2025); ISO unverified; not comparable | Lalit Vijay; Meghna Saraogi | G2: 4.7/5 | Preuves détaillées (privées) |
-| [PitchPrint](https://pitchprint.com/) | Print-product customization | $29/month; ISO unverified | $1.1M company annual revenue estimate (2024); ISO unverified; not comparable | Isaac Coker | Capterra: 4.6/5<br>G2: 4/5 | Preuves détaillées (privées) |
-| [Renoworks](https://www.renoworks.com/) | building materials, construction, home exterior | On request | CA$7.74M company annual revenue (2025); ≈$453,969.75/month average company revenue, not MRR; not comparable | Greg Martineau | Capterra: 4/5 | Preuves détaillées (privées) |
-| [Revieve](https://www.revieve.com/faqs) | Virtual makeup for beauty commerce | Unverified | $18.5M company annual revenue estimate (period unknown); ISO unverified; not comparable | Gavin Weigh; Sampo Parkkinen; Samuli Siivinen | Trustpilot legacy marketplace: 3.3/5 | Preuves détaillées (privées) |
-| [ShapeDiver](https://www.shapediver.com/) | Parametric 3D configuration | $223.04/month | $1.4M company annual revenue estimate (2025); ISO unverified; not comparable | Alexander Schiftner; Mathias Höbinger; Mathieu Huard | Capterra: 4.9/5<br>G2: 4.5/5 | Preuves détaillées (privées) |
-| [Smilecloud](https://www.smilecloud.com/) | Dental smile simulation | Unverified | RON 12.53M company annual revenue (2025); ≈$219,410.83/month average company revenue, not MRR; not comparable | Florin Cofar | Unverified | Preuves détaillées (privées) |
-| [Tailoor](https://tailoor.com/) | Fashion and configurable product sales | $94.15/month | €271.75K company annual revenue (2024)<br>$3.4M company annual revenue estimate (estimate as of 2025-12); ISO unverified; not comparable | Unverified | Unverified | Preuves détaillées (privées) |
-| [Vectary](https://www.vectary.com/) | Interactive design presentations | On request | $3.2M company annual revenue estimate (estimate as of 2024-10); ISO unverified; not comparable | Michal Koor; Pavol Sovis | G2: 4.7/5<br>Trustpilot: 2.6/5 | Preuves détaillées (privées) |
-| [Wizart](https://wizart.ai/) | Wall and floor product visualization | Base unverified; White Label option $149/month, Private Label option $224/month, Interactivity option $59/month; ISO unverified | $2.4M company annual revenue estimate (estimate as of 2025-09); ISO unverified; not comparable | Unverified | Capterra: 4.6/5<br>Trustpilot: 3.7/5 | Preuves détaillées (privées) |
-| [3D Changer](https://3dchanger.com/) | Automotive wrap visualization | — (€148 one-time) | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [ArtPlacer](https://www.artplacer.com/) | Art sales visualization | $14/month | Undisclosed | Martin Zaleski; Nicolas Michael | App Store: 3.7/5<br>Google Play: 2.2/5<br>Trustpilot: 3.8/5 | Preuves détaillées (privées) |
-| [Crisalix](https://www.crisalix.com/) | Cosmetic surgery simulation | On request | Undisclosed | Unverified | Google Play: 2.3/5<br>Trustpilot: 3.6/5 | Preuves détaillées (privées) |
-| [DishAR](https://dishar.riksu.co/) | Restaurant AR menus | ₹1,500–₹2,500/month + ₹8,000–₹12,000 setup; indicative range; exact quote varies | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [homeAR](https://www.homear.io/) | off-plan home sales | Unverified | Undisclosed | Richard Penny | App Store: 5/5 | Preuves détaillées (privées) |
-| [Maquette](https://maquetteapp.com/) | Salon hairstyle consultation | $19/month; early-adopter offer; regular minimum unknown; ISO unverified | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [Monumize](https://www.monumize.com/) | Monument inscription preview | — ($49 one-time; ISO unverified) | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [PreVu](https://prevudental.com/) | Dental cosmetic simulation | $149/month; ISO unverified | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [RentSketch](https://rentsketch.com/business/) | Event-rental visual planning | $40.83/month | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [Roomvo](https://get.roomvo.com/) | flooring, rugs, paint, countertops, home decor | Specific indexed bundle, not generic visualizer: $349/month; historical/indexed observations, current minimum unverified; ISO unverified | Undisclosed | Pawel Rajszel | Unverified | Preuves détaillées (privées) |
-| [WrapStudioPro](https://wrapstudiopro.com/) | Wrap-shop proposals | $249/month; ISO unverified | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [3D Cloud](https://3dcloud.com/) | Furniture and building-product commerce | Unverified | $16.5M company annual revenue estimate (estimate as of 2025-12); ISO unverified; not comparable | Barry Besecker; Beck Besecker | Capterra: 5/5<br>G2: 4.3/5 |
+| [Cedreo](https://cedreo.com/) | construction, remodeling | $129/month; ISO unverified | $10.5M company annual revenue estimate (estimate as of 2024-10); ISO unverified; not comparable | Mickaël Keromnes | Capterra: 4.4/5<br>G2: 4.6/5<br>Trustpilot: 4.4/5 |
+| [Customily](https://www.customily.com/) | Made-to-order print, engraving and embroidery preview | $49/month | $3.5M company annual revenue estimate (estimate as of 2024-06); ISO unverified; not comparable | Alejandro Lozdziejski; Martina Möring | G2: 4/5<br>Trustpilot: 4.2/5 |
+| [EventDraw](https://www.eventdraw.com/) | events, weddings, hotels, conferences | On request | $990K company annual revenue estimate (estimate as of 2025-09); ISO unverified; not comparable | Unverified | Capterra: 4.7/5<br>G2: 5/5 |
+| [Fittingbox](https://www.fittingbox.com/) | eyewear | $49.17/month | €14.2M company annual revenue (2025); ≈$1,326,280/month average company revenue, not MRR; not comparable | Ariel Choukroun; Benjamin Hakoun | G2: 4.7/5 |
+| [iScape](https://www.iscapeit.com/) | Landscape design proposals | $25/month | $1.3M company annual revenue estimate (estimate as of 2025-12); ISO unverified; not comparable | Patrick Pozzuto | App Store: 4.6/5<br>Google Play: 2.8/5 |
+| [mirrAR](https://www.mirrar.com/) | Fashion and beauty virtual try-on | $149/month; ISO unverified | $4M company annual revenue estimate (2025); ISO unverified; not comparable | Lalit Vijay; Meghna Saraogi | G2: 4.7/5 |
+| [PitchPrint](https://pitchprint.com/) | Print-product customization | $29/month; ISO unverified | $1.1M company annual revenue estimate (2024); ISO unverified; not comparable | Isaac Coker | Capterra: 4.6/5<br>G2: 4/5 |
+| [Renoworks](https://www.renoworks.com/) | building materials, construction, home exterior | On request | CA$7.74M company annual revenue (2025); ≈$453,969.75/month average company revenue, not MRR; not comparable | Greg Martineau | Capterra: 4/5 |
+| [Revieve](https://www.revieve.com/faqs) | Virtual makeup for beauty commerce | Unverified | $18.5M company annual revenue estimate (period unknown); ISO unverified; not comparable | Gavin Weigh; Sampo Parkkinen; Samuli Siivinen | Trustpilot legacy marketplace: 3.3/5 |
+| [ShapeDiver](https://www.shapediver.com/) | Parametric 3D configuration | $223.04/month | $1.4M company annual revenue estimate (2025); ISO unverified; not comparable | Alexander Schiftner; Mathias Höbinger; Mathieu Huard | Capterra: 4.9/5<br>G2: 4.5/5 |
+| [Smilecloud](https://www.smilecloud.com/) | Dental smile simulation | Unverified | RON 12.53M company annual revenue (2025); ≈$219,410.83/month average company revenue, not MRR; not comparable | Florin Cofar | Unverified |
+| [Tailoor](https://tailoor.com/) | Fashion and configurable product sales | $94.15/month | €271.75K company annual revenue (2024)<br>$3.4M company annual revenue estimate (estimate as of 2025-12); ISO unverified; not comparable | Unverified | Unverified |
+| [Vectary](https://www.vectary.com/) | Interactive design presentations | On request | $3.2M company annual revenue estimate (estimate as of 2024-10); ISO unverified; not comparable | Michal Koor; Pavol Sovis | G2: 4.7/5<br>Trustpilot: 2.6/5 |
+| [Wizart](https://wizart.ai/) | Wall and floor product visualization | Base unverified; White Label option $149/month, Private Label option $224/month, Interactivity option $59/month; ISO unverified | $2.4M company annual revenue estimate (estimate as of 2025-09); ISO unverified; not comparable | Unverified | Capterra: 4.6/5<br>Trustpilot: 3.7/5 |
+| [3D Changer](https://3dchanger.com/) | Automotive wrap visualization | — (€148 one-time) | Undisclosed | Unverified | Unverified |
+| [ArtPlacer](https://www.artplacer.com/) | Art sales visualization | $14/month | Undisclosed | Martin Zaleski; Nicolas Michael | App Store: 3.7/5<br>Google Play: 2.2/5<br>Trustpilot: 3.8/5 |
+| [Crisalix](https://www.crisalix.com/) | Cosmetic surgery simulation | On request | Undisclosed | Unverified | Google Play: 2.3/5<br>Trustpilot: 3.6/5 |
+| [DishAR](https://dishar.riksu.co/) | Restaurant AR menus | ₹1,500–₹2,500/month + ₹8,000–₹12,000 setup; indicative range; exact quote varies | Undisclosed | Unverified | Unverified |
+| [homeAR](https://www.homear.io/) | off-plan home sales | Unverified | Undisclosed | Richard Penny | App Store: 5/5 |
+| [Maquette](https://maquetteapp.com/) | Salon hairstyle consultation | $19/month; early-adopter offer; regular minimum unknown; ISO unverified | Undisclosed | Unverified | Unverified |
+| [Monumize](https://www.monumize.com/) | Monument inscription preview | — ($49 one-time; ISO unverified) | Undisclosed | Unverified | Unverified |
+| [PreVu](https://prevudental.com/) | Dental cosmetic simulation | $149/month; ISO unverified | Undisclosed | Unverified | Unverified |
+| [RentSketch](https://rentsketch.com/business/) | Event-rental visual planning | $40.83/month | Undisclosed | Unverified | Unverified |
+| [Roomvo](https://get.roomvo.com/) | flooring, rugs, paint, countertops, home decor | Specific indexed bundle, not generic visualizer: $349/month; historical/indexed observations, current minimum unverified; ISO unverified | Undisclosed | Pawel Rajszel | Unverified |
+| [WrapStudioPro](https://wrapstudiopro.com/) | Wrap-shop proposals | $249/month; ISO unverified | Undisclosed | Unverified | Unverified |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Perfect Corp / WANNA](https://www.perfectcorp.com/business) | $24/month | $16.3M quarterly group revenue (Q2 2026); ISO unverified<br>$34.3M half year group revenue (H1 2026); ISO unverified<br>$30.4M half year cloud subscriptions revenue (H1 2026); ISO unverified<br>$69.2M company annual revenue reported via GetLatka/StockAnalysis, rounded (2025); ISO unverified; not comparable | Alice H. Chang | G2: 5/5<br>Trustpilot UK company/domain: 1.5/5 | Preuves détaillées (privées) |
-| [WEARFITS](https://wearfits.com/) | $54.92/month | $550K company annual revenue estimate (2025); ISO unverified; not comparable | Unverified | Capterra: 5/5 | Preuves détaillées (privées) |
-| [Camweara](https://camweara.com/) | $35.75/month | Undisclosed | Vedant B Hegde | G2: 4.2/5 | Preuves détaillées (privées) |
-| [FaceTouchUp](https://www.facetouchup.com/) | On request | Undisclosed | Unverified | Google Play: 2.5/5<br>Trustpilot: 4/5 | Preuves détaillées (privées) |
-| [FRIZZAI](https://www.frizzai.com/) | $32.5/month | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [HairHunt Pro](https://hairhunt.app/pro) | $30/month; indexed early-access offer; regular minimum unverified; ISO unverified | Undisclosed | Unverified | Trustpilot: 4/5 | Preuves détaillées (privées) |
-| [REimagineHome](https://www.reimaginehome.ai/) | $14–$99/month; page-title range; qualifying plan price unverified; ISO unverified | Undisclosed | Shital Gohil | Trustpilot: 3.4/5 | Preuves détaillées (privées) |
-| [ReRoom.ai](https://reroom.ai/support/pricing) | $39/month; ISO unverified | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [SmileFy](https://smilefy.com/) | Indexed from-price; exact current preview plan not established: $189/month; Third-party indexed amount, conflicting module scope: $129/month; Historical; checkout now 404: $699/year; Historical annual price; current applicability unverified: $999/year; historical/indexed observations, current minimum unverified; ISO unverified | Undisclosed | Unverified | App Store: 4.1/5 | Preuves détaillées (privées) |
-| [Tilesview](https://tilesview.ai/) | $87/month | Undisclosed | Anand Bhoraniya; Pratik Kundariya | Capterra: 5/5<br>G2: 5/5 | Preuves détaillées (privées) |
-| [WrapMyRide AI](https://wrapmyride.ai/) | Indexed current homepage from-price: $49.99/month; Indexed pricing/terms and 2025-11-25 company release: $199/month; Indexed pricing/terms and 2025-11-25 company release: $299/month; historical/indexed observations, current minimum unverified; ISO unverified | Undisclosed | John Cronin | Unverified | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Perfect Corp / WANNA](https://www.perfectcorp.com/business) | $24/month | $16.3M quarterly group revenue (Q2 2026); ISO unverified<br>$34.3M half year group revenue (H1 2026); ISO unverified<br>$30.4M half year cloud subscriptions revenue (H1 2026); ISO unverified<br>$69.2M company annual revenue reported via GetLatka/StockAnalysis, rounded (2025); ISO unverified; not comparable | Alice H. Chang | G2: 5/5<br>Trustpilot UK company/domain: 1.5/5 |
+| [WEARFITS](https://wearfits.com/) | $54.92/month | $550K company annual revenue estimate (2025); ISO unverified; not comparable | Unverified | Capterra: 5/5 |
+| [Camweara](https://camweara.com/) | $35.75/month | Undisclosed | Vedant B Hegde | G2: 4.2/5 |
+| [FaceTouchUp](https://www.facetouchup.com/) | On request | Undisclosed | Unverified | Google Play: 2.5/5<br>Trustpilot: 4/5 |
+| [FRIZZAI](https://www.frizzai.com/) | $32.5/month | Undisclosed | Unverified | Unverified |
+| [HairHunt Pro](https://hairhunt.app/pro) | $30/month; indexed early-access offer; regular minimum unverified; ISO unverified | Undisclosed | Unverified | Trustpilot: 4/5 |
+| [REimagineHome](https://www.reimaginehome.ai/) | $14–$99/month; page-title range; qualifying plan price unverified; ISO unverified | Undisclosed | Shital Gohil | Trustpilot: 3.4/5 |
+| [ReRoom.ai](https://reroom.ai/support/pricing) | $39/month; ISO unverified | Undisclosed | Unverified | Unverified |
+| [SmileFy](https://smilefy.com/) | Indexed from-price; exact current preview plan not established: $189/month; Third-party indexed amount, conflicting module scope: $129/month; Historical; checkout now 404: $699/year; Historical annual price; current applicability unverified: $999/year; historical/indexed observations, current minimum unverified; ISO unverified | Undisclosed | Unverified | App Store: 4.1/5 |
+| [Tilesview](https://tilesview.ai/) | $87/month | Undisclosed | Anand Bhoraniya; Pratik Kundariya | Capterra: 5/5<br>G2: 5/5 |
+| [WrapMyRide AI](https://wrapmyride.ai/) | Indexed current homepage from-price: $49.99/month; Indexed pricing/terms and 2025-11-25 company release: $199/month; Indexed pricing/terms and 2025-11-25 company release: $299/month; historical/indexed observations, current minimum unverified; ISO unverified | Undisclosed | John Cronin | Unverified |
 
-## 4. Evidence
-
-Detailed evidence.
+## 4. Notes and limitations
 
 The canonical SQL contains 11 researched feature definitions; 11 have verified support for at least one retained product; 10 meet the display threshold of three retained generalists. Below-threshold findings remain in SQL.
 

@@ -17,28 +17,28 @@ Comparison of identifier licensing, legacy-number assignment and provider-operat
 
 One row per provider, not per plan. The only comparable recurring USD figure is UPCGen's dated estimate; institution-wide annual figures are contextual and are not ranked as MRR. Monthly equivalents marked annual require an annual commitment. A currency-unverified amount is not a normalized USD comparison. In price cells, **—** denotes no applicable paid subscription in the documented offer; **Undisclosed** does not mean free. Other dashes mean unestablished information.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [UPCGen](https://upcgen.com/) | $7.50/month, annual | $36 estimated MRR; Sep 2026 snapshot | — | — | Preuves détaillées (privées) |
-| [TEC-IT](https://www.tec-it.com/) | $18.56/month, annual; each tool separately | Undisclosed | — | Trustpilot: 2.6/5 | Preuves détaillées (privées) |
-| [IDAutomation](https://www.idautomation.com/hosted-saas-barcode-generator/) | Undisclosed | Undisclosed | — | — | Preuves détaillées (privées) |
-| [EAN Studio](https://ean-studio.com/) | $4.48/month, annual | Undisclosed | — | — | Preuves détaillées (privées) |
-| [Zebralines](https://zebralines.io/) | Undisclosed minimum; $14/month option, currency unverified | Undisclosed | — | — | Preuves détaillées (privées) |
-| [BarcodeGenerator.ai](https://barcodegenerator.ai/) | $15/month; currency unverified | Undisclosed | — | — | Preuves détaillées (privées) |
-| [GS1 US](https://www.gs1us.org/) | $20.83/month equivalent, initial year; currency unverified | $188,763,487 institutional revenue; FY Dec 2024; currency unverified | — | Trustpilot: 1.5/5 (organization)<br>G2: 4.5/5 (Data Hub) | Preuves détaillées (privées) |
-| [GS1 UK](https://www.gs1uk.org/) | $5.57/month equivalent, annual; eligibility applies | GBP 15,314,031 company turnover; FY Jun 2025; filing caveat | — | Trustpilot: 2.5/5 | Preuves détaillées (privées) |
-| [Nationwide Barcode](https://nationwidebarcode.com/) | — | Undisclosed | Phil Peretz | Trustpilot: 2.5/5 | Preuves détaillées (privées) |
-| [BuyABarcode](https://buyabarcode.com/) | — | Undisclosed | [Erik Quisling](https://x.com/ErikQuisling) | Trustpilot: 4.9/5<br>Medical Device Directory: 5/5 (one 2023 review) | Preuves détaillées (privées) |
-| [Bar Codes Talk](https://www.barcodestalk.com/) | — | Undisclosed | — | Trustpilot: 4.5/5 | Preuves détaillées (privées) |
-| [Speedy Barcodes](https://speedybarcodes.com/) | — | Undisclosed | — | Trustpilot: 4.7/5 | Preuves détaillées (privées) |
-| [Simply Barcodes](https://www.simplybarcodes.com/) | — | Undisclosed | — | — | Preuves détaillées (privées) |
-| [EZUPC](https://ezupc.com/) | — | Undisclosed | — | Trustpilot: 3.2/5 | Preuves détaillées (privées) |
-| [International Barcodes Network](https://internationalbarcodes.com/) | Undisclosed | Undisclosed | — | — | Preuves détaillées (privées) |
-| [Barcodes Mania](https://barcodesmania.com/) | — | Undisclosed | — | Trustpilot: 3.8/5 | Preuves détaillées (privées) |
-| [Barcode Mint](https://barcodemint.com/) | — | Undisclosed | — | — | Preuves détaillées (privées) |
-| [BarcodeDesk](https://barcodedesk.com/) | — | Undisclosed | — | — | Preuves détaillées (privées) |
-| [Barcode Lane](https://barcodelane.com/) | Undisclosed; covered subscription scope unresolved | Undisclosed | — | — | Preuves détaillées (privées) |
-| [Bar Code Graphics](https://www.barcode.graphics/) | Undisclosed hosted subscription minimum | Undisclosed | Bob Verb | Capterra: 5/5<br>G2: 5/5<br>BBB: 1/5 (ISBN; 2022) | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [UPCGen](https://upcgen.com/) | $7.50/month, annual | $36 estimated MRR; Sep 2026 snapshot | — | — |
+| [TEC-IT](https://www.tec-it.com/) | $18.56/month, annual; each tool separately | Undisclosed | — | Trustpilot: 2.6/5 |
+| [IDAutomation](https://www.idautomation.com/hosted-saas-barcode-generator/) | Undisclosed | Undisclosed | — | — |
+| [EAN Studio](https://ean-studio.com/) | $4.48/month, annual | Undisclosed | — | — |
+| [Zebralines](https://zebralines.io/) | Undisclosed minimum; $14/month option, currency unverified | Undisclosed | — | — |
+| [BarcodeGenerator.ai](https://barcodegenerator.ai/) | $15/month; currency unverified | Undisclosed | — | — |
+| [GS1 US](https://www.gs1us.org/) | $20.83/month equivalent, initial year; currency unverified | $188,763,487 institutional revenue; FY Dec 2024; currency unverified | — | Trustpilot: 1.5/5 (organization)<br>G2: 4.5/5 (Data Hub) |
+| [GS1 UK](https://www.gs1uk.org/) | $5.57/month equivalent, annual; eligibility applies | GBP 15,314,031 company turnover; FY Jun 2025; filing caveat | — | Trustpilot: 2.5/5 |
+| [Nationwide Barcode](https://nationwidebarcode.com/) | — | Undisclosed | Phil Peretz | Trustpilot: 2.5/5 |
+| [BuyABarcode](https://buyabarcode.com/) | — | Undisclosed | [Erik Quisling](https://x.com/ErikQuisling) | Trustpilot: 4.9/5<br>Medical Device Directory: 5/5 (one 2023 review) |
+| [Bar Codes Talk](https://www.barcodestalk.com/) | — | Undisclosed | — | Trustpilot: 4.5/5 |
+| [Speedy Barcodes](https://speedybarcodes.com/) | — | Undisclosed | — | Trustpilot: 4.7/5 |
+| [Simply Barcodes](https://www.simplybarcodes.com/) | — | Undisclosed | — | — |
+| [EZUPC](https://ezupc.com/) | — | Undisclosed | — | Trustpilot: 3.2/5 |
+| [International Barcodes Network](https://internationalbarcodes.com/) | Undisclosed | Undisclosed | — | — |
+| [Barcodes Mania](https://barcodesmania.com/) | — | Undisclosed | — | Trustpilot: 3.8/5 |
+| [Barcode Mint](https://barcodemint.com/) | — | Undisclosed | — | — |
+| [BarcodeDesk](https://barcodedesk.com/) | — | Undisclosed | — | — |
+| [Barcode Lane](https://barcodelane.com/) | Undisclosed; covered subscription scope unresolved | Undisclosed | — | — |
+| [Bar Code Graphics](https://www.barcode.graphics/) | Undisclosed hosted subscription minimum | Undisclosed | Bob Verb | Capterra: 5/5<br>G2: 5/5<br>BBB: 1/5 (ISBN; 2022) |
 
 ### 1.1. Features
 
@@ -73,18 +73,18 @@ Label layouts means supplied templates or a dedicated composition/printing workf
 
 Narrower hosted barcode/label workflows; installed-only products and third-party tools are not credited as the provider's hosted offer. The first paid tier may concern its generator or label product rather than its API; API access can require a higher tier.
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [ActiveBarcode](https://www.activebarcode.com/rest/) | Hosted barcode/label API | Undisclosed | Undisclosed | — | — | Preuves détaillées (privées) |
-| [Barcodesoft](https://www.barcodesoft.com/en/cloud-barcode-api-web-service) | Hosted barcode/label API | $23.76/month, annual | Undisclosed | Daniel Yang | — | Preuves détaillées (privées) |
-| [Labelary](https://labelary.com/barcodes/api.html) | Hosted barcode/label API | Displayed $44/month equivalent, annual; currency unverified | Undisclosed | — | — | Preuves détaillées (privées) |
-| [BarcodeAPI.org](https://barcodeapi.org/) | Hosted barcode/label API | Undisclosed | Undisclosed | — | — | Preuves détaillées (privées) |
-| [Gookit](https://gookit.co/) | Hosted barcode/label API | Unresolved: $5.99/30 days vs $7.99/month | Undisclosed | — | — | Preuves détaillées (privées) |
-| [BatchLabel](https://batch-label.com/) | Hosted barcode/label API | $11.19/month, annual | Undisclosed | — | — | Preuves détaillées (privées) |
-| [Barcode Labels](https://barcodelabels.io/) | Hosted barcode/label API | Undisclosed | Undisclosed | — | — | Preuves détaillées (privées) |
-| [Labelixa](https://labelixa.com/) | Hosted barcode/label API | $7.50/month, annual | Undisclosed | — | — | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [ActiveBarcode](https://www.activebarcode.com/rest/) | Hosted barcode/label API | Undisclosed | Undisclosed | — | — |
+| [Barcodesoft](https://www.barcodesoft.com/en/cloud-barcode-api-web-service) | Hosted barcode/label API | $23.76/month, annual | Undisclosed | Daniel Yang | — |
+| [Labelary](https://labelary.com/barcodes/api.html) | Hosted barcode/label API | Displayed $44/month equivalent, annual; currency unverified | Undisclosed | — | — |
+| [BarcodeAPI.org](https://barcodeapi.org/) | Hosted barcode/label API | Undisclosed | Undisclosed | — | — |
+| [Gookit](https://gookit.co/) | Hosted barcode/label API | Unresolved: $5.99/30 days vs $7.99/month | Undisclosed | — | — |
+| [BatchLabel](https://batch-label.com/) | Hosted barcode/label API | $11.19/month, annual | Undisclosed | — | — |
+| [Barcode Labels](https://barcodelabels.io/) | Hosted barcode/label API | Undisclosed | Undisclosed | — | — |
+| [Labelixa](https://labelixa.com/) | Hosted barcode/label API | $7.50/month, annual | Undisclosed | — | — |
 
-## 4. Evidence
+## 4. Notes and limitations
 
 Detailed canonical evidence contains sources, actual actions and dates, offer restrictions, all 34 features and unresolved checks. The prior 21-offer/20-provider edition and its corrections remain recoverable in Git history; the revised comparison does not duplicate TEC-IT's company figures across its two independently priced tools.
 

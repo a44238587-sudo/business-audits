@@ -15,18 +15,16 @@ This revision compares dedicated mobile applications that initiate acquisition o
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [PDFScanner Neo](https://www.pdfscannerapp.com/neo/) | $3.75/month | Undisclosed | Felix Rotthowe (provider/developer) | App Store: 2.0/5 | Preuves détaillées (privées) |
-| [ScanBridge](https://github.com/Chrisimx/ScanBridge) | — | Undisclosed | Christian Nagel (developer) | — | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [PDFScanner Neo](https://www.pdfscannerapp.com/neo/) | $3.75/month | Undisclosed | Felix Rotthowe (provider/developer) | App Store: 2.0/5 |
+| [ScanBridge](https://github.com/Chrisimx/ScanBridge) | — | Undisclosed | Christian Nagel (developer) | — |
 
 ### 1.1. Features
 
 The inventory contains 41 researched features, 33 verified for at least one retained product and zero eligible for display; 82 retained-product assessments comprise 49 verified supports and 33 unconfirmed capabilities. No feature matrix is displayed: only two generalists are retained, below the required three-product support threshold. The complete researched inventory, including unconfirmed capabilities and offer restrictions, remains in SQL. Scanner settings are distinguished from export-workflow presets; hardware-dependent support is not a compatibility test.
 
-## 4. Evidence
-
-Detailed evidence.
+## 4. Notes and limitations
 
 **Pricing and ratings.** Neo’s displayed price is the 6 October US annual offer, $44.99 divided by 12; its 2.0/5 rating came from four US reviews on that date. Current indexed ratings conflict and were not substituted for a fresh direct store reading. ScanBridge’s one-time purchase was observed at $1.99 in the US and €1.79 in Belgium; free distribution is separate. No aggregate ScanBridge rating was visible; this is not proof of zero reviews worldwide.
 

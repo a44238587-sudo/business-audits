@@ -17,15 +17,15 @@ Last modified: 3 November 2026.
 
 Specialists whose evidenced core offer is agent email infrastructure. Pending qualification is not exclusion. No comparable current USD MRR is established, so no revenue ranking is implied.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [AgentMail](https://www.agentmail.to/) | $16/month equivalent; annual commitment | Undisclosed | Haakam Aujla, Michael Kim, Adi Singh | Capterra: 4.7/5 | Preuves détaillées (privées) |
-| [OpenMail](https://openmail.sh/) | ≈$10.07/month (€9) | Undisclosed | Jokūbas Vaičiulis, Armandas Vaičikauskas | SourceForge: 5/5 | Preuves détaillées (privées) |
-| [Dead Simple Email](https://deadsimple.email/) | $5/month | Undisclosed | Bridget Burch | Trustpilot: 4/5<br>Capterra: 5/5 (6 Oct 2026) | Preuves détaillées (privées) |
-| [Pidgeon](https://pidgeon.ai/) | ≈$22.39/month (€20) | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [MailKite](https://mailkite.dev/) | Undisclosed | Undisclosed | Gabirieli Lalasava | Not verified | Preuves détaillées (privées) |
-| [SentFromAI](https://sentfrom.ai/) | 19 dollars/month; currency unverified | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [Agentboxd / Homingbox](https://agentboxd.com/) | Undisclosed; current free beta | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [AgentMail](https://www.agentmail.to/) | $16/month equivalent; annual commitment | Undisclosed | Haakam Aujla, Michael Kim, Adi Singh | Capterra: 4.7/5 |
+| [OpenMail](https://openmail.sh/) | ≈$10.07/month (€9) | Undisclosed | Jokūbas Vaičiulis, Armandas Vaičikauskas | SourceForge: 5/5 |
+| [Dead Simple Email](https://deadsimple.email/) | $5/month | Undisclosed | Bridget Burch | Trustpilot: 4/5<br>Capterra: 5/5 (6 Oct 2026) |
+| [Pidgeon](https://pidgeon.ai/) | ≈$22.39/month (€20) | Undisclosed | Not verified | Not verified |
+| [MailKite](https://mailkite.dev/) | Undisclosed | Undisclosed | Gabirieli Lalasava | Not verified |
+| [SentFromAI](https://sentfrom.ai/) | 19 dollars/month; currency unverified | Undisclosed | Not verified | Not verified |
+| [Agentboxd / Homingbox](https://agentboxd.com/) | Undisclosed; current free beta | Undisclosed | Not verified | Not verified |
 
 ### 1.1. Features
 
@@ -45,11 +45,11 @@ Specialists whose evidenced core offer is agent email infrastructure. Pending qu
 
 Agent-driven email testing is narrower than a general outbound email service.
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Mailloop](https://mailloop.io/) | Agent-driven email testing | Minimum undisclosed; $12 monthly option | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Mailloop](https://mailloop.io/) | Agent-driven email testing | Minimum undisclosed; $12 monthly option | Undisclosed | Not verified | Not verified |
 
-## 4. Evidence
+## 4. Notes and limitations
 
 Detailed canonical SQL evidence records actual searches, native and permitted-fallback outcomes, source dates, original metrics, calculations, identities, all 69 feature definitions and 552 retained candidate/feature assessments. Historical records used in this revision identify their exact Git revision, file and record; the replaced legacy evidence remains recoverable in Git history. The database uses the unchanged mandatory research schema, not legacy or hidden verification tables.
 

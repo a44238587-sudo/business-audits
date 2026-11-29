@@ -18,13 +18,13 @@ The requested Julio Pliego app is documented in [Requested reference: Olive Food
 
 Retain specialist operators whose core offer matches food-product scanning. Dietary-fit specialists and AI-first label interpretation appear separately. Cosmetic scanning is recorded when bundled but is not a separate market. Publisher identity and broader parent-company relationships are preserved in SQL.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Yuka](https://yuka.io/en/) | $0.83/month | [$11,884,771 subscription sales (2025)](https://yuka.io/en/independence/) | Julie Chapon; François Martin; Benoît Martin | App Store: 4.8/5 (US)<br>Google Play: 4.7/5 (US) | Preuves détaillées (privées) |
-| [Open Food Facts](https://world.openfoodfacts.org/) | — | Undisclosed | Stéphane Gigandet; Pierre Slamich | App Store: 4.4/5 (US)<br>Google Play: 4/5 (US) | Preuves détaillées (privées) |
-| [CodeCheck](https://www.codecheck.info/) | Unverified† | Undisclosed | Roman Bleichenbacher | App Store: 4.6/5 (DE)<br>Google Play: 4.1/5 (DE) | Preuves détaillées (privées) |
-| [Underneath](https://tryunderneath.com/) | $4.17/month | Undisclosed | Thanos Rokkas | App Store: 5/5 (US) | Preuves détaillées (privées) |
-| [Senti](https://sentiapp.io/) | $1.87/month | Undisclosed | Unverified | App Store: 5/5 (GB) | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Yuka](https://yuka.io/en/) | $0.83/month | [$11,884,771 subscription sales (2025)](https://yuka.io/en/independence/) | Julie Chapon; François Martin; Benoît Martin | App Store: 4.8/5 (US)<br>Google Play: 4.7/5 (US) |
+| [Open Food Facts](https://world.openfoodfacts.org/) | — | Undisclosed | Stéphane Gigandet; Pierre Slamich | App Store: 4.4/5 (US)<br>Google Play: 4/5 (US) |
+| [CodeCheck](https://www.codecheck.info/) | Unverified† | Undisclosed | Roman Bleichenbacher | App Store: 4.6/5 (DE)<br>Google Play: 4.1/5 (DE) |
+| [Underneath](https://tryunderneath.com/) | $4.17/month | Undisclosed | Thanos Rokkas | App Store: 5/5 (US) |
+| [Senti](https://sentiapp.io/) | $1.87/month | Undisclosed | Unverified | App Store: 5/5 (GB) |
 
 ### 1.1. Features
 
@@ -40,20 +40,20 @@ Only capabilities supported by at least three generalists appear. Support may re
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Fig](https://foodisgood.com/) | Allergies / dietary fit | Unverified† | Undisclosed | Maxwell Rebarber; Andrew Hollar | App Store: 4.7/5 (US)<br>Google Play: 4.6/5 (US) | Preuves détaillées (privées) |
-| [Spoonful](https://spoonfulapp.com/) | Allergies / low-FODMAP | $2.50/month | Undisclosed | Deepa Krishnan; Sam Laber | Google Play: 3.6/5 (US) | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Fig](https://foodisgood.com/) | Allergies / dietary fit | Unverified† | Undisclosed | Maxwell Rebarber; Andrew Hollar | App Store: 4.7/5 (US)<br>Google Play: 4.6/5 (US) |
+| [Spoonful](https://spoonfulapp.com/) | Allergies / low-FODMAP | $2.50/month | Undisclosed | Deepa Krishnan; Sam Laber | Google Play: 3.6/5 (US) |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Nomi](https://nomiapp.io/) | $1.43/month | Undisclosed | Stuart Raines (product creator) | App Store: 4.7/5 (GB) | Preuves détaillées (privées) |
-| [Snackwise](https://snackwise.app/) | $4.17/month | Undisclosed | Unverified | App Store: 5/5 (US) | Preuves détaillées (privées) |
-| [Labelz AI](https://labelzai.app/) | $3.33/month | Undisclosed | Unverified | No public score | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Nomi](https://nomiapp.io/) | $1.43/month | Undisclosed | Stuart Raines (product creator) | App Store: 4.7/5 (GB) |
+| [Snackwise](https://snackwise.app/) | $4.17/month | Undisclosed | Unverified | App Store: 5/5 (US) |
+| [Labelz AI](https://labelzai.app/) | $3.33/month | Undisclosed | Unverified | No public score |
 
-## 4. Evidence
+## 4. Notes and limitations
 
 Detailed evidence and canonical SQL. Sources, exact searches, identity decisions, prices, dates, feature restrictions, review controls and unavailable checks are recorded there.
 

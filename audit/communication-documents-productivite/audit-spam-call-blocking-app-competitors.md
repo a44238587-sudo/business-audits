@@ -13,21 +13,21 @@ Last modified: 3 November 2026.
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Call Control](https://www.callcontrol.com/) | $2.50/month (annual commitment) | Undisclosed | Ben Sharpe | App Store: 4.5/5<br>Google Play: 4.0/5 | Preuves détaillées (privées) |
-| [CallApp](https://callapp.com/) | $2.50/month (annual commitment; eligibility unverified) | Undisclosed | Amit On; Oded Volovitz | App Store: 4.6/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [CallerID: Phone Call Blocker (Sync.ME)](https://play.google.com/store/apps/details?id=me.sync.callerid) | Not verified | Undisclosed | Ken (Chen) Vinner; Shlomo Unger | Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Eyecon Caller ID & Spam Block](https://www.eyecon-app.com/) | $0.67/month (annual commitment; eligibility unverified) | Undisclosed | Yuval; Erez | App Store: 4.5/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Getcontact](https://getcontact.com/) | $2.83/month | Undisclosed | Not verified | App Store: 4.4/5<br>Google Play: 4.0/5 | Preuves détaillées (privées) |
-| [Hiya Spam Blocker](https://www.hiya.com/products/apps/hiya-spam-blocker) | $2.08/month (annual commitment) | Undisclosed | Alex Algard | App Store: 4.5/5<br>Google Play: 3.9/5 | Preuves détaillées (privées) |
-| [Livecaller](https://www.livecallerid.com/) | Not verified | Undisclosed | Ken (Chen) Vinner; Shlomo Unger | App Store: 4.1/5 | Preuves détaillées (privées) |
-| [Mr. Number](https://apps.apple.com/us/app/mr-number-lookup-call-block/id1047334922) | $2.08/month (annual commitment) | Undisclosed | Jason Devitt; Mike Wells | App Store: 4.6/5<br>Google Play: 3.9/5 | Preuves détaillées (privées) |
-| [Nomorobo](https://www.nomorobo.com/) | $1.67/month (annual commitment) | Undisclosed | Aaron Foss | App Store: 4.5/5<br>Google Play: 3.5/5 | Preuves détaillées (privées) |
-| [Numbuster](https://numbuster.com/) | Not verified | Undisclosed | Not verified | App Store: 4.4/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Sync.ME](https://sync.me/) | $2.50/month (annual commitment; eligibility unverified) | Undisclosed | Ken (Chen) Vinner; Shlomo Unger | App Store: 4.4/5<br>Google Play: 3.9/5 | Preuves détaillées (privées) |
-| [Truecaller](https://www.truecaller.com/) | $0.99/month | Undisclosed | Alan Mamedi; Nami Zarringhalam | App Store: 4.4/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [Whoscall](https://whoscall.com/) | $0.99/month | Undisclosed | Jeff Kuo; Jackie Cheng; Reiny Song | App Store: 4.7/5<br>Google Play: 2.9/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Call Control](https://www.callcontrol.com/) | $2.50/month (annual commitment) | Undisclosed | Ben Sharpe | App Store: 4.5/5<br>Google Play: 4.0/5 |
+| [CallApp](https://callapp.com/) | $2.50/month (annual commitment; eligibility unverified) | Undisclosed | Amit On; Oded Volovitz | App Store: 4.6/5<br>Google Play: 4.3/5 |
+| [CallerID: Phone Call Blocker (Sync.ME)](https://play.google.com/store/apps/details?id=me.sync.callerid) | Not verified | Undisclosed | Ken (Chen) Vinner; Shlomo Unger | Google Play: 4.3/5 |
+| [Eyecon Caller ID & Spam Block](https://www.eyecon-app.com/) | $0.67/month (annual commitment; eligibility unverified) | Undisclosed | Yuval; Erez | App Store: 4.5/5<br>Google Play: 4.5/5 |
+| [Getcontact](https://getcontact.com/) | $2.83/month | Undisclosed | Not verified | App Store: 4.4/5<br>Google Play: 4.0/5 |
+| [Hiya Spam Blocker](https://www.hiya.com/products/apps/hiya-spam-blocker) | $2.08/month (annual commitment) | Undisclosed | Alex Algard | App Store: 4.5/5<br>Google Play: 3.9/5 |
+| [Livecaller](https://www.livecallerid.com/) | Not verified | Undisclosed | Ken (Chen) Vinner; Shlomo Unger | App Store: 4.1/5 |
+| [Mr. Number](https://apps.apple.com/us/app/mr-number-lookup-call-block/id1047334922) | $2.08/month (annual commitment) | Undisclosed | Jason Devitt; Mike Wells | App Store: 4.6/5<br>Google Play: 3.9/5 |
+| [Nomorobo](https://www.nomorobo.com/) | $1.67/month (annual commitment) | Undisclosed | Aaron Foss | App Store: 4.5/5<br>Google Play: 3.5/5 |
+| [Numbuster](https://numbuster.com/) | Not verified | Undisclosed | Not verified | App Store: 4.4/5<br>Google Play: 4.3/5 |
+| [Sync.ME](https://sync.me/) | $2.50/month (annual commitment; eligibility unverified) | Undisclosed | Ken (Chen) Vinner; Shlomo Unger | App Store: 4.4/5<br>Google Play: 3.9/5 |
+| [Truecaller](https://www.truecaller.com/) | $0.99/month | Undisclosed | Alan Mamedi; Nami Zarringhalam | App Store: 4.4/5<br>Google Play: 4.4/5 |
+| [Whoscall](https://whoscall.com/) | $0.99/month | Undisclosed | Jeff Kuo; Jackie Cheng; Reiny Song | App Store: 4.7/5<br>Google Play: 2.9/5 |
 
 ### 1.1. Features
 
@@ -51,20 +51,18 @@ Last modified: 3 November 2026.
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [tellows](https://www.tellows.com/) | Community scoring; regional offline lists | $1.25/month (annual commitment) | Undisclosed | Stefan Rick; Christian Anton; Denis Thomas | App Store: 4.5/5<br>Google Play: 3.9/5 | Preuves détaillées (privées) |
-| [YouMail](https://www.youmail.com/) | Voicemail-first filtering | $5.99/month | Undisclosed | David Key | App Store: 4.7/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [tellows](https://www.tellows.com/) | Community scoring; regional offline lists | $1.25/month (annual commitment) | Undisclosed | Stefan Rick; Christian Anton; Denis Thomas | App Store: 4.5/5<br>Google Play: 3.9/5 |
+| [YouMail](https://www.youmail.com/) | Voicemail-first filtering | $5.99/month | Undisclosed | David Key | App Store: 4.7/5<br>Google Play: 4.3/5 |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Hiya AI Phone](https://www.hiya.com/products/apps/hiya-ai-phone) | $8.33/month (annual commitment) | Undisclosed | Alex Algard | App Store: 4.0/5<br>Google Play: 3.0/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Hiya AI Phone](https://www.hiya.com/products/apps/hiya-ai-phone) | $8.33/month (annual commitment) | Undisclosed | Alex Algard | App Store: 4.0/5<br>Google Play: 3.0/5 |
 
-## 4. Evidence
-
-Detailed evidence, using the mandatory research schema and executable SQL.
+## 4. Notes and limitations
 
 - Coverage: 119 candidates examined, 16 retained, 65 excluded, 0 duplicates and 38 examined uncertainties. All 67 previously unresolved leads received an evidence-linked decision or a specific remaining limit; this included all 38 incidental discoveries. No further candidate expansion was performed. The retained scope has 51 blocked mandatory obligations and is not presented as fully complete.
 - Remaining qualification limits, grouped by their primary reason: 7 identity unresolved; 3 exact primary page unavailable; 4 open-source commercial entity unestablished; 2 current app availability or scope unestablished; 22 main company activity or ultimate ownership unestablished. These are researched ambiguities, not an unprocessed candidate queue; individual attempts and source failures are in SQL.

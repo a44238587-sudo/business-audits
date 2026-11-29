@@ -20,14 +20,14 @@ Prices are USD monthly equivalents of the lowest recurring offers whose amount a
 - **AI-native:** adaptive/AI-based singing workflows, including PitchHighway's neural pitch analysis and external-assistant integration. This does not imply autonomous teaching in every feature.
 - Each retained product appears once. The SQL also preserves individually reasoned exclusions and unresolved leads; they are not counted as retained competitors.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Audition Vocal Toolbox](https://auditionvocaltoolbox.com/) | $3.33/month | iOS: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 5.0/5 | Preuves détaillées (privées) |
-| [Erol Singer’s Studio](https://www.erolstudios.com/singers-studio-voice-and-ear-training/) | $4.17/month | iOS: &lt;$5K<br>Estimated store revenue¹ | Arda Erol | App Store: 4.8/5 | Preuves détaillées (privées) |
-| [Time to Sing](https://time-to-sing.app/) | $8.99/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 5.0/5 | Preuves détaillées (privées) |
-| [Vocal Coach Singer](https://vocalcoach.com/) | $1.67/month | iOS: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.6/5 | Preuves détaillées (privées) |
-| [VoiceUp](https://www.voiceup.info/) | $2.50/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 5.0/5 | Preuves détaillées (privées) |
-| [Academy of Voice](https://www.academyofvoice.com/) | $6.99/month | Undisclosed | Emily Anna Bridges | No verified rating | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Audition Vocal Toolbox](https://auditionvocaltoolbox.com/) | $3.33/month | iOS: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 5.0/5 |
+| [Erol Singer’s Studio](https://www.erolstudios.com/singers-studio-voice-and-ear-training/) | $4.17/month | iOS: &lt;$5K<br>Estimated store revenue¹ | Arda Erol | App Store: 4.8/5 |
+| [Time to Sing](https://time-to-sing.app/) | $8.99/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 5.0/5 |
+| [Vocal Coach Singer](https://vocalcoach.com/) | $1.67/month | iOS: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.6/5 |
+| [VoiceUp](https://www.voiceup.info/) | $2.50/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 5.0/5 |
+| [Academy of Voice](https://www.academyofvoice.com/) | $6.99/month | Undisclosed | Emily Anna Bridges | No verified rating |
 
 ### 1.1. Features
 
@@ -44,27 +44,27 @@ Prices are USD monthly equivalents of the lowest recurring offers whose amount a
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Estill Exercises](https://estillvoice.com/estill-exercises-app/) | Singing-technique exercises | $9.99/month | iOS: &lt;$5K<br>Android: $6K<br>Estimated store revenue¹ | EVI founding partners:<br>Mary McDonald Klimek<br>Kimberly Steinhauer | App Store: 5.0/5 | Preuves détaillées (privées) |
-| [Amsel](https://amselapp.com/) | Custom singing warmup routines | $2.58/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.4/5<br>Google Play: 3.4/5 | Preuves détaillées (privées) |
-| [Pitchy](https://pitchysing.app/) | Singing pitch practice with imported songs | $3.00/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.6/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [The Vocal Coach](https://thevocalcoach.com/) | Coach-guided singing warmups | $5.00/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.0/5<br>Google Play: 2.8/5 | Preuves détaillées (privées) |
-| [Vocal Warmups With Kathleen](https://www.warmupswithkathleen.com/) | Coach-led singing warmup playlists | $3.33/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.5/5<br>Google Play: 3.1/5 | Preuves détaillées (privées) |
-| [Warm Me Up!](https://www.warm-me-up.com/) | Vocal warmup routines | — | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.0/5<br>Google Play: 4.1/5 | Preuves détaillées (privées) |
-| [Estill Voiceprint](https://estillvoice.com/estillvoiceprint/) | Singing acoustic feedback | Not verified | Undisclosed | EVI founding partners:<br>Mary McDonald Klimek<br>Kimberly Steinhauer | No verified rating | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Estill Exercises](https://estillvoice.com/estill-exercises-app/) | Singing-technique exercises | $9.99/month | iOS: &lt;$5K<br>Android: $6K<br>Estimated store revenue¹ | EVI founding partners:<br>Mary McDonald Klimek<br>Kimberly Steinhauer | App Store: 5.0/5 |
+| [Amsel](https://amselapp.com/) | Custom singing warmup routines | $2.58/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.4/5<br>Google Play: 3.4/5 |
+| [Pitchy](https://pitchysing.app/) | Singing pitch practice with imported songs | $3.00/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.6/5<br>Google Play: 4.2/5 |
+| [The Vocal Coach](https://thevocalcoach.com/) | Coach-guided singing warmups | $5.00/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.0/5<br>Google Play: 2.8/5 |
+| [Vocal Warmups With Kathleen](https://www.warmupswithkathleen.com/) | Coach-led singing warmup playlists | $3.33/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.5/5<br>Google Play: 3.1/5 |
+| [Warm Me Up!](https://www.warm-me-up.com/) | Vocal warmup routines | — | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 4.0/5<br>Google Play: 4.1/5 |
+| [Estill Voiceprint](https://estillvoice.com/estillvoiceprint/) | Singing acoustic feedback | Not verified | Undisclosed | EVI founding partners:<br>Mary McDonald Klimek<br>Kimberly Steinhauer | No verified rating |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Sing Sharp](https://www.singsharp.com/) | $8.33/month | iOS: $30K<br>Android: &lt;$5K<br>Estimated store revenue¹ | John Lee | App Store: 4.3/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [PitchHighway](https://pitchhighway.com/) | $4.17/month | iOS: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 5.0/5 | Preuves détaillées (privées) |
-| [Riyaz](https://riyazapp.com/) | $6.67/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Gopala Krishna Koduri<br>Sankalp Gulati<br>Xavier Serra | App Store: 4.4/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Singing Carrots](https://singingcarrots.com/) | $10.00/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | [Sergey Kuhne](https://x.com/kyunez) | App Store: 4.0/5<br>Trustpilot: 4.1/5 | Preuves détaillées (privées) |
-| [Voice Alchemy Academy](https://www.voicealchemyacademy.com/) | Not verified | Undisclosed | Julia | No verified rating | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Sing Sharp](https://www.singsharp.com/) | $8.33/month | iOS: $30K<br>Android: &lt;$5K<br>Estimated store revenue¹ | John Lee | App Store: 4.3/5<br>Google Play: 4.3/5 |
+| [PitchHighway](https://pitchhighway.com/) | $4.17/month | iOS: &lt;$5K<br>Estimated store revenue¹ | Not verified | App Store: 5.0/5 |
+| [Riyaz](https://riyazapp.com/) | $6.67/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | Gopala Krishna Koduri<br>Sankalp Gulati<br>Xavier Serra | App Store: 4.4/5<br>Google Play: 4.3/5 |
+| [Singing Carrots](https://singingcarrots.com/) | $10.00/month | iOS: &lt;$5K<br>Android: &lt;$5K<br>Estimated store revenue¹ | [Sergey Kuhne](https://x.com/kyunez) | App Store: 4.0/5<br>Trustpilot: 4.1/5 |
+| [Voice Alchemy Academy](https://www.voicealchemyacademy.com/) | Not verified | Undisclosed | Julia | No verified rating |
 
-## 4. Evidence
+## 4. Notes and limitations
 
 Detailed evidence uses the unchanged canonical research schema: 15 tables, 137 columns and 10 views. Compatible earlier observations retain exact Git/source provenance and their actual dates; they are not presented as newly executed research. Shared observations can satisfy multiple requirements without becoming multiple real searches.
 

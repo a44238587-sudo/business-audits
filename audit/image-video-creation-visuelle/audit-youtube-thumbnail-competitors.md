@@ -23,18 +23,16 @@ No feature matrix is displayed: there are no retained generalists. The SQL conta
 
 ## 2. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Pikzels](https://pikzels.com/) | $28/month (currency unconfirmed) | Undisclosed | [Dorian van Boven](https://x.com/notdvb) | Trustpilot: 4.7/5 (profile), 4.6/5 (search)<br>G2: 4.0/5 (search) | Preuves détaillées (privées) |
-| [ThumbnailMaker.so](https://www.thumbnailmaker.so/) | $10/month (currency unconfirmed; indexed) | Undisclosed | Aymane Senhaji | Undisclosed | Preuves détaillées (privées) |
-| [ThumbnailPilot](https://thumbnailpilot.com/) | $37/month (currency unconfirmed) | Undisclosed | — | Undisclosed | Preuves détaillées (privées) |
-| [Thumbpilot](https://thumbpilot.app/en) | — | Undisclosed | — | Undisclosed | Preuves détaillées (privées) |
-| [VisualKit](https://www.visualkit.app/) | $20/month | Undisclosed | — | Undisclosed | Preuves détaillées (privées) |
-| [WThumb](https://wthumb.co/) | $9/month | Undisclosed | — | Undisclosed | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Pikzels](https://pikzels.com/) | $28/month (currency unconfirmed) | Undisclosed | [Dorian van Boven](https://x.com/notdvb) | Trustpilot: 4.7/5 (profile), 4.6/5 (search)<br>G2: 4.0/5 (search) |
+| [ThumbnailMaker.so](https://www.thumbnailmaker.so/) | $10/month (currency unconfirmed; indexed) | Undisclosed | Aymane Senhaji | Undisclosed |
+| [ThumbnailPilot](https://thumbnailpilot.com/) | $37/month (currency unconfirmed) | Undisclosed | — | Undisclosed |
+| [Thumbpilot](https://thumbpilot.app/en) | — | Undisclosed | — | Undisclosed |
+| [VisualKit](https://www.visualkit.app/) | $20/month | Undisclosed | — | Undisclosed |
+| [WThumb](https://wthumb.co/) | $9/month | Undisclosed | — | Undisclosed |
 
-## 3. Evidence
-
-Detailed evidence.
+## 3. Notes and limitations
 
 **Coverage and selection:** Six offers are retained from 157 candidate records; 13 are excluded and 138 remain pending. The work examined 54 current qualification dossiers and reused compatible historical decisions. Adjacent offers, uncertain identities and other non-priority leads remain expressly unverified. Pending does not mean unsuitable, inactive or absent. The six retained offers do not establish the size of the whole market. ThumbnailPilot and Thumbpilot are distinct products.
 

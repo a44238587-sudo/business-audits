@@ -8,29 +8,29 @@ Dernière vérification : 31 octobre 2026.
 
 ## 1. Généralistes
 
-| Produit<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> | Preuves<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Submagic](https://www.submagic.co/) | $12.00/mois (annuel) | $666 666,67 équiv. MRR (ARR, juin 2025) | David Zitoun, Tsi-fei Chan | Trustpilot: 4.5/5<br>G2: 4.6/5<br>Capterra: 5/5 | Preuves détaillées (privées) |
-| [Vizard](https://vizard.ai/) | $14.50/mois (annuel) | $83 333,33 équiv. MRR (ARR, déc. 2024) | [Gary Zhang](https://x.com/GaryZhangVizard) | App Store: 4.8/5<br>Trustpilot: 4.7/5<br>G2: 4.7/5<br>Capterra: 4.9/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [2short.ai](https://2short.ai/) | $9.90/mois | Non divulgué | [Sam Jasik](https://x.com/samjasik) | G2: 4.5/5 | Preuves détaillées (privées) |
-| [Bytecap](https://bytecap.io/) | $15.00/mois | Non divulgué | [Ali Mansour](https://x.com/alzz30) | Trustpilot: 3.7/5 | Preuves détaillées (privées) |
-| [Checksub](https://checksub.com/) | $12.00/mois (annuel) | Non divulgué | Florian Stègre | Trustpilot: 2.9/5<br>G2: 4.7/5<br>Capterra: 5/5 | Preuves détaillées (privées) |
-| [Clipped](https://clipped.cc/) | $9.99/mois | Non divulgué | Non établis | Aucune note confirmée | Preuves détaillées (privées) |
-| [Cut.Pro](https://cut.pro/) | $9.89/mois | Non divulgué | Lucas Toledo | Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Flowjin](https://www.flowjin.com/) | $9.50/mois (annuel) | Mensuel non établi<br>CA annuel estimé : $550 k | Sheida Mirjahani, Shahrzad Mirjahani, Ali Mirjahani, Farzin Fadamin, Hamidreza Rahimi | G2: 4.7/5 | Preuves détaillées (privées) |
-| [Kaptioned](https://kaptioned.com/) | $4.17/mois (annuel) | Non divulgué | Non établis | Google Play: 3.9/5 | Preuves détaillées (privées) |
-| [KeyMo](https://www.usekeymo.com/) | $10.00/mois (annuel) | Non divulgué | [Rakshit](https://x.com/rakshit_yadav19) | Aucune note confirmée | Preuves détaillées (privées) |
-| [Klap](https://klap.app/) | $14.00/mois (annuel) | ARR : $1 M, date non établie | [Théo Champion](https://x.com/deletethistheo), [Victor Timsit](https://x.com/VictorTimsit) | Trustpilot: 3.7/5<br>G2: 4.8/5<br>Capterra: 5/5 | Preuves détaillées (privées) |
-| [OpusClip](https://www.opus.pro/) | $14.50/mois (annuel) | Mensuel non établi<br>CA annuel estimé : $10,3 M ; voir revenus stores ci-dessous | [Young Zhao](https://x.com/opusyoung), [Grace Wang](https://x.com/Grace_Opus) | App Store: 4.9/5<br>Trustpilot: 4/5<br>G2: 4.6/5<br>Capterra (Opus Clip): 3.6/5<br>Google Play: 2.7/5 | Preuves détaillées (privées) |
-| [Overlap](https://overlap.ai/) | — | Mensuel non établi<br>CA annuel estimé : $660 k | [Jonathan Baer](https://x.com/jbaerofficial), [Casey Traina](https://x.com/caseytraina) | Aucune note confirmée | Preuves détaillées (privées) |
-| [quso.ai](https://quso.ai/) | $19.00/mois (annuel) | Mensuel non établi<br>CA annuel : $47,2 M déclaré / $3,7 M estimé, contradictoires | [Vedant Maheshwari](https://x.com/vedantm_), [Kushagra Pandya](https://x.com/TsainGra) | Trustpilot: 3.2/5<br>G2: 5/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [reap](https://reap.video/) | $9.99/mois (annuel) | Non divulgué | [Usama Abid](https://x.com/usamaabidj) | Trustpilot: 3.8/5<br>G2: 5/5 | Preuves détaillées (privées) |
-| [SendShort](https://sendshort.ai/) | $15.00/mois (annuel) | Non divulgué | [Romain Cerezo](https://x.com/RoMCrZ), [Vincent Alonzi](https://x.com/Bixentee_) | Trustpilot: 2.1/5 | Preuves détaillées (privées) |
-| [Spikes Studio](https://www.spikes.studio/) | $32.99/mois | Mensuel non établi<br>CA annuel estimé : $1,4 M | Gal Yoffi, Ron Korenianski | Trustpilot: 2.3/5 | Preuves détaillées (privées) |
-| [Ssemble](https://www.ssemble.com/) | $6.00/mois (annuel) | Non divulgué | Eric Lee | Trustpilot: 3.3/5<br>G2: 3.5/5 | Preuves détaillées (privées) |
-| [Subera](https://subera.io/) | $8.99/mois | Non divulgué | Non établis | Google Play: 3.3/5 | Preuves détaillées (privées) |
-| [Wisecut](https://wisecut.ai/) | $15.75/mois (annuel) | Non divulgué | Ivo Machado, Vicente Machado | Trustpilot (app.wisecut.ai): 2.9/5<br>Trustpilot (wisecut.video): 3.7/5<br>G2 (Wisecut): 4.6/5<br>Capterra (Wisecut): 4.7/5 | Preuves détaillées (privées) |
-| [Zubtitle](https://zubtitle.com/) | $15.83/mois (annuel) | Mensuel non établi<br>CA annuel estimé : $1,4 M | Baird Hall, Jay McAliley | Trustpilot: 3.7/5<br>G2: 4.5/5<br>Capterra: 4.8/5 | Preuves détaillées (privées) |
+| Produit<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Submagic](https://www.submagic.co/) | $12.00/mois (annuel) | $666 666,67 équiv. MRR (ARR, juin 2025) | David Zitoun, Tsi-fei Chan | Trustpilot: 4.5/5<br>G2: 4.6/5<br>Capterra: 5/5 |
+| [Vizard](https://vizard.ai/) | $14.50/mois (annuel) | $83 333,33 équiv. MRR (ARR, déc. 2024) | [Gary Zhang](https://x.com/GaryZhangVizard) | App Store: 4.8/5<br>Trustpilot: 4.7/5<br>G2: 4.7/5<br>Capterra: 4.9/5<br>Google Play: 4.5/5 |
+| [2short.ai](https://2short.ai/) | $9.90/mois | Non divulgué | [Sam Jasik](https://x.com/samjasik) | G2: 4.5/5 |
+| [Bytecap](https://bytecap.io/) | $15.00/mois | Non divulgué | [Ali Mansour](https://x.com/alzz30) | Trustpilot: 3.7/5 |
+| [Checksub](https://checksub.com/) | $12.00/mois (annuel) | Non divulgué | Florian Stègre | Trustpilot: 2.9/5<br>G2: 4.7/5<br>Capterra: 5/5 |
+| [Clipped](https://clipped.cc/) | $9.99/mois | Non divulgué | Non établis | Aucune note confirmée |
+| [Cut.Pro](https://cut.pro/) | $9.89/mois | Non divulgué | Lucas Toledo | Google Play: 4.7/5 |
+| [Flowjin](https://www.flowjin.com/) | $9.50/mois (annuel) | Mensuel non établi<br>CA annuel estimé : $550 k | Sheida Mirjahani, Shahrzad Mirjahani, Ali Mirjahani, Farzin Fadamin, Hamidreza Rahimi | G2: 4.7/5 |
+| [Kaptioned](https://kaptioned.com/) | $4.17/mois (annuel) | Non divulgué | Non établis | Google Play: 3.9/5 |
+| [KeyMo](https://www.usekeymo.com/) | $10.00/mois (annuel) | Non divulgué | [Rakshit](https://x.com/rakshit_yadav19) | Aucune note confirmée |
+| [Klap](https://klap.app/) | $14.00/mois (annuel) | ARR : $1 M, date non établie | [Théo Champion](https://x.com/deletethistheo), [Victor Timsit](https://x.com/VictorTimsit) | Trustpilot: 3.7/5<br>G2: 4.8/5<br>Capterra: 5/5 |
+| [OpusClip](https://www.opus.pro/) | $14.50/mois (annuel) | Mensuel non établi<br>CA annuel estimé : $10,3 M ; voir revenus stores ci-dessous | [Young Zhao](https://x.com/opusyoung), [Grace Wang](https://x.com/Grace_Opus) | App Store: 4.9/5<br>Trustpilot: 4/5<br>G2: 4.6/5<br>Capterra (Opus Clip): 3.6/5<br>Google Play: 2.7/5 |
+| [Overlap](https://overlap.ai/) | — | Mensuel non établi<br>CA annuel estimé : $660 k | [Jonathan Baer](https://x.com/jbaerofficial), [Casey Traina](https://x.com/caseytraina) | Aucune note confirmée |
+| [quso.ai](https://quso.ai/) | $19.00/mois (annuel) | Mensuel non établi<br>CA annuel : $47,2 M déclaré / $3,7 M estimé, contradictoires | [Vedant Maheshwari](https://x.com/vedantm_), [Kushagra Pandya](https://x.com/TsainGra) | Trustpilot: 3.2/5<br>G2: 5/5<br>Google Play: 4.7/5 |
+| [reap](https://reap.video/) | $9.99/mois (annuel) | Non divulgué | [Usama Abid](https://x.com/usamaabidj) | Trustpilot: 3.8/5<br>G2: 5/5 |
+| [SendShort](https://sendshort.ai/) | $15.00/mois (annuel) | Non divulgué | [Romain Cerezo](https://x.com/RoMCrZ), [Vincent Alonzi](https://x.com/Bixentee_) | Trustpilot: 2.1/5 |
+| [Spikes Studio](https://www.spikes.studio/) | $32.99/mois | Mensuel non établi<br>CA annuel estimé : $1,4 M | Gal Yoffi, Ron Korenianski | Trustpilot: 2.3/5 |
+| [Ssemble](https://www.ssemble.com/) | $6.00/mois (annuel) | Non divulgué | Eric Lee | Trustpilot: 3.3/5<br>G2: 3.5/5 |
+| [Subera](https://subera.io/) | $8.99/mois | Non divulgué | Non établis | Google Play: 3.3/5 |
+| [Wisecut](https://wisecut.ai/) | $15.75/mois (annuel) | Non divulgué | Ivo Machado, Vicente Machado | Trustpilot (app.wisecut.ai): 2.9/5<br>Trustpilot (wisecut.video): 3.7/5<br>G2 (Wisecut): 4.6/5<br>Capterra (Wisecut): 4.7/5 |
+| [Zubtitle](https://zubtitle.com/) | $15.83/mois (annuel) | Mensuel non établi<br>CA annuel estimé : $1,4 M | Baird Hall, Jay McAliley | Trustpilot: 3.7/5<br>G2: 4.5/5<br>Capterra: 4.8/5 |
 
 ### 1.1. Fonctionnalités
 
@@ -62,14 +62,12 @@ Dernière vérification : 31 octobre 2026.
 
 ## 2. Niches
 
-| Produit<br> | Niche<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> | Preuves<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [StreamLadder](https://streamladder.com/) | Streams de jeux | $12.50/mois (annuel) | Non divulgué | Non établis | Trustpilot: 3.7/5<br>Google Play: 4.7/5<br>App Store: 4.8/5 | Preuves détaillées (privées) |
-| [Medal](https://medal.tv/) | Clips de jeux | Tarif applicable non établi | Mensuel non établi<br>CA annuel estimé : $18,2 M | [Pim de Witte](https://x.com/PimDeWitte), [Joshua Lipson](https://x.com/mrgalkon), Iggy Harmsen | Trustpilot: 3.6/5<br>Google Play: 4.8/5<br>App Store: 4.7/5 | Preuves détaillées (privées) |
+| Produit<br> | Niche<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [StreamLadder](https://streamladder.com/) | Streams de jeux | $12.50/mois (annuel) | Non divulgué | Non établis | Trustpilot: 3.7/5<br>Google Play: 4.7/5<br>App Store: 4.8/5 |
+| [Medal](https://medal.tv/) | Clips de jeux | Tarif applicable non établi | Mensuel non établi<br>CA annuel estimé : $18,2 M | [Pim de Witte](https://x.com/PimDeWitte), [Joshua Lipson](https://x.com/mrgalkon), Iggy Harmsen | Trustpilot: 3.6/5<br>Google Play: 4.8/5<br>App Store: 4.7/5 |
 
-## 4. Preuves
-
-Preuves détaillées et synthèses fonctionnelles.
+## 4. Notes et limites
 
 16 critères examinés, 16 confirmés pour au moins une offre, 15 affichés car étayés chez au moins trois généralistes. Les 23 synthèses concises et 368 évaluations restent dans le SQL.
 

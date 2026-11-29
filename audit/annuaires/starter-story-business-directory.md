@@ -621,7 +621,7 @@ Native queries were used only to discover public case-study pages. Search snippe
 
 ### 4.4. Canonical Evidence and Interpretation
 
-The Preuves détaillées (privées) uses the unchanged canonical schema: 17 tables, 11 views, 8 explicit indexes and 1 trigger. All 398 candidates and 398 selection decisions are represented, with actual offer types, historical founder attributions and compatible financial evidence. Candidate IDs B001–B398 remain stable. Source classes are retained in discovery and selection records; they do not become generalist/AI-native competitive categories. The SQL's required `niche` classification records each retained business's sector, not a claim that these unrelated businesses compete.
+All 398 candidates and 398 selection decisions are represented, with actual offer types, historical founder attributions and compatible financial evidence. Candidate IDs B001–B398 remain stable. Source classes are retained in discovery and selection records; they do not become generalist/AI-native competitive categories. The SQL's required `niche` classification records each retained business's sector, not a claim that these unrelated businesses compete.
 
 **Exact migration provenance.** The complete previous report was read and matched byte for byte against commit ed326fa (blob `d7e361cf036dfe779c5382a8a618439aa8261c39`). The canonical evidence path returned an actual GitHub 404 before creation. Compatible facts point to that exact report record through `origine_reference`; unsupported or incompatible details remain recoverable in Git rather than hidden in a legacy SQL table. The old source-type restriction was already corrected on 18 October 2026; it is not a current blocker.
 

@@ -95,9 +95,9 @@ Les limites d’accès et d’attribution restent explicites dans les preuves. L
 | [Video Blade](https://video-blade.com/) | Histoires et clips musicaux | Non vérifié | Non divulgué | Non vérifiés | Aucune note vérifiée | Video Blade — preuves |
 | [Wisecut](https://www.wisecut.ai/) | Montage de prises de parole | [$15.75/mois](https://wisecut.ai/pricing) | Non divulgué | Vicente Machado; Ivo Machado | [Capterra: 4.7/5](https://www.capterra.com/p/236150/Wisecutvideo/)<br>[G2: 4.6/5](https://www.g2.com/products/wisecut-video/reviews)<br>[Trustpilot (app.wisecut.ai): 2.9/5](https://www.trustpilot.com/review/app.wisecut.ai)<br>[Trustpilot (wisecut.video): 3.7/5](https://www.trustpilot.com/review/wisecut.video) | Wisecut — preuves |
 
-## 4. Preuves
+## 4. Notes et limites
 
-Preuves détaillées et recherches. Les données compatibles des 10 et 11 octobre 2026 sont reprises avec leur provenance exacte ; les nouvelles recherches sont datées du 12 octobre 2026. Les dates propres à chaque observation restent dans les preuves.
+Les données compatibles des 10 et 11 octobre 2026 sont reprises avec leur provenance exacte ; les nouvelles recherches sont datées du 12 octobre 2026. Les dates propres à chaque observation restent dans les preuves.
 
 - **Sélection :** Cutaway et NewTake restent à vérifier et ne sont pas classés parmi les produits retenus : leurs fonctions correspondent au besoin, mais l’activité principale de leur opérateur n’est pas suffisamment établie. VN est écarté après confirmation de son éditeur Ubiquiti, principalement actif dans les réseaux ; LightCut est écarté après l’annonce officielle de son arrêt.
 - **Couverture fonctionnelle :** 32 fonctions recherchées, 30 confirmées pour au moins un produit et 29 affichées. Les 1248 couples produit–fonction sont renseignés, dont 460 présences documentées ; les fonctions sous le seuil restent dans les preuves. Aucune fonction n’est créditée à partir du seul nom d’un outil.

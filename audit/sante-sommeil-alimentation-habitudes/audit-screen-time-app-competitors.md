@@ -11,16 +11,16 @@ Last modified: 3 November 2026.
 
 Only qualified, subject-focused businesses are included below. Generalists are alphabetical because no admissible, economically dated MRR figure is available for these products.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [BePresent](https://www.bepresentapp.com/) | $2.08/month† | Undisclosed | Jack Winston; Charles Winston | App Store: 4.8/5<br>Google Play: 4.8/5 | Preuves détaillées (privées) |
-| [Clearspace](https://www.getclearspace.com/) | $3.75/month† | Undisclosed | Royce Branning; Oliver Hill | App Store: 4.7/5<br>Google Play (US, Spanish): 4.6/5 | Preuves détaillées (privées) |
-| [FocusMe](https://focusme.com/) | $2.08/month† | Undisclosed | Jon Rumens; Vladimir Druts (historical cofounder) | App Store: 5.0/5 (1 rating)<br>Google Play: no rating displayed | Preuves détaillées (privées) |
-| [Freedom](https://freedom.to/) | $3.33/month | Undisclosed | Fred Stutzman | App Store: 4.4/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [Jomo](https://jomo.so/) | $1.25/month§ | Undisclosed | Laureline; Thomas | App Store: 4.8/5 | Preuves détaillées (privées) |
-| [one sec](https://one-sec.app/) | $1.67/month† | Undisclosed | Frederik Riedel | App Store: 4.8/5<br>Google Play: 4.8/5 | Preuves détaillées (privées) |
-| [Opal](https://www.opal.so/) | $4.17/month† | Undisclosed | Kenneth Schlenker; Matt Davenport | App Store: 4.7/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [ScreenZen](https://screenzen.co/) | — | Undisclosed | Scott Harvey (product creator) | App Store: 4.9/5<br>Google Play (Japan): 4.7/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [BePresent](https://www.bepresentapp.com/) | $2.08/month† | Undisclosed | Jack Winston; Charles Winston | App Store: 4.8/5<br>Google Play: 4.8/5 |
+| [Clearspace](https://www.getclearspace.com/) | $3.75/month† | Undisclosed | Royce Branning; Oliver Hill | App Store: 4.7/5<br>Google Play (US, Spanish): 4.6/5 |
+| [FocusMe](https://focusme.com/) | $2.08/month† | Undisclosed | Jon Rumens; Vladimir Druts (historical cofounder) | App Store: 5.0/5 (1 rating)<br>Google Play: no rating displayed |
+| [Freedom](https://freedom.to/) | $3.33/month | Undisclosed | Fred Stutzman | App Store: 4.4/5<br>Google Play: 4.6/5 |
+| [Jomo](https://jomo.so/) | $1.25/month§ | Undisclosed | Laureline; Thomas | App Store: 4.8/5 |
+| [one sec](https://one-sec.app/) | $1.67/month† | Undisclosed | Frederik Riedel | App Store: 4.8/5<br>Google Play: 4.8/5 |
+| [Opal](https://www.opal.so/) | $4.17/month† | Undisclosed | Kenneth Schlenker; Matt Davenport | App Store: 4.7/5<br>Google Play: 4.7/5 |
+| [ScreenZen](https://screenzen.co/) | — | Undisclosed | Scott Harvey (product creator) | App Store: 4.9/5<br>Google Play (Japan): 4.7/5 |
 
 ### 1.1. Features
 
@@ -43,18 +43,18 @@ Allowlist — Opal, Freedom. Location rules — Opal. Physical unlock — Jomo.
 
 Qustodio has dated ARR-derived MRR and appears first. The remaining products have no admissible comparable MRR and are listed alphabetically.
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Qustodio](https://www.qustodio.com/) | Parental controls | $4.58/month† | ≈$1.76M MRR derived from $21.1M ARR (Dec 31, 2025) | Eduardo Cruz; Josh Gabel; Josep Gaspar | App Store (parent, US): 4.2/5<br>Google Play (parent, US): 3.6/5<br>App Store (child, US): 2.2/5<br>Google Play (child, Germany): 2.5/5 | Preuves détaillées (privées) |
-| [Brick](https://getbrick.app/) | Physical-key blocking | — | Undisclosed | TJ Driver; Zach Nasgowitz | App Store: 4.9/5<br>Google Play: 4.9/5 | Preuves détaillées (privées) |
-| [Kidslox](https://kidslox.com/) | Parental controls | ≈$2.92/month‡ | Undisclosed | Viktor Yevpak; other historical cofounder attributions unconfirmed | App Store US: 4.3/5<br>Google Play US: 4.0/5 | Preuves détaillées (privées) |
-| [minimalist phone](https://www.minimalistphone.com/) | Minimalist launcher | $0.83/month† | Undisclosed | Martin Morávek | App Store: 4.6/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Mobicip](https://www.mobicip.com/) | Parental controls | $2.99/month | Undisclosed | Suren Ramasubbu | App Store US: 3.3/5<br>Google Play US: 2.6/5 | Preuves détaillées (privées) |
-| [Unpluq](https://www.unpluq.com/) | Physical-key blocking | $5.00/month† | Undisclosed | Jorn Rigter; Tim Smits; Caroline Cadwell | App Store: 4.8/5<br>Google Play (NL): 4.3/5 | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Qustodio](https://www.qustodio.com/) | Parental controls | $4.58/month† | ≈$1.76M MRR derived from $21.1M ARR (Dec 31, 2025) | Eduardo Cruz; Josh Gabel; Josep Gaspar | App Store (parent, US): 4.2/5<br>Google Play (parent, US): 3.6/5<br>App Store (child, US): 2.2/5<br>Google Play (child, Germany): 2.5/5 |
+| [Brick](https://getbrick.app/) | Physical-key blocking | — | Undisclosed | TJ Driver; Zach Nasgowitz | App Store: 4.9/5<br>Google Play: 4.9/5 |
+| [Kidslox](https://kidslox.com/) | Parental controls | ≈$2.92/month‡ | Undisclosed | Viktor Yevpak; other historical cofounder attributions unconfirmed | App Store US: 4.3/5<br>Google Play US: 4.0/5 |
+| [minimalist phone](https://www.minimalistphone.com/) | Minimalist launcher | $0.83/month† | Undisclosed | Martin Morávek | App Store: 4.6/5<br>Google Play: 4.7/5 |
+| [Mobicip](https://www.mobicip.com/) | Parental controls | $2.99/month | Undisclosed | Suren Ramasubbu | App Store US: 3.3/5<br>Google Play US: 2.6/5 |
+| [Unpluq](https://www.unpluq.com/) | Physical-key blocking | $5.00/month† | Undisclosed | Jorn Rigter; Tim Smits; Caroline Cadwell | App Store: 4.8/5<br>Google Play (NL): 4.3/5 |
 
-## 4. Evidence
+## 4. Notes and limitations
 
-Detailed evidence. **Pricing:** USD amounts are monthly equivalents requiring annual payment. Mobicip explicitly advertises $2.99/month billed annually, up to five devices. † denotes a public US-iOS annual SKU whose current checkout availability, eligibility and sometimes tier scope remain unverified. Opal’s $4.17† uses a $49.99 annual SKU; its ordinary web offer is $99.99/year. Jomo (§) is student-only, renewed each school year; its ordinary tier is $29.99/year ($2.50/month). Regional offers may differ. Kidslox (‡) uses French Basic at €31.30/year for one supervised device and the [ECB's 12 October 2026 rate](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html), 1 EUR = 1.1181 USD, giving approximately $2.92/month. ScreenZen is free with voluntary donations; Brick is a $59 one-time device with its companion app included. Full terms remain in SQL.
+**Pricing:** USD amounts are monthly equivalents requiring annual payment. Mobicip explicitly advertises $2.99/month billed annually, up to five devices. † denotes a public US-iOS annual SKU whose current checkout availability, eligibility and sometimes tier scope remain unverified. Opal’s $4.17† uses a $49.99 annual SKU; its ordinary web offer is $99.99/year. Jomo (§) is student-only, renewed each school year; its ordinary tier is $29.99/year ($2.50/month). Regional offers may differ. Kidslox (‡) uses French Basic at €31.30/year for one supervised device and the [ECB's 12 October 2026 rate](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html), 1 EUR = 1.1181 USD, giving approximately $2.92/month. ScreenZen is free with voluntary donations; Brick is a $59 one-time device with its companion app included. Full terms remain in SQL.
 
 **Metrics:** Qustodio's [disclosed $21.1M exit ARR](https://announcements.asx.com.au/asxpdf/20260226/pdf/06wsk0fvs7zrr0.pdf) at 31 December 2025 yields approximately $1.76M MRR by division by 12; this is derived, not separately reported MRR or parent-group revenue. The 29 retained-product Worldwide Sensor Tower cards show an unanchored “Last Month”; their raw figures are displayed separately below and excluded from the MRR ranking. No stores or parent/child apps are aggregated. Other revenue cells are therefore Undisclosed. Unpluq's [FY2025 consolidated revenue](https://uploads.wefunder.com/uploads/form_c/158487/remote_files/7920141-1D7Eu1bhiStfrtqmu6PQ5rrE/UNPLUQ_CONSOLIDATED_FINANCIALS_31_DEC_2025.pdf) of $172,148 is ordinary annual revenue, not ARR or MRR, and is not monthlyized. No personal X profile was sufficiently verified to link.
 

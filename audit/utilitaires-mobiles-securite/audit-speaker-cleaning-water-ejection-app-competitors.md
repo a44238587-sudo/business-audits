@@ -15,9 +15,9 @@ Last modified: 3 November 2026.
 
 **Selection:** companies must principally focus on this subject. WORLD LABS is the explicit user-requested exception: its diversified publisher is not presented as a pure player. Physical speaker, earpiece, microphone, charging/data connector, headphone-jack and SIM/SD-opening claims are in scope; storage/RAM cleaners are not.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Speaker Cleaner · WORLD LABS](https://apps.apple.com/us/app/speaker-cleaner-eject-water/id6761820807) | $2.92/month equivalent; $34.99/year, iOS US | Estimated store revenue, Worldwide · Last Month:<br>iOS $100K–$500K<br>Android $5K–$50K | Not established | App Store US: 4.3/5<br>Google Play US: 4.5/5<br>Google Play India: 4.1/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Speaker Cleaner · WORLD LABS](https://apps.apple.com/us/app/speaker-cleaner-eject-water/id6761820807) | $2.92/month equivalent; $34.99/year, iOS US | Estimated store revenue, Worldwide · Last Month:<br>iOS $100K–$500K<br>Android $5K–$50K | Not established | App Store US: 4.3/5<br>Google Play US: 4.5/5<br>Google Play India: 4.1/5 |
 
 The [iOS](https://app.sensortower.com/overview/6761820807?country=US) and [Android](https://app.sensortower.com/overview/com.clean.speaker.ejectwater?country=US) profiles were read on 31 October. These are separate ranges, not MRR, company revenue or values to average/sum. “Last Month” does not identify a verified calendar month. Earlier $200K/$30K observations remain dated historical facts, not a growth comparison. Google Play’s native India and public-browser US contexts differ; neither rating replaces the other.
 
@@ -27,14 +27,14 @@ The [iOS](https://app.sensortower.com/overview/6761820807?country=US) and [Andro
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Fix My Speakers](https://fixmyspeakers.com/) | Browser speaker tones/tests | —; free web tool | Undisclosed | Not established; Joseph Maxim is documented as creator, not automatically a company founder | Native-store ratings not applicable | Preuves détaillées (privées) |
-| [Fix My Speaker](https://fixmyspeaker.net/) | Browser speaker/earpiece tones | —; free web tool | Undisclosed | Not established | Native-store ratings not applicable | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Fix My Speakers](https://fixmyspeakers.com/) | Browser speaker tones/tests | —; free web tool | Undisclosed | Not established; Joseph Maxim is documented as creator, not automatically a company founder | Native-store ratings not applicable |
+| [Fix My Speaker](https://fixmyspeaker.net/) | Browser speaker/earpiece tones | —; free web tool | Undisclosed | Not established | Native-store ratings not applicable |
 
 These are distinct browser implementations, not attributed native-store namesakes or proven SaaS services.
 
-## 4. Evidence
+## 4. Notes and limitations
 
 Canonical research and evidence.
 

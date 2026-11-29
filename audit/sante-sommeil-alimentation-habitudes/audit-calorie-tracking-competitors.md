@@ -21,43 +21,43 @@ The requested **Olive Food Scanner by Julio Pliego** was rechecked against its [
 
 Prices below are the lowest observed period-labelled paid subscriptions, normalized monthly; a listed SKU is not a guaranteed offer to every new subscriber. `Unverified` means the minimum could not be established; `—` means no app subscription applies. Ratings are separate mobile-store observations, not pooled company reviews.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Journable](https://www.journable.com/) | $3.33/month | $80,000 MRR (Mar 2026) | Steve Hoyek<br>Georges El Khoury | App Store: 4.8/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Foodnoms](https://foodnoms.com) | $3.33/month | $50,000 historical MRR | Ryan Wesley (formerly Ryan Ashcraft) | App Store: 4.7/5 | Preuves détaillées (privées) |
-| [Mahlzait](https://www.mahlzait.de/) | $2.79/month | $2,215 reported MRR | Ruslan Adilgereev | App Store (DE): 4.7/5 | Preuves détaillées (privées) |
-| [Caldef AI](https://caldefapp.com/) | Unverified | $280 net MRR | Cedric Drilon Isubol | — | Preuves détaillées (privées) |
-| [AI Calorie Calculator](https://calorie-calculator.app/) | — | Undisclosed | Amirul Azizi Anuar | App Store: 4.8/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [asken (Japan)](https://www.asken.jp) | $2.32/month | Undisclosed | 天辰 次郎 | App Store (JP): 4.4/5 | Preuves détaillées (privées) |
-| [Cal AI](https://www.calai.app/) | Unverified | Undisclosed | Zach Yadegari<br>Henry Langmack<br>Blake Anderson<br>Jake Castillo | App Store: 4.8/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [Cali - AI Nutrition Tracker](https://caliaiapp.com/en) | $1.92/month | Undisclosed | Not verified | App Store: 4.6/5 | Preuves détaillées (privées) |
-| [Calomeal / カロミル](https://www.calomeal.com/) | $1.52/month | Undisclosed | Shigeyuki Tanahashi<br>Kodai Aman | App Store (JP): 4.5/5<br>Google Play: 4/5 | Preuves détaillées (privées) |
-| [Calorik](https://www.calorik.ai/) | $2.50/month | Undisclosed | Brad<br>Taylor | App Store: 4.9/5 | Preuves détaillées (privées) |
-| [Caltrac](https://caltrac.ai/) | — | Undisclosed | Not verified | — | Preuves détaillées (privées) |
-| [Cronometer](https://cronometer.com) | $5.00/month | Undisclosed | Aaron Davidson<br>Spencer D’Amelio<br>Brian Doherty | App Store: 4.8/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Dine4Fit / Kalorické Tabulky](https://www.dine4fit.com/?lang=en) | $2.92/month | Undisclosed | Tomáš Pětivoký | App Store: 4.7/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [fatsecret](https://www.fatsecret.com) | $3.25/month | Undisclosed | Lenny Moses<br>Rodney Moses | App Store: 4.7/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Fddb](https://fddb.info) | $1.21/month | Undisclosed | Thomas Bohlmann | App Store: 4.6/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Fitatu](https://www.fitatu.com/en) | Unverified | Undisclosed | Wojciech Wrzaskała<br>Dominik Golenia | App Store: 4.8/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [FitBee](https://fitbee.app/) | $5.00/month | Undisclosed | Not verified | App Store: 4.8/5 | Preuves détaillées (privées) |
-| [Fitia](https://fitia.app/) | $4.50/month | Undisclosed | Piero Linares<br>Ulises Olave | App Store: 4.9/5<br>Google Play: 4.9/5 | Preuves détaillées (privées) |
-| [Foodvisor](https://www.foodvisor.io/) | $14.99/month | Undisclosed | Charles Boes<br>Yann Giret<br>Gabriel Samain<br>Aurore Tran | App Store: 4.6/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Formo - Calorie Counter](https://priorityapps.dev/) | $1.50/month | Undisclosed | Ruslan Moroziuk<br>Illia Nakonechnyi | — | Preuves détaillées (privées) |
-| [Hoot](https://www.hootfitness.com/) | $1.67/month | Undisclosed | Patrick McCarthy | App Store: 4.8/5 | Preuves détaillées (privées) |
-| [Lifesum](https://lifesum.com) | $8.33/month | Undisclosed | Tove Westlund<br>Martin Wählby<br>Marcus Gners<br>Henrik Torstensson | App Store: 4.6/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [Lose It!](https://www.loseit.com) | $6.67/month | Undisclosed | Charles Teague<br>[JJ Allaire](https://x.com/fly_upside_down)<br>Paul DiCristina | App Store: 4.8/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [MyFitnessPal](https://www.myfitnesspal.com) | $4.17/month | Undisclosed | Mike Lee<br>Albert Lee | App Store: 4.7/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [MyFoodData](https://www.myfooddata.com) | $2.50/month | Undisclosed | Paul House | App Store: 4.5/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [MyNetDiary](https://www.mynetdiary.com) | $5.00/month | Undisclosed | Sergey Oreshko<br>Vasili Smaliak | App Store: 4.8/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [NutriShot AI](https://www.nutrishotai.com/) | $2.50/month | Undisclosed | Quest | App Store: 4.8/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [Nutrola](https://nutrola.app/) | Unverified | Undisclosed | Not verified | App Store: 4.5/5<br>Google Play: 4/5 | Preuves détaillées (privées) |
-| [OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | — | Undisclosed | Simon Oppowa | App Store: 4.3/5<br>Google Play: 3.5/5 | Preuves détaillées (privées) |
-| [PlateAI by MyNetDiary](https://www.plateai.com/) | $5.00/month | Undisclosed | Not verified | App Store: 4.7/5<br>Google Play: 3.7/5 | Preuves détaillées (privées) |
-| [PlateLens](https://platelens.app/) | $2.92/month | Undisclosed | Not verified | App Store: 4.7/5 | Preuves détaillées (privées) |
-| [SnapCalorie](https://www.snapcalorie.com/) | $12.42/month | Undisclosed | Wade Norris<br>Scott Baron | App Store: 4.7/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [Trackbie](https://trackbie.com/) | Unverified | Undisclosed | Not verified | — | Preuves détaillées (privées) |
-| [Welling AI Nutrition Assistant](https://www.welling.ai/) | $4.92/month | Undisclosed | Philip Man<br>Irwin Billing | App Store: 4.8/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [YAZIO](https://www.yazio.com/en) | $1.99/month | Undisclosed | Sebastian Weber<br>[Florian Weißenstein](https://x.com/flobox) | App Store: 4.7/5<br>Google Play: 4.1/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Journable](https://www.journable.com/) | $3.33/month | $80,000 MRR (Mar 2026) | Steve Hoyek<br>Georges El Khoury | App Store: 4.8/5<br>Google Play: 4.7/5 |
+| [Foodnoms](https://foodnoms.com) | $3.33/month | $50,000 historical MRR | Ryan Wesley (formerly Ryan Ashcraft) | App Store: 4.7/5 |
+| [Mahlzait](https://www.mahlzait.de/) | $2.79/month | $2,215 reported MRR | Ruslan Adilgereev | App Store (DE): 4.7/5 |
+| [Caldef AI](https://caldefapp.com/) | Unverified | $280 net MRR | Cedric Drilon Isubol | — |
+| [AI Calorie Calculator](https://calorie-calculator.app/) | — | Undisclosed | Amirul Azizi Anuar | App Store: 4.8/5<br>Google Play: 4.2/5 |
+| [asken (Japan)](https://www.asken.jp) | $2.32/month | Undisclosed | 天辰 次郎 | App Store (JP): 4.4/5 |
+| [Cal AI](https://www.calai.app/) | Unverified | Undisclosed | Zach Yadegari<br>Henry Langmack<br>Blake Anderson<br>Jake Castillo | App Store: 4.8/5<br>Google Play: 4.6/5 |
+| [Cali - AI Nutrition Tracker](https://caliaiapp.com/en) | $1.92/month | Undisclosed | Not verified | App Store: 4.6/5 |
+| [Calomeal / カロミル](https://www.calomeal.com/) | $1.52/month | Undisclosed | Shigeyuki Tanahashi<br>Kodai Aman | App Store (JP): 4.5/5<br>Google Play: 4/5 |
+| [Calorik](https://www.calorik.ai/) | $2.50/month | Undisclosed | Brad<br>Taylor | App Store: 4.9/5 |
+| [Caltrac](https://caltrac.ai/) | — | Undisclosed | Not verified | — |
+| [Cronometer](https://cronometer.com) | $5.00/month | Undisclosed | Aaron Davidson<br>Spencer D’Amelio<br>Brian Doherty | App Store: 4.8/5<br>Google Play: 4.5/5 |
+| [Dine4Fit / Kalorické Tabulky](https://www.dine4fit.com/?lang=en) | $2.92/month | Undisclosed | Tomáš Pětivoký | App Store: 4.7/5<br>Google Play: 4.3/5 |
+| [fatsecret](https://www.fatsecret.com) | $3.25/month | Undisclosed | Lenny Moses<br>Rodney Moses | App Store: 4.7/5<br>Google Play: 4.5/5 |
+| [Fddb](https://fddb.info) | $1.21/month | Undisclosed | Thomas Bohlmann | App Store: 4.6/5<br>Google Play: 4.5/5 |
+| [Fitatu](https://www.fitatu.com/en) | Unverified | Undisclosed | Wojciech Wrzaskała<br>Dominik Golenia | App Store: 4.8/5<br>Google Play: 4.5/5 |
+| [FitBee](https://fitbee.app/) | $5.00/month | Undisclosed | Not verified | App Store: 4.8/5 |
+| [Fitia](https://fitia.app/) | $4.50/month | Undisclosed | Piero Linares<br>Ulises Olave | App Store: 4.9/5<br>Google Play: 4.9/5 |
+| [Foodvisor](https://www.foodvisor.io/) | $14.99/month | Undisclosed | Charles Boes<br>Yann Giret<br>Gabriel Samain<br>Aurore Tran | App Store: 4.6/5<br>Google Play: 4.7/5 |
+| [Formo - Calorie Counter](https://priorityapps.dev/) | $1.50/month | Undisclosed | Ruslan Moroziuk<br>Illia Nakonechnyi | — |
+| [Hoot](https://www.hootfitness.com/) | $1.67/month | Undisclosed | Patrick McCarthy | App Store: 4.8/5 |
+| [Lifesum](https://lifesum.com) | $8.33/month | Undisclosed | Tove Westlund<br>Martin Wählby<br>Marcus Gners<br>Henrik Torstensson | App Store: 4.6/5<br>Google Play: 4.4/5 |
+| [Lose It!](https://www.loseit.com) | $6.67/month | Undisclosed | Charles Teague<br>[JJ Allaire](https://x.com/fly_upside_down)<br>Paul DiCristina | App Store: 4.8/5<br>Google Play: 4.6/5 |
+| [MyFitnessPal](https://www.myfitnesspal.com) | $4.17/month | Undisclosed | Mike Lee<br>Albert Lee | App Store: 4.7/5<br>Google Play: 4.4/5 |
+| [MyFoodData](https://www.myfooddata.com) | $2.50/month | Undisclosed | Paul House | App Store: 4.5/5<br>Google Play: 4.7/5 |
+| [MyNetDiary](https://www.mynetdiary.com) | $5.00/month | Undisclosed | Sergey Oreshko<br>Vasili Smaliak | App Store: 4.8/5<br>Google Play: 4.7/5 |
+| [NutriShot AI](https://www.nutrishotai.com/) | $2.50/month | Undisclosed | Quest | App Store: 4.8/5<br>Google Play: 4.6/5 |
+| [Nutrola](https://nutrola.app/) | Unverified | Undisclosed | Not verified | App Store: 4.5/5<br>Google Play: 4/5 |
+| [OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | — | Undisclosed | Simon Oppowa | App Store: 4.3/5<br>Google Play: 3.5/5 |
+| [PlateAI by MyNetDiary](https://www.plateai.com/) | $5.00/month | Undisclosed | Not verified | App Store: 4.7/5<br>Google Play: 3.7/5 |
+| [PlateLens](https://platelens.app/) | $2.92/month | Undisclosed | Not verified | App Store: 4.7/5 |
+| [SnapCalorie](https://www.snapcalorie.com/) | $12.42/month | Undisclosed | Wade Norris<br>Scott Baron | App Store: 4.7/5<br>Google Play: 4.6/5 |
+| [Trackbie](https://trackbie.com/) | Unverified | Undisclosed | Not verified | — |
+| [Welling AI Nutrition Assistant](https://www.welling.ai/) | $4.92/month | Undisclosed | Philip Man<br>Irwin Billing | App Store: 4.8/5<br>Google Play: 4.3/5 |
+| [YAZIO](https://www.yazio.com/en) | $1.99/month | Undisclosed | Sebastian Weber<br>[Florian Weißenstein](https://x.com/flobox) | App Store: 4.7/5<br>Google Play: 4.1/5 |
 
 ### 1.1. Features
 
@@ -103,21 +103,21 @@ Prices below are the lowest observed period-labelled paid subscriptions, normali
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [BodyFast](https://www.bodyfast.app/en/) | Fasting and AI meal tracking | $2.92/month | Undisclosed | Patrick Hammer<br>Matthias Schmeißer | App Store: 4.7/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [Carb Manager](https://www.carbmanager.com/) | Keto and low-carb | $2.50/month | Undisclosed | Mandy Davis | App Store: 4.8/5<br>Google Play: 4.8/5 | Preuves détaillées (privées) |
-| [Fastic](https://fastic.com/en) | Fasting and low-friction nutrition | $9.33/month | Undisclosed | Sebastian Wettcke<br>Phillip Wayman<br>Benjamin Bak<br>Tobias Börner<br>Thomas Adam | App Store: 4.8/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [Healthify / HealthifyMe](https://www.healthifyme.com/) | Indian foods and coaching | $2.08/month | Undisclosed | Tushar Vashisht<br>Mathew Cherian<br>Sachin Shenoy | App Store: 4.6/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [MacroFactor Nutrition](https://macrofactor.com/macrofactor/) | Adaptive macro coaching | $6.00/month | Undisclosed | Greg Nuckols<br>Lyndsey Nuckols<br>Cory Davis<br>Rebecca Kekelishvili | App Store: 4.8/5<br>Google Play: 4.8/5 | Preuves détaillées (privées) |
-| [MacrosFirst](https://www.macrosfirst.com/) | Macro-first coach clients | $6.67/month | Undisclosed | Jacob Bockelmann | App Store: 4.9/5<br>Google Play: 4.8/5 | Preuves détaillées (privées) |
-| [My Keto Scanner](https://myketotracker.com/) | Keto and net-carb tracking | Unverified | Undisclosed | Not verified | App Store: 4.7/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [My Macros+](https://www.getmymacros.com/) | Bodybuilding and IIFYM | $2.50/month | Undisclosed | Jason Loewy | Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [Zero: Fasting & Food Tracker](https://zerolongevity.com/) | Fasting and protein-focused food tracking | $7.50/month | Undisclosed | Mike Maser<br>[Kevin Rose](https://www.x.com/kevinrose) | App Store: 4.8/5<br>Google Play: 3.8/5 | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [BodyFast](https://www.bodyfast.app/en/) | Fasting and AI meal tracking | $2.92/month | Undisclosed | Patrick Hammer<br>Matthias Schmeißer | App Store: 4.7/5<br>Google Play: 4.6/5 |
+| [Carb Manager](https://www.carbmanager.com/) | Keto and low-carb | $2.50/month | Undisclosed | Mandy Davis | App Store: 4.8/5<br>Google Play: 4.8/5 |
+| [Fastic](https://fastic.com/en) | Fasting and low-friction nutrition | $9.33/month | Undisclosed | Sebastian Wettcke<br>Phillip Wayman<br>Benjamin Bak<br>Tobias Börner<br>Thomas Adam | App Store: 4.8/5<br>Google Play: 4.4/5 |
+| [Healthify / HealthifyMe](https://www.healthifyme.com/) | Indian foods and coaching | $2.08/month | Undisclosed | Tushar Vashisht<br>Mathew Cherian<br>Sachin Shenoy | App Store: 4.6/5<br>Google Play: 4.3/5 |
+| [MacroFactor Nutrition](https://macrofactor.com/macrofactor/) | Adaptive macro coaching | $6.00/month | Undisclosed | Greg Nuckols<br>Lyndsey Nuckols<br>Cory Davis<br>Rebecca Kekelishvili | App Store: 4.8/5<br>Google Play: 4.8/5 |
+| [MacrosFirst](https://www.macrosfirst.com/) | Macro-first coach clients | $6.67/month | Undisclosed | Jacob Bockelmann | App Store: 4.9/5<br>Google Play: 4.8/5 |
+| [My Keto Scanner](https://myketotracker.com/) | Keto and net-carb tracking | Unverified | Undisclosed | Not verified | App Store: 4.7/5<br>Google Play: 4.4/5 |
+| [My Macros+](https://www.getmymacros.com/) | Bodybuilding and IIFYM | $2.50/month | Undisclosed | Jason Loewy | Google Play: 4.6/5 |
+| [Zero: Fasting & Food Tracker](https://zerolongevity.com/) | Fasting and protein-focused food tracking | $7.50/month | Undisclosed | Mike Maser<br>[Kevin Rose](https://www.x.com/kevinrose) | App Store: 4.8/5<br>Google Play: 3.8/5 |
 
-## 4. Evidence
+## 4. Notes and limitations
 
-Detailed canonical evidence. The SQL reloads in an empty SQLite database with exactly **15 tables, 137 columns and 10 views**; no retired evidence table or legacy dump remains. Compatible historical facts/actions keep exact Git-record provenance and their original dates. The 13 October native reads are distinguished from those earlier observations.
+The SQL reloads in an empty SQLite database with exactly **15 tables, 137 columns and 10 views**; no retired evidence table or legacy dump remains. Compatible historical facts/actions keep exact Git-record provenance and their original dates. The 13 October native reads are distinguished from those earlier observations.
 
 **Coverage:** 194 recorded candidate identities: 44 retained, 80 excluded, 3 aliases merged and **67 unresolved leads**. 22 distinct features researched across 44 retained products (**968 cells**; 22 additional historical cells for the pending Noom candidate are preserved); 21 features have verified support for at least one product; **12** selected features are displayed in the generalist matrix. 71 separate mobile-rating observations. This is a corrected-scope comparison with explicit coverage gaps, not a claim that every discovery lead has been fully qualified.
 

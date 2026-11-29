@@ -9,19 +9,19 @@ AI-assisted or automated social carousels, photo-mode slideshows and image/text 
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [ReelFarm](https://reel.farm/) | $49/month | $35,200 MRR | [Matt Welter](https://x.com/_mattwelter) | Trustpilot: 3.2/5 | Preuves détaillées (privées) |
-| [PostNitro](https://postnitro.ai/) | $12.50/month | $490 MRR | [Muneeb Awan](https://x.com/muneeb_builds), [Seerat Awan](https://x.com/seeratawan01) | Trustpilot: 4.2/5 | Preuves détaillées (privées) |
-| [Supaslides](https://supaslides.app/) | $15.83/month | $77 MRR | Bartosz Wilczynski | Unverified | Preuves détaillées (privées) |
-| [aiCarousels](https://www.aicarousels.com/) | $10/month | Undisclosed | [Fernando Pessagno](https://x.com/Fer_MOMENTO) | G2: 5/5<br>Trustpilot: 3.4/5 | Preuves détaillées (privées) |
-| [Carousel AI](https://carousel-ai.com/) | $8/month | Undisclosed | Undisclosed | Unverified | Preuves détaillées (privées) |
-| [Carousel Post: AI Slides Maker](https://apps.apple.com/ca/app/carousel-post-ai-slides-maker/id6755541833) | $2.92/month | Undisclosed | Anthony Harvey | Unverified | Preuves détaillées (privées) |
-| [Carousel: AI Posts for Insta](https://instacarousel.com/) | $2.92/month | Undisclosed | Undisclosed | App Store: 4.8/5 | Preuves détaillées (privées) |
-| [CarouselMaker.co](https://carouselmaker.co/en) | $7.50/month | Undisclosed | Undisclosed | Unverified | Preuves détaillées (privées) |
-| [Carousels Generator](https://carousels-generator.com/features) | $16/month | Undisclosed | Undisclosed | Unverified | Preuves détaillées (privées) |
-| [Scorper](https://scorper.ai/) | $7.50/month | Undisclosed | Faisal | Unverified | Preuves détaillées (privées) |
-| [Swipe Carousel](https://www.swipecarousel.com/) | Unverified | Undisclosed | Undisclosed | Unverified | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [ReelFarm](https://reel.farm/) | $49/month | $35,200 MRR | [Matt Welter](https://x.com/_mattwelter) | Trustpilot: 3.2/5 |
+| [PostNitro](https://postnitro.ai/) | $12.50/month | $490 MRR | [Muneeb Awan](https://x.com/muneeb_builds), [Seerat Awan](https://x.com/seeratawan01) | Trustpilot: 4.2/5 |
+| [Supaslides](https://supaslides.app/) | $15.83/month | $77 MRR | Bartosz Wilczynski | Unverified |
+| [aiCarousels](https://www.aicarousels.com/) | $10/month | Undisclosed | [Fernando Pessagno](https://x.com/Fer_MOMENTO) | G2: 5/5<br>Trustpilot: 3.4/5 |
+| [Carousel AI](https://carousel-ai.com/) | $8/month | Undisclosed | Undisclosed | Unverified |
+| [Carousel Post: AI Slides Maker](https://apps.apple.com/ca/app/carousel-post-ai-slides-maker/id6755541833) | $2.92/month | Undisclosed | Anthony Harvey | Unverified |
+| [Carousel: AI Posts for Insta](https://instacarousel.com/) | $2.92/month | Undisclosed | Undisclosed | App Store: 4.8/5 |
+| [CarouselMaker.co](https://carouselmaker.co/en) | $7.50/month | Undisclosed | Undisclosed | Unverified |
+| [Carousels Generator](https://carousels-generator.com/features) | $16/month | Undisclosed | Undisclosed | Unverified |
+| [Scorper](https://scorper.ai/) | $7.50/month | Undisclosed | Faisal | Unverified |
+| [Swipe Carousel](https://www.swipecarousel.com/) | Unverified | Undisclosed | Undisclosed | Unverified |
 
 ### 1.1. Features
 
@@ -43,21 +43,19 @@ A checkmark credits documented support, subject to the offer/platform restrictio
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [CineRads](https://www.cinerads.com/) | Product marketing | $17.50/month | Undisclosed | Antoine, Esteban | Unverified | Preuves détaillées (privées) |
-| [Content Carousel](https://contentcarousel.com/) | Product marketing | $19/month | Undisclosed | Undisclosed | Unverified | Preuves détaillées (privées) |
-| [SlideFarm](https://slidefarm.web.app/) | TikTok automation | $9.99/month | Undisclosed | [Borys Kuśmirek](https://x.com/borys_kus) | App Store: 5/5 | Preuves détaillées (privées) |
-| [SlidesCockpit](https://slidescockpit.com/) | TikTok automation | Unverified | Undisclosed | Artur | Unverified | Preuves détaillées (privées) |
-| [Slidetik](https://www.slidetik.ai/) | Product marketing | $8.94/month | Undisclosed | Undisclosed | Unverified | Preuves détaillées (privées) |
-| [Slideys](https://slideys.app/) | Product marketing | $13.25/month | Undisclosed | matt67ybam (self-claimed maker; Reddit handle) | Unverified | Preuves détaillées (privées) |
-| [Slizo](https://www.slizo.io/) | Product marketing | $19/month | Undisclosed | Rachel | Unverified | Preuves détaillées (privées) |
-| [Slyde](https://www.slyde.run/) | TikTok automation | $16.15/month | Undisclosed | Undisclosed | Unverified | Preuves détaillées (privées) |
-| [VerticalFlair](https://www.verticalflair.com/) | TikTok automation | $19/month | Undisclosed | Arxyv | Unverified | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [CineRads](https://www.cinerads.com/) | Product marketing | $17.50/month | Undisclosed | Antoine, Esteban | Unverified |
+| [Content Carousel](https://contentcarousel.com/) | Product marketing | $19/month | Undisclosed | Undisclosed | Unverified |
+| [SlideFarm](https://slidefarm.web.app/) | TikTok automation | $9.99/month | Undisclosed | [Borys Kuśmirek](https://x.com/borys_kus) | App Store: 5/5 |
+| [SlidesCockpit](https://slidescockpit.com/) | TikTok automation | Unverified | Undisclosed | Artur | Unverified |
+| [Slidetik](https://www.slidetik.ai/) | Product marketing | $8.94/month | Undisclosed | Undisclosed | Unverified |
+| [Slideys](https://slideys.app/) | Product marketing | $13.25/month | Undisclosed | matt67ybam (self-claimed maker; Reddit handle) | Unverified |
+| [Slizo](https://www.slizo.io/) | Product marketing | $19/month | Undisclosed | Rachel | Unverified |
+| [Slyde](https://www.slyde.run/) | TikTok automation | $16.15/month | Undisclosed | Undisclosed | Unverified |
+| [VerticalFlair](https://www.verticalflair.com/) | TikTok automation | $19/month | Undisclosed | Arxyv | Unverified |
 
-## 4. Evidence
-
-Detailed evidence.
+## 4. Notes and limitations
 
 The canonical SQL contains the candidate decisions, actual searches and page reads, prices, revenue periods, ownership, customer-rating controls, and 39 common features. 33 features have documented support for at least one retained product; 23 meet the threshold of three retained generalists and appear above. Features below that threshold remain in SQL.
 

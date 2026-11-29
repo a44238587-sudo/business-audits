@@ -5,41 +5,39 @@ Last modified: 3 November 2026.
 
 Thirty-two retained desktop browser extensions cover 27 generalist agents and five narrower workflows. Public documentation and store listings establish the comparison; no extension was installed and no execution, security or reliability tests were performed.
 
-References: Commercial audit procedure · Research template · Detailed evidence.
-
 ## 1. Generalists
 
 These products document natural-language browser actions, beyond a chat sidebar. AI is integral throughout, so a redundant AI-native group is omitted. Public source/ZIP distributions are included alongside store listings; availability does not establish production readiness. Legal-operator identity or commercial focus remains unverified for some independently published projects, as qualified in SQL.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Do Browser](https://dobrowser.io) | $25/month | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [Nanobrowser](https://nanobrowser.ai/) | — | Undisclosed | Not verified | Chrome Web Store: 3.6/5 | Preuves détaillées (privées) |
-| [riru](https://www.riru.app/) | $9.99/month | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [rtrvr.ai](https://www.rtrvr.ai/) | $9.99/month | Undisclosed | Arjun Chintapalli; Bhavani Kalisetty | Not verified | Preuves détaillées (privées) |
-| [Browzey](https://www.browzey.ai/) | $10/month | Undisclosed | Collin (surname unverified) | Not verified | Preuves détaillées (privées) |
-| [BrowseGPT](https://browsegpt.ai/) | — | Undisclosed | Not verified | Chrome Web Store: 3.2/5 | Preuves détaillées (privées) |
-| [dassi](https://dassi.ai/) | $10/month | Undisclosed | Waylon Ming | Trustpilot: 3.7/5<br>Chrome Web Store: 4.9/5 | Preuves détaillées (privées) |
-| [Vibe AI Browser Co-Pilot](https://vibebrowser.app/) | $25/month | Undisclosed | Dzianis Vashchuk | Chrome Web Store: 4.5/5 | Preuves détaillées (privées) |
-| [Verse](https://useverseai.com/) | — | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [Browsergent](https://browsergent.com/) | — | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [peerd](https://peerd.ai/) | — | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [JasprAi](https://jasprai.com/) | — | Undisclosed | Not verified | Chrome Web Store: 5.0/5 | Preuves détaillées (privées) |
-| [Buddy](https://github.com/sazima/buddy-ai) | — | Undisclosed | Not verified | Chrome Web Store: 5.0/5 | Preuves détaillées (privées) |
-| [Browserfly](https://browserfly.app) | — | Undisclosed | Not verified | Chrome Web Store: 3.5/5 | Preuves détaillées (privées) |
-| [Browsentic](https://browsentic.com) | — | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [Agentic Workflow](https://awflow.io/) | — | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [OpenSidekick](https://opensidekick.app/) | — | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [Browser Agent — AI for This Page](https://browser-agent.theyear.space/) | Undisclosed | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [Pi Browser Agent](https://github.com/narumiruna/pi-browser-agent) | — | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [Page Agent Ext](https://alibaba.github.io/page-agent/) | — | Undisclosed | Not verified | Chrome Web Store: 4.3/5 | Preuves détaillées (privées) |
-| [WebBrain](https://www.webbrain.one/) | $5/month | Undisclosed | Not verified | Chrome Web Store: 4.0/5 | Preuves détaillées (privées) |
-| [Browser Agent zxcHolmes](https://github.com/zxcHolmes/browser-agent) | — | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
-| [Runbook AI](https://runbookai.net/) | Undisclosed | Undisclosed | Not verified | Chrome Web Store: 5.0/5 (2 ratings) | Preuves détaillées (privées) |
-| [Waffy](https://waffy.io/) | — | Undisclosed | Aravind Manoj (self-described founder/developer) | Chrome Web Store: 4.8/5 (10 ratings) | Preuves détaillées (privées) |
-| [MyNextBrowser](https://www.mynextbrowser.com/) | $4/month | Undisclosed | Not verified | Trustpilot: 3.7/5 (1 review)<br>Chrome Web Store: 4.2/5 (15 ratings) | Preuves détaillées (privées) |
-| [WebAgent Labs](https://github.com/profoncode-debug/WebAgent_Labs) | — | Undisclosed | Not verified | Chrome Web Store: 4.8/5 (10 ratings) | Preuves détaillées (privées) |
-| [Invisible Hand](https://invisiblehand.work/) | Undisclosed | Undisclosed | Not verified | Not verified | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Do Browser](https://dobrowser.io) | $25/month | Undisclosed | Not verified | Not verified |
+| [Nanobrowser](https://nanobrowser.ai/) | — | Undisclosed | Not verified | Chrome Web Store: 3.6/5 |
+| [riru](https://www.riru.app/) | $9.99/month | Undisclosed | Not verified | Not verified |
+| [rtrvr.ai](https://www.rtrvr.ai/) | $9.99/month | Undisclosed | Arjun Chintapalli; Bhavani Kalisetty | Not verified |
+| [Browzey](https://www.browzey.ai/) | $10/month | Undisclosed | Collin (surname unverified) | Not verified |
+| [BrowseGPT](https://browsegpt.ai/) | — | Undisclosed | Not verified | Chrome Web Store: 3.2/5 |
+| [dassi](https://dassi.ai/) | $10/month | Undisclosed | Waylon Ming | Trustpilot: 3.7/5<br>Chrome Web Store: 4.9/5 |
+| [Vibe AI Browser Co-Pilot](https://vibebrowser.app/) | $25/month | Undisclosed | Dzianis Vashchuk | Chrome Web Store: 4.5/5 |
+| [Verse](https://useverseai.com/) | — | Undisclosed | Not verified | Not verified |
+| [Browsergent](https://browsergent.com/) | — | Undisclosed | Not verified | Not verified |
+| [peerd](https://peerd.ai/) | — | Undisclosed | Not verified | Not verified |
+| [JasprAi](https://jasprai.com/) | — | Undisclosed | Not verified | Chrome Web Store: 5.0/5 |
+| [Buddy](https://github.com/sazima/buddy-ai) | — | Undisclosed | Not verified | Chrome Web Store: 5.0/5 |
+| [Browserfly](https://browserfly.app) | — | Undisclosed | Not verified | Chrome Web Store: 3.5/5 |
+| [Browsentic](https://browsentic.com) | — | Undisclosed | Not verified | Not verified |
+| [Agentic Workflow](https://awflow.io/) | — | Undisclosed | Not verified | Not verified |
+| [OpenSidekick](https://opensidekick.app/) | — | Undisclosed | Not verified | Not verified |
+| [Browser Agent — AI for This Page](https://browser-agent.theyear.space/) | Undisclosed | Undisclosed | Not verified | Not verified |
+| [Pi Browser Agent](https://github.com/narumiruna/pi-browser-agent) | — | Undisclosed | Not verified | Not verified |
+| [Page Agent Ext](https://alibaba.github.io/page-agent/) | — | Undisclosed | Not verified | Chrome Web Store: 4.3/5 |
+| [WebBrain](https://www.webbrain.one/) | $5/month | Undisclosed | Not verified | Chrome Web Store: 4.0/5 |
+| [Browser Agent zxcHolmes](https://github.com/zxcHolmes/browser-agent) | — | Undisclosed | Not verified | Not verified |
+| [Runbook AI](https://runbookai.net/) | Undisclosed | Undisclosed | Not verified | Chrome Web Store: 5.0/5 (2 ratings) |
+| [Waffy](https://waffy.io/) | — | Undisclosed | Aravind Manoj (self-described founder/developer) | Chrome Web Store: 4.8/5 (10 ratings) |
+| [MyNextBrowser](https://www.mynextbrowser.com/) | $4/month | Undisclosed | Not verified | Trustpilot: 3.7/5 (1 review)<br>Chrome Web Store: 4.2/5 (15 ratings) |
+| [WebAgent Labs](https://github.com/profoncode-debug/WebAgent_Labs) | — | Undisclosed | Not verified | Chrome Web Store: 4.8/5 (10 ratings) |
+| [Invisible Hand](https://invisiblehand.work/) | Undisclosed | Undisclosed | Not verified | Not verified |
 
 ### 1.1. Features
 
@@ -87,17 +85,15 @@ Mobile browser extension — no generalist support established.
 
 Axiom builds editable browser bots; Bardeen focuses on GTM scraping and enrichment; HARPA combines configured commands and monitoring; FillApp focuses on forms, PDFs and data entry; Ui.Vision creates and repairs reusable RPA macros with AI assistance. These narrower workflows have different setup and execution requirements.
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [HARPA AI](https://harpa.ai/) | Configured AI commands and monitoring | $12/month | $330,000/year estimated revenue (June 2025) | Not verified | G2: 5.0/5 | Preuves détaillées (privées) |
-| [Axiom.ai](https://axiom.ai/) | Editable no-code browser bots | $15/month | Undisclosed | Alex Barlow; Simon Williams; Yaseer Sheriff | Trustpilot: 3.2/5<br>Capterra: 2.0/5 | Preuves détaillées (privées) |
-| [Bardeen](https://www.bardeen.ai/) | GTM scraping and enrichment | $10/month | Undisclosed | Pascal Weinberger; Artem Harutyunyan | Trustpilot: 2.7/5<br>G2: 4.8/5<br>Capterra: 4.5/5 | Preuves détaillées (privées) |
-| [FillApp](https://fillapp.ai/) | Forms, PDFs and data entry | $14.99/month | Undisclosed | Aram Vardanyan | Chrome Web Store: 4.4/5 | Preuves détaillées (privées) |
-| [Ui.Vision](https://ui.vision/) | AI-assisted RPA macros and UI testing | $13.36/month | Undisclosed | Not verified | Trustpilot: 3.3/5 (3 reviews; legacy product) | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [HARPA AI](https://harpa.ai/) | Configured AI commands and monitoring | $12/month | $330,000/year estimated revenue (June 2025) | Not verified | G2: 5.0/5 |
+| [Axiom.ai](https://axiom.ai/) | Editable no-code browser bots | $15/month | Undisclosed | Alex Barlow; Simon Williams; Yaseer Sheriff | Trustpilot: 3.2/5<br>Capterra: 2.0/5 |
+| [Bardeen](https://www.bardeen.ai/) | GTM scraping and enrichment | $10/month | Undisclosed | Pascal Weinberger; Artem Harutyunyan | Trustpilot: 2.7/5<br>G2: 4.8/5<br>Capterra: 4.5/5 |
+| [FillApp](https://fillapp.ai/) | Forms, PDFs and data entry | $14.99/month | Undisclosed | Aram Vardanyan | Chrome Web Store: 4.4/5 |
+| [Ui.Vision](https://ui.vision/) | AI-assisted RPA macros and UI testing | $13.36/month | Undisclosed | Not verified | Trustpilot: 3.3/5 (3 reviews; legacy product) |
 
-## 4. Evidence
-
-Detailed evidence.
+## 4. Notes and limitations
 
 The SQL contains the canonical schema and traceable research, source readings, selection decisions, commercial facts, calculations and restrictions. Earlier versions remain in Git history. All 24 features were researched for the 32 retained products, producing 768 assessments; 23 have documented support for at least one retained product and 20 meet the three-generalist threshold for display. The four below-threshold features remain in SQL. Research and page rows include direct reads and browser-UI operations, not just distinct search queries.
 

@@ -13,19 +13,19 @@ This audit covers physical phone-speaker cleaning through sound: water-ejection 
 
 Sound-cleaning apps with several tone controls or audio checks. The app offers match the requested subject; the evidence retains unresolved publisher-main-business qualification and ownership gaps. Confirmed secondary offerings of diversified publishers are excluded, except the explicitly qualified Clear Wave · Appchi and Speaker Cleaner · WORLD LABS entries added for named-app requests.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Clear Wave · Appchi](https://apps.apple.com/us/app/clear-wave/id1557211189) | $4.17/month | $550,000 estimated MRR | — | App Store: 4.6/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Sonic · VonBruno](https://www.vonbruno.com/sonic) | $0.83/month | Undisclosed | — | App Store: 4.7/5<br>Google Play (DE): 5.0/5 | Preuves détaillées (privées) |
-| [Water Eject · Tiny Boom](https://apps.apple.com/us/app/water-eject-speaker-cleaner/id6499516431) | Unverified | Undisclosed | — | App Store: 4.7/5 | Preuves détaillées (privées) |
-| [Speaker Fix · Vladimir Ivakhnenko](https://clearwaveapp.com/) | Unverified | Undisclosed | — | App Store: 3.9/5 | Preuves détaillées (privées) |
-| [Water Eject · Aivana](https://apps.apple.com/us/app/water-eject-fix-speaker-sound/id6761335499) | Unverified | Undisclosed | — | Not verified | Preuves détaillées (privées) |
-| [Speaker Cleaner AI · Uladzimir Trybusheusky](https://apps.apple.com/us/app/water-eject-speaker-cleaner-ai/id6744852936) | $2.08/month | Undisclosed | — | App Store: 4.5/5 | Preuves détaillées (privées) |
-| [Speaker cleaner · Hoel Boedec](https://play.google.com/store/apps/details?id=com.boedec.hoel.speaker.cleaner.remove.water) | Unverified | Undisclosed | — | Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Water Eject · Joshua Recinos](https://apps.apple.com/us/app/water-eject-speaker-fix/id6761504865) | — | Undisclosed | Joshua Recinos (creator) | App Store: 5.0/5 | Preuves détaillées (privées) |
-| [Speaker Wizard · HyperHype](https://apps.apple.com/us/app/water-eject-speaker-wizard/id1622023199) | $0.83/month | Undisclosed | — | App Store: 4.6/5<br>Google Play: 4.8/5 | Preuves détaillées (privées) |
-| [Water Eject · HydroBlast](https://ejectwaterapp.com/) | Unverified | Undisclosed | — | App Store: 5.0/5 | Preuves détaillées (privées) |
-| [Speaker Cleaner · WORLD LABS](https://apps.apple.com/us/app/speaker-cleaner-eject-water/id6761820807) | $2.92/month | Undisclosed | — | App Store: 4.3/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Clear Wave · Appchi](https://apps.apple.com/us/app/clear-wave/id1557211189) | $4.17/month | $550,000 estimated MRR | — | App Store: 4.6/5<br>Google Play: 4.5/5 |
+| [Sonic · VonBruno](https://www.vonbruno.com/sonic) | $0.83/month | Undisclosed | — | App Store: 4.7/5<br>Google Play (DE): 5.0/5 |
+| [Water Eject · Tiny Boom](https://apps.apple.com/us/app/water-eject-speaker-cleaner/id6499516431) | Unverified | Undisclosed | — | App Store: 4.7/5 |
+| [Speaker Fix · Vladimir Ivakhnenko](https://clearwaveapp.com/) | Unverified | Undisclosed | — | App Store: 3.9/5 |
+| [Water Eject · Aivana](https://apps.apple.com/us/app/water-eject-fix-speaker-sound/id6761335499) | Unverified | Undisclosed | — | Not verified |
+| [Speaker Cleaner AI · Uladzimir Trybusheusky](https://apps.apple.com/us/app/water-eject-speaker-cleaner-ai/id6744852936) | $2.08/month | Undisclosed | — | App Store: 4.5/5 |
+| [Speaker cleaner · Hoel Boedec](https://play.google.com/store/apps/details?id=com.boedec.hoel.speaker.cleaner.remove.water) | Unverified | Undisclosed | — | Google Play: 4.7/5 |
+| [Water Eject · Joshua Recinos](https://apps.apple.com/us/app/water-eject-speaker-fix/id6761504865) | — | Undisclosed | Joshua Recinos (creator) | App Store: 5.0/5 |
+| [Speaker Wizard · HyperHype](https://apps.apple.com/us/app/water-eject-speaker-wizard/id1622023199) | $0.83/month | Undisclosed | — | App Store: 4.6/5<br>Google Play: 4.8/5 |
+| [Water Eject · HydroBlast](https://ejectwaterapp.com/) | Unverified | Undisclosed | — | App Store: 5.0/5 |
+| [Speaker Cleaner · WORLD LABS](https://apps.apple.com/us/app/speaker-cleaner-eject-water/id6761820807) | $2.92/month | Undisclosed | — | App Store: 4.3/5<br>Google Play: 4.3/5 |
 
 ### 1.1. Features
 
@@ -49,17 +49,15 @@ Sound-cleaning apps with several tone controls or audio checks. The app offers m
 
 Focused speaker-cleaning workflows.
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Fix My Speakers](https://fixmyspeakers.com/) | Free browser tone utility | — | $5,000 estimated MRR (2023) | Joseph Maxim | Not verified | Preuves détaillées (privées) |
-| [Speaker Cleaner · LuxDeLux](https://play.google.com/store/apps/details?id=com.luxdelux.speakercleaner) | Earpiece / Wear OS | Unverified | Undisclosed | — | Google Play (DE): 4.4/5 | Preuves détaillées (privées) |
-| [Water Eject° · Barbarossa](https://apps.apple.com/us/app/water-eject/id6453523330) | Speaker-care routine | $0.83/month | Undisclosed | — | App Store: 4.6/5 | Preuves détaillées (privées) |
-| [Water Eject · xNeat](https://waterejectapp.com/) | One-tap iPhone ejection | Unverified | Undisclosed | — | App Store: 4.6/5 | Preuves détaillées (privées) |
-| [Sonic Purge](https://play.google.com/store/apps/details?id=com.sonicpurge.speaker_cleaner) | Water / dust presets | — | Undisclosed | — | Not verified | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Fix My Speakers](https://fixmyspeakers.com/) | Free browser tone utility | — | $5,000 estimated MRR (2023) | Joseph Maxim | Not verified |
+| [Speaker Cleaner · LuxDeLux](https://play.google.com/store/apps/details?id=com.luxdelux.speakercleaner) | Earpiece / Wear OS | Unverified | Undisclosed | — | Google Play (DE): 4.4/5 |
+| [Water Eject° · Barbarossa](https://apps.apple.com/us/app/water-eject/id6453523330) | Speaker-care routine | $0.83/month | Undisclosed | — | App Store: 4.6/5 |
+| [Water Eject · xNeat](https://waterejectapp.com/) | One-tap iPhone ejection | Unverified | Undisclosed | — | App Store: 4.6/5 |
+| [Sonic Purge](https://play.google.com/store/apps/details?id=com.sonicpurge.speaker_cleaner) | Water / dust presets | — | Undisclosed | — | Not verified |
 
-## 4. Evidence
-
-Preuves détaillées (privées).
+## 4. Notes and limitations
 
 The SQL contains the sound-app pricing, reviews, revenue searches and directory checks, identity evidence, platform-specific functions and inaccessible pages. Earlier mixed-scope findings are preserved as superseded history. New discovery leads are not presented as completed company research.
 

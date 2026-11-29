@@ -9,21 +9,21 @@ No consumer monthly subscription applies (—). Project prices and annual turnov
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [WindowRama](https://windowrama.com/)<br>Multibrand retailer/distributor and installer | — | $107.44m reported annual sales (2025; trade directory) | Marc Axinn | Trustpilot: 4.7/5 (9 Oct)<br>BBB: 1.43/5 (7; HQ) | Preuves détaillées (privées) |
-| [American Vision Windows](https://www.americanvisionwindows.com/)<br>Employee-owned multibrand installer | — | $55.79m remodeling revenue (2025; trade-reported) | Bill Herren; Kathleen Herren | BBB: 4.88/5 (37; HQ) | Preuves détaillées (privées) |
-| [Window World](https://www.windowworld.com/)<br>Local franchise network | — | Undisclosed | Leon Whitworth | Trustpilot: 2.7/5 (9 Oct)<br>BBB TX only: 4.89/5 (37) | Preuves détaillées (privées) |
-| [Renewal by Andersen](https://www.renewalbyandersen.com/)<br>Manufacturer-linked affiliate network | — | Undisclosed | Andersen corporate launch | Trustpilot: 1.6/5 (9 Oct)<br>BBB Alaska only: 4.9/5 (203) | Preuves détaillées (privées) |
-| [Window Nation](https://www.windownation.com/)<br>Multibrand regional sales and install | — | Undisclosed | Harley Magden; Aaron Magden | Trustpilot: 4.3/5 (9 Oct)<br>BBB: 2.62/5 (306; HQ) | Preuves détaillées (privées) |
-| [Universal Windows Direct](https://www.universalwindowsdirect.com/)<br>Branded sales/install and dealer channel | — | Undisclosed | William Barr; Michael Strmac | Trustpilot: 3.1/5 (9 Oct)<br>BBB: 2.88/5 (145; HQ) | Preuves détaillées (privées) |
-| [Champion Windows](https://www.championwindow.com/)<br>Factory-direct sales and installation | — | Undisclosed | Individual founder not verified | Trustpilot: 3.7/5 (9 Oct)<br>BBB: 1.25/5 (259; HQ) | Preuves détaillées (privées) |
-| [Window Depot USA](https://windowdepotusa.com/company-info/)<br>Dealer licensing/buying support; retail and installation by local dealers | — | Undisclosed | Individual founder not verified | BBB Milwaukee only: 4.61/5 (28) | Preuves détaillées (privées) |
-| [Zen Windows](https://zenwindows.com/)<br>Remote-quote local franchise network | — | Undisclosed | Daniel Wolt | No US network score verified | Preuves détaillées (privées) |
-| [Infinity Replacement](https://install.infinitywindows.com/)<br>Marvin direct replacement service | — | Undisclosed | Marvin corporate brand | No current-brand score verified | Preuves détaillées (privées) |
-| [Windows on Washington](https://www.windowsonwashington.net/)<br>Regional specialist with exclusive crews | — | Undisclosed | Eric Novotny | Trustpilot: 3.7/5 (1; 9 Oct)<br>BBB: 4.5/5 (2) | Preuves détaillées (privées) |
-| [Going Green Concepts](https://goinggreenconcepts.com/)<br>Family-owned independent multibrand installer, DFW | — | Undisclosed | Founders not verified; official owners Jay/Jessica McDonald; BBB discrepancy | No independently verified score | Preuves détaillées (privées) |
-| [Patriots’ Pride](https://patriotspridewindows.com/)<br>Owner-operated multibrand installer, TN/GA/AL | — | Undisclosed | Judson Simpson; Rutger Conradi (owners who built the business) | No independently verified score | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [WindowRama](https://windowrama.com/)<br>Multibrand retailer/distributor and installer | — | $107.44m reported annual sales (2025; trade directory) | Marc Axinn | Trustpilot: 4.7/5 (9 Oct)<br>BBB: 1.43/5 (7; HQ) |
+| [American Vision Windows](https://www.americanvisionwindows.com/)<br>Employee-owned multibrand installer | — | $55.79m remodeling revenue (2025; trade-reported) | Bill Herren; Kathleen Herren | BBB: 4.88/5 (37; HQ) |
+| [Window World](https://www.windowworld.com/)<br>Local franchise network | — | Undisclosed | Leon Whitworth | Trustpilot: 2.7/5 (9 Oct)<br>BBB TX only: 4.89/5 (37) |
+| [Renewal by Andersen](https://www.renewalbyandersen.com/)<br>Manufacturer-linked affiliate network | — | Undisclosed | Andersen corporate launch | Trustpilot: 1.6/5 (9 Oct)<br>BBB Alaska only: 4.9/5 (203) |
+| [Window Nation](https://www.windownation.com/)<br>Multibrand regional sales and install | — | Undisclosed | Harley Magden; Aaron Magden | Trustpilot: 4.3/5 (9 Oct)<br>BBB: 2.62/5 (306; HQ) |
+| [Universal Windows Direct](https://www.universalwindowsdirect.com/)<br>Branded sales/install and dealer channel | — | Undisclosed | William Barr; Michael Strmac | Trustpilot: 3.1/5 (9 Oct)<br>BBB: 2.88/5 (145; HQ) |
+| [Champion Windows](https://www.championwindow.com/)<br>Factory-direct sales and installation | — | Undisclosed | Individual founder not verified | Trustpilot: 3.7/5 (9 Oct)<br>BBB: 1.25/5 (259; HQ) |
+| [Window Depot USA](https://windowdepotusa.com/company-info/)<br>Dealer licensing/buying support; retail and installation by local dealers | — | Undisclosed | Individual founder not verified | BBB Milwaukee only: 4.61/5 (28) |
+| [Zen Windows](https://zenwindows.com/)<br>Remote-quote local franchise network | — | Undisclosed | Daniel Wolt | No US network score verified |
+| [Infinity Replacement](https://install.infinitywindows.com/)<br>Marvin direct replacement service | — | Undisclosed | Marvin corporate brand | No current-brand score verified |
+| [Windows on Washington](https://www.windowsonwashington.net/)<br>Regional specialist with exclusive crews | — | Undisclosed | Eric Novotny | Trustpilot: 3.7/5 (1; 9 Oct)<br>BBB: 4.5/5 (2) |
+| [Going Green Concepts](https://goinggreenconcepts.com/)<br>Family-owned independent multibrand installer, DFW | — | Undisclosed | Founders not verified; official owners Jay/Jessica McDonald; BBB discrepancy | No independently verified score |
+| [Patriots’ Pride](https://patriotspridewindows.com/)<br>Owner-operated multibrand installer, TN/GA/AL | — | Undisclosed | Judson Simpson; Rutger Conradi (owners who built the business) | No independently verified score |
 
 ### 1.1. Features
 
@@ -47,15 +47,13 @@ No consumer monthly subscription applies (—). Project prices and annual turnov
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Power Home Remodeling](https://www.powerhrg.com/)<br>Centralized sale with independent installers | Multi-product exterior remodeling | — | >$1.7bn annual revenue (2025; company claim) | Adam Kaliner; Jeff Kaliner | Trustpilot: 4.2/5 (9 Oct)<br>BBB: 4.74/5 (6,331; HQ) | Preuves détaillées (privées) |
-| [West Shore Home](https://westshorehome.com/)<br>Company branches and employee installers | Repeatable baths, windows, doors and flooring | — | Undisclosed | B.J. Werzyn | Trustpilot: 4.5/5 (9 Oct)<br>BBB: 4.77/5 (3,192; HQ) | Preuves détaillées (privées) |
-| [The Glass Guru](https://www.theglassguru.com/)<br>Local glass-service franchise | Glass repair/restoration before full replacement | — | Undisclosed network revenue; 2025 qualifying outlet sales: mean $694,661, median $609,939 (company claim) | Dan Frey; Joy Frey | Trustpilot: 3.7/5 (1; 9 Oct)<br>BBB Central Ohio only: 1/5 (4) | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Power Home Remodeling](https://www.powerhrg.com/)<br>Centralized sale with independent installers | Multi-product exterior remodeling | — | >$1.7bn annual revenue (2025; company claim) | Adam Kaliner; Jeff Kaliner | Trustpilot: 4.2/5 (9 Oct)<br>BBB: 4.74/5 (6,331; HQ) |
+| [West Shore Home](https://westshorehome.com/)<br>Company branches and employee installers | Repeatable baths, windows, doors and flooring | — | Undisclosed | B.J. Werzyn | Trustpilot: 4.5/5 (9 Oct)<br>BBB: 4.77/5 (3,192; HQ) |
+| [The Glass Guru](https://www.theglassguru.com/)<br>Local glass-service franchise | Glass repair/restoration before full replacement | — | Undisclosed network revenue; 2025 qualifying outlet sales: mean $694,661, median $609,939 (company claim) | Dan Frey; Joy Frey | Trustpilot: 3.7/5 (1; 9 Oct)<br>BBB Central Ohio only: 1/5 (4) |
 
-## 4. Evidence
-
-Detailed evidence and actual search/read log.
+## 4. Notes and limitations
 
 - **Primary independent references:** Going Green Concepts explicitly describes a family-owned, non-franchise multibrand operation with a small installation crew. Patriots’ Pride combines third-party product sourcing, installation and owner-supplied-product jobs. American Vision and Windows on Washington add larger organized-installation examples. Supplier authorization, working capital, acquisition cost and achievable net profit remain unverified. Window Nation's historical founders do not establish current founder ownership.
 - **Comparator boundaries:** Window Depot's national support center does not itself sell retail or install; dealer economics differ from licensor income. Window World and Zen are franchise networks. Renewal, Champion and Infinity have manufacturer-linked offers. Champion and Universal Windows Direct share a parent; Infinity's 2026 combination is counted once. POWER and West Shore are broader renovation operators, retained for the explicitly requested adjacent-model comparison.

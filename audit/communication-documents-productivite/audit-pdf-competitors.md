@@ -16,18 +16,18 @@ Ten retained apps turn phone-camera photographs of paper documents into scans/PD
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [CamScanner](https://www.camscanner.com/) | Unverified | Undisclosed | Zhen Lixin (INTSIG founder) | App Store: 4.8/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [Clear Scan](https://indymobileapp.web.app/) | $0.50/month | Undisclosed | Not verified | App Store: 4.8/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [FairScan](https://www.fairscan.org/) | — | Undisclosed | Pierre-Yves Nicolas | Google Play: 4.8/5 | Preuves détaillées (privées) |
-| [Genius Scan](https://thegrizzlylabs.com/genius-scan/) | $3.33/month | Undisclosed | Guillaume Gigaud; Bruno Virlet | App Store: 4.9/5<br>Google Play: 4.9/5 | Preuves détaillées (privées) |
-| [My Scans](https://myscansapp.com/) | $1.67/month | Undisclosed | Not verified | App Store: 4.8/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Notebloc Scanner](https://www.notebloc.com/) | $0.71/month | Undisclosed | Bente Malmberg; María Trullás | App Store: 4.7/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Scan Hero](https://scanhero.app/) | Unverified | Undisclosed | Peter Skoromnyi; Matvey Timoshenko (Apalon founders) | App Store: 4.7/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Scan Now](https://pdfcamerascanner.com/) | Unverified | Undisclosed | Not verified | App Store: 4.8/5 | Preuves détaillées (privées) |
-| [ScanGuru](https://get.scanguru.universeapps.limited/) | Unverified | Undisclosed | Yaroslav Morozov (Universe founder) | App Store: 4.6/5 | Preuves détaillées (privées) |
-| [TurboScan](https://turboscanapp.com/) | — | Undisclosed | Not verified | App Store: 4.9/5<br>Google Play: 4.8/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [CamScanner](https://www.camscanner.com/) | Unverified | Undisclosed | Zhen Lixin (INTSIG founder) | App Store: 4.8/5<br>Google Play: 4.6/5 |
+| [Clear Scan](https://indymobileapp.web.app/) | $0.50/month | Undisclosed | Not verified | App Store: 4.8/5<br>Google Play: 4.7/5 |
+| [FairScan](https://www.fairscan.org/) | — | Undisclosed | Pierre-Yves Nicolas | Google Play: 4.8/5 |
+| [Genius Scan](https://thegrizzlylabs.com/genius-scan/) | $3.33/month | Undisclosed | Guillaume Gigaud; Bruno Virlet | App Store: 4.9/5<br>Google Play: 4.9/5 |
+| [My Scans](https://myscansapp.com/) | $1.67/month | Undisclosed | Not verified | App Store: 4.8/5<br>Google Play: 4.2/5 |
+| [Notebloc Scanner](https://www.notebloc.com/) | $0.71/month | Undisclosed | Bente Malmberg; María Trullás | App Store: 4.7/5<br>Google Play: 4.2/5 |
+| [Scan Hero](https://scanhero.app/) | Unverified | Undisclosed | Peter Skoromnyi; Matvey Timoshenko (Apalon founders) | App Store: 4.7/5<br>Google Play: 4.5/5 |
+| [Scan Now](https://pdfcamerascanner.com/) | Unverified | Undisclosed | Not verified | App Store: 4.8/5 |
+| [ScanGuru](https://get.scanguru.universeapps.limited/) | Unverified | Undisclosed | Yaroslav Morozov (Universe founder) | App Store: 4.6/5 |
+| [TurboScan](https://turboscanapp.com/) | — | Undisclosed | Not verified | App Store: 4.9/5<br>Google Play: 4.8/5 |
 
 ### 1.1. Features
 
@@ -46,9 +46,9 @@ Ten retained apps turn phone-camera photographs of paper documents into scans/PD
 | ScanGuru | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
 | TurboScan | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ |
 
-## 4. Evidence
+## 4. Notes and limitations
 
-Detailed evidence. The unchanged canonical schema contains 26 candidates: 10 retained, 11 excluded and 5 unresolved qualifications. Research covers 41 feature dimensions and 410 retained-product pairs: 147 supported (108 current and 39 compatible historical), 2 explicitly absent and 261 unconfirmed. There are no unresearched pairs. Thirty-four dimensions have support somewhere; 21 meet the display threshold. Synonymous printing and app-access-protection labels were merged; PDF encryption, highlighting and editable text were not conflated.
+The unchanged canonical schema contains 26 candidates: 10 retained, 11 excluded and 5 unresolved qualifications. Research covers 41 feature dimensions and 410 retained-product pairs: 147 supported (108 current and 39 compatible historical), 2 explicitly absent and 261 unconfirmed. There are no unresearched pairs. Thirty-four dimensions have support somewhere; 21 meet the display threshold. Synonymous printing and app-access-protection labels were merged; PDF encryption, highlighting and editable text were not conflated.
 
 All 93 expected research obligations are recorded: 72 performed and 21 blocked, with none missing or unattempted without a blocker. Compatible historical actions from the verified 9 October source retain exact Git/file/record provenance and original dates. Current public research was performed 18 October; reclassification is not presented as a fresh read. The source snapshot and removed out-of-product company accounts remain recoverable in Git history. Scan Hero, My Scans and ScanGuru retain some compatible historical commercial observations; My Scans' current website timed out.
 

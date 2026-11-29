@@ -17,28 +17,28 @@ Last modified: 3 November 2026.
 
 La sélection applique le critère du modèle aux opérateurs purs ou quasi purs : les portefeuilles officiellement diversifiés hors prononciation restent hors comparatif, sans estimation de leur poids commercial. Les spécialistes à offre large et les offres à base d’IA restent regroupés ici pour préserver une comparaison utile. Les usages plus étroits figurent dans Niches, sans doublon.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [BoldVoice](https://boldvoice.com/) | $12.50/month | >$833,333 MRR dérivé (janv. 2026) | Anada Lakra, Ilya Usorov | AppStore: 4.8/5<br>GooglePlay: 4.8/5 | Preuves détaillées (privées) |
-| [Accentify](https://www.accentify.co.uk/) | $3.33/month | Undisclosed | [Elijah Shoaib Khan](https://x.com/iamelijahkhan), Beau Thomas | GooglePlay: 2.8/5 (136) | Preuves détaillées (privées) |
-| [Accentlo](https://accentlo.com/en/) | $9.00/month | Undisclosed | Non identifiés | Aucune note attribuable trouvée | Preuves détaillées (privées) |
-| [AnyAccent (iOS)](https://dhruvbhati10.github.io/anyaccent/) | Non confirmé | Undisclosed | Non identifiés | Lecture limitée | Preuves détaillées (privées) |
-| [AnyAccent (web)](https://anyaccent.com/) | $3.99/month | Undisclosed | Non identifiés | Aucune note attribuable trouvée | Preuves détaillées (privées) |
-| [Blue Canoe](https://bluecanoelearning.com/) | Non confirmé | Undisclosed | Sarah Daniels, Tony Andrews, Amit Mital | GooglePlay: 4.6/5 (220) | Preuves détaillées (privées) |
-| [ChatterFox](https://chatterfox.com/) | Non confirmé | Undisclosed | Saman Mehryar | Trustpilot: 2.6/5 (42)<br>GooglePlay: 4.2/5 (260) | Preuves détaillées (privées) |
-| [ClearSay](https://play.google.com/store/apps/details?id=app.clearsay) | $5.00/month | Undisclosed | Non identifiés | Aucune note attribuable trouvée | Preuves détaillées (privées) |
-| [ELSA Speak](https://elsaspeak.com/en) | $5.92/month¹ | Undisclosed | Tu Ngo, Vu Van, Xavier Anguera | AppStore: 4.8/5<br>Trustpilot: 2.4/5 (32)<br>Capterra: 4.5/5 (175)<br>G2: 4.5/5 (102)<br>GooglePlay: 4.6/5 | Preuves détaillées (privées) |
-| [Foneli](https://play.google.com/store/apps/details?id=app.foneli.mobile) | Non confirmé | Undisclosed | Non identifiés | Lecture limitée | Preuves détaillées (privées) |
-| [InPronunci](https://inpronunci.com/) | $35.00/month | Undisclosed | Non identifiés | AppStore: 4.8/5 (72) | Preuves détaillées (privées) |
-| [Juna](https://www.junaaccentcoach.com/) | Non confirmé | Undisclosed | Ann Bartholomew | GooglePlay: 3.7/5 (47) | Preuves détaillées (privées) |
-| [LaserSpeak](https://apps.apple.com/us/app/laserspeak-accent-reduction/id6759995719) | — (gratuit annoncé) | Undisclosed | Non identifiés | AppStore: 5/5 (1) | Preuves détaillées (privées) |
-| [Lingomet](https://lingomet.com/en) | Non confirmé | Undisclosed | Non identifiés | Aucune note attribuable trouvée | Preuves détaillées (privées) |
-| [sayit (Cipher)](https://sayit.cipher.academy/) | $6.58/month | Undisclosed | Non identifiés | Aucune note attribuable trouvée | Preuves détaillées (privées) |
-| [SoundNativ](https://soundnativ.com/) | $7.50/month | Undisclosed | Non identifiés | AppStore: 5/5 (3)<br>GooglePlay: 5/5 (5) | Preuves détaillées (privées) |
-| [Speakerly](https://www.speakerly.ai/) | $12.00/month | Undisclosed | Olga Ayvazyan | AppStore: 4.3/5 (19)<br>GooglePlay: 3.5/5 (128)<br>Trustpilot: 3.4/5 (106) | Preuves détaillées (privées) |
-| [Speakometer](https://www.speakometer.net/index.html) | $2.50/month | Undisclosed | Non identifiés | AppStore: 4.7/5<br>GooglePlay: 4.5/5 | Preuves détaillées (privées) |
-| [SpeakRight](https://getspeakright.com/) | $5.00/month | Undisclosed | Non identifiés | AppStore: 5/5 (2) | Preuves détaillées (privées) |
-| [Speech Active](https://www.speechactive.com/english-pronunciation-course-features/?v=b870c45f9584) | — | Undisclosed | Georgie Harding | Aucune note attribuable trouvée | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [BoldVoice](https://boldvoice.com/) | $12.50/month | >$833,333 MRR dérivé (janv. 2026) | Anada Lakra, Ilya Usorov | AppStore: 4.8/5<br>GooglePlay: 4.8/5 |
+| [Accentify](https://www.accentify.co.uk/) | $3.33/month | Undisclosed | [Elijah Shoaib Khan](https://x.com/iamelijahkhan), Beau Thomas | GooglePlay: 2.8/5 (136) |
+| [Accentlo](https://accentlo.com/en/) | $9.00/month | Undisclosed | Non identifiés | Aucune note attribuable trouvée |
+| [AnyAccent (iOS)](https://dhruvbhati10.github.io/anyaccent/) | Non confirmé | Undisclosed | Non identifiés | Lecture limitée |
+| [AnyAccent (web)](https://anyaccent.com/) | $3.99/month | Undisclosed | Non identifiés | Aucune note attribuable trouvée |
+| [Blue Canoe](https://bluecanoelearning.com/) | Non confirmé | Undisclosed | Sarah Daniels, Tony Andrews, Amit Mital | GooglePlay: 4.6/5 (220) |
+| [ChatterFox](https://chatterfox.com/) | Non confirmé | Undisclosed | Saman Mehryar | Trustpilot: 2.6/5 (42)<br>GooglePlay: 4.2/5 (260) |
+| [ClearSay](https://play.google.com/store/apps/details?id=app.clearsay) | $5.00/month | Undisclosed | Non identifiés | Aucune note attribuable trouvée |
+| [ELSA Speak](https://elsaspeak.com/en) | $5.92/month¹ | Undisclosed | Tu Ngo, Vu Van, Xavier Anguera | AppStore: 4.8/5<br>Trustpilot: 2.4/5 (32)<br>Capterra: 4.5/5 (175)<br>G2: 4.5/5 (102)<br>GooglePlay: 4.6/5 |
+| [Foneli](https://play.google.com/store/apps/details?id=app.foneli.mobile) | Non confirmé | Undisclosed | Non identifiés | Lecture limitée |
+| [InPronunci](https://inpronunci.com/) | $35.00/month | Undisclosed | Non identifiés | AppStore: 4.8/5 (72) |
+| [Juna](https://www.junaaccentcoach.com/) | Non confirmé | Undisclosed | Ann Bartholomew | GooglePlay: 3.7/5 (47) |
+| [LaserSpeak](https://apps.apple.com/us/app/laserspeak-accent-reduction/id6759995719) | — (gratuit annoncé) | Undisclosed | Non identifiés | AppStore: 5/5 (1) |
+| [Lingomet](https://lingomet.com/en) | Non confirmé | Undisclosed | Non identifiés | Aucune note attribuable trouvée |
+| [sayit (Cipher)](https://sayit.cipher.academy/) | $6.58/month | Undisclosed | Non identifiés | Aucune note attribuable trouvée |
+| [SoundNativ](https://soundnativ.com/) | $7.50/month | Undisclosed | Non identifiés | AppStore: 5/5 (3)<br>GooglePlay: 5/5 (5) |
+| [Speakerly](https://www.speakerly.ai/) | $12.00/month | Undisclosed | Olga Ayvazyan | AppStore: 4.3/5 (19)<br>GooglePlay: 3.5/5 (128)<br>Trustpilot: 3.4/5 (106) |
+| [Speakometer](https://www.speakometer.net/index.html) | $2.50/month | Undisclosed | Non identifiés | AppStore: 4.7/5<br>GooglePlay: 4.5/5 |
+| [SpeakRight](https://getspeakright.com/) | $5.00/month | Undisclosed | Non identifiés | AppStore: 5/5 (2) |
+| [Speech Active](https://www.speechactive.com/english-pronunciation-course-features/?v=b870c45f9584) | — | Undisclosed | Georgie Harding | Aucune note attribuable trouvée |
 
 ### 1.1. Features
 
@@ -71,23 +71,21 @@ Shadowing explicite — ClearSay, Juna.
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [BREAC](https://www.breac.london/) | Entraînement britannique guidé par texte | $10.65/month | Undisclosed | Asude Tarlaci | Aucune note attribuable trouvée | Preuves détaillées (privées) |
-| [BritSpeech](https://www.britspeech.com/) | Accent britannique RP | Non confirmé | Undisclosed | Non identifiés | Lecture limitée | Preuves détaillées (privées) |
-| [Duoaccent](https://www.duoaccent.com/) | Prononciation pour commerciaux et prospection | Non confirmé | Undisclosed | Non identifiés | Aucune note attribuable trouvée | Preuves détaillées (privées) |
-| [English Accent Coach (.com)](https://www.englishaccentcoach.com/) | Perception des voyelles et consonnes | — | Undisclosed | Non identifiés | Lecture limitée | Preuves détaillées (privées) |
-| [Get Rid of your Accent UK1](https://apps.apple.com/gb/app/get-rid-of-your-accent-uk1/id673687753) | Auto-entraînement britannique | — | Undisclosed | Olga Smith | AppStore: 5/5 (4)<br>GooglePlay: 5/5 (72) | Preuves détaillées (privées) |
-| [Improve Your Accent](https://improveyouraccent.co.uk/) | Prononciation britannique, discrimination auditive et auto-comparaison visuelle de la hauteur | $61.12/month | Undisclosed | [Luke Nicholson](https://x.com/improveaccent) | Trustpilot: 4.7/5 (32) | Preuves détaillées (privées) |
-| [Phoneme](https://phoneme.app/) | Perception et IPA General American | — | Undisclosed | Non identifiés | Lecture limitée | Preuves détaillées (privées) |
-| [Say It](https://apps.apple.com/us/app/say-it-english-pronunciation/id919978521) | Dictionnaire visuel de prononciation | $8.83/month | Undisclosed | Jenny Dance | Lecture limitée | Preuves détaillées (privées) |
-| [SpeakLens](https://speaklens.app/) | Lecture à voix haute et comparaison de transcription | Non confirmé | Undisclosed | Non identifiés | Aucune note attribuable trouvée | Preuves détaillées (privées) |
-| [Speechling](https://speechling.com/) | Coaching humain asynchrone de prononciation | Non confirmé | Undisclosed | Non identifiés | AppStore: 4.8/5 (677)<br>GooglePlay: 4.4/5<br>Trustpilot: 4.1/5 (6) | Preuves détaillées (privées) |
-| [The Accent Kit](https://www.theaccentkit.com/) | Acteurs et préparation de dialectes : bibliothèque de modèles authentiques et pratique enregistrée | Non confirmé | Undisclosed | Non identifiés | GooglePlay: 2.3/5 (182) | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [BREAC](https://www.breac.london/) | Entraînement britannique guidé par texte | $10.65/month | Undisclosed | Asude Tarlaci | Aucune note attribuable trouvée |
+| [BritSpeech](https://www.britspeech.com/) | Accent britannique RP | Non confirmé | Undisclosed | Non identifiés | Lecture limitée |
+| [Duoaccent](https://www.duoaccent.com/) | Prononciation pour commerciaux et prospection | Non confirmé | Undisclosed | Non identifiés | Aucune note attribuable trouvée |
+| [English Accent Coach (.com)](https://www.englishaccentcoach.com/) | Perception des voyelles et consonnes | — | Undisclosed | Non identifiés | Lecture limitée |
+| [Get Rid of your Accent UK1](https://apps.apple.com/gb/app/get-rid-of-your-accent-uk1/id673687753) | Auto-entraînement britannique | — | Undisclosed | Olga Smith | AppStore: 5/5 (4)<br>GooglePlay: 5/5 (72) |
+| [Improve Your Accent](https://improveyouraccent.co.uk/) | Prononciation britannique, discrimination auditive et auto-comparaison visuelle de la hauteur | $61.12/month | Undisclosed | [Luke Nicholson](https://x.com/improveaccent) | Trustpilot: 4.7/5 (32) |
+| [Phoneme](https://phoneme.app/) | Perception et IPA General American | — | Undisclosed | Non identifiés | Lecture limitée |
+| [Say It](https://apps.apple.com/us/app/say-it-english-pronunciation/id919978521) | Dictionnaire visuel de prononciation | $8.83/month | Undisclosed | Jenny Dance | Lecture limitée |
+| [SpeakLens](https://speaklens.app/) | Lecture à voix haute et comparaison de transcription | Non confirmé | Undisclosed | Non identifiés | Aucune note attribuable trouvée |
+| [Speechling](https://speechling.com/) | Coaching humain asynchrone de prononciation | Non confirmé | Undisclosed | Non identifiés | AppStore: 4.8/5 (677)<br>GooglePlay: 4.4/5<br>Trustpilot: 4.1/5 (6) |
+| [The Accent Kit](https://www.theaccentkit.com/) | Acteurs et préparation de dialectes : bibliothèque de modèles authentiques et pratique enregistrée | Non confirmé | Undisclosed | Non identifiés | GooglePlay: 2.3/5 (182) |
 
-## 4. Evidence
-
-Detailed evidence.
+## 4. Notes and limitations
 
 Les prix annualisés impliquent un paiement annuel. ¹ Pour ELSA, le minimum IAP américain observé est 71 $/an (5,92 $/mois), avec un libellé générique et une éligibilité de checkout non confirmée ; Premium explicitement nommé apparaît à 99,99 $/an et Monthly à 19,99 $. Les achats uniques ne sont pas transformés en abonnement. Les nombres entre parenthèses sont les compteurs exacts disponibles. Les avis sont propres à chaque annuaire et à la région observée ; les compteurs arrondis ne sont pas des nombres exacts.
 

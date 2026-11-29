@@ -11,17 +11,17 @@ The comparison separates broad editors, task-specific services and enhancement-f
 
 Broad mobile/web editors with substantive correction and retouching tools. These overlap legitimately with [simple image editing](audit-image-editing-competitors.md); their enhancement tasks are assessed here.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Fotor](https://www.fotor.com/) | $3.33/month | Undisclosed | Jiang Duan | App Store: 4.7/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Picsart](https://picsart.com/) | $5.42/month | Undisclosed | Artavazd Mehrabyan; Hovhannes Avoyan | App Store: 4.7/5<br>Google Play: 4/5 | Preuves détaillées (privées) |
-| [PhotoDirector Mobile](https://www.cyberlink.com/products/apps/photodirector_en_US.html) | Unverified | Undisclosed | Jau Huang (CyberLink) | App Store: 4.5/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Luminar Mobile](https://skylum.com/luminar-mobile) | $3.33/month | Undisclosed | Dmitry Sytnik; Paul Muzok | App Store: 4.8/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [ON1 Photo RAW for Mobile](https://www.on1.com/products/photo-raw/mobile/) | Unverified | Undisclosed | Craig Keudell | App Store: 4.5/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Adobe Lightroom Mobile and Web](https://www.adobe.com/products/photoshop-lightroom/mobile.html) | $1.67/month | Undisclosed | Charles Geschke; John Warnock (Adobe) | App Store: 4.8/5<br>Google Play: 4.5/5 | Preuves détaillées (privées) |
-| [Snapseed](https://apps.apple.com/us/app/snapseed-photo-editor/id439438619) | — | Undisclosed | Nils Kokemohr (Nik Software; now Google) | App Store: 4.9/5<br>Google Play: 4.8/5 | Preuves détaillées (privées) |
-| [Photoshop Express](https://apps.apple.com/us/app/photoshop-express-photo-editor/id331975235) | $4.99/month | Undisclosed | Charles Geschke; John Warnock (Adobe) | App Store: 4.7/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [Darkroom Mobile](https://darkroom.co/) | $3.33/month | Undisclosed | Jasper Hauser; Majd Taby | App Store: 4.8/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Fotor](https://www.fotor.com/) | $3.33/month | Undisclosed | Jiang Duan | App Store: 4.7/5<br>Google Play: 4.3/5 |
+| [Picsart](https://picsart.com/) | $5.42/month | Undisclosed | Artavazd Mehrabyan; Hovhannes Avoyan | App Store: 4.7/5<br>Google Play: 4/5 |
+| [PhotoDirector Mobile](https://www.cyberlink.com/products/apps/photodirector_en_US.html) | Unverified | Undisclosed | Jau Huang (CyberLink) | App Store: 4.5/5<br>Google Play: 4.2/5 |
+| [Luminar Mobile](https://skylum.com/luminar-mobile) | $3.33/month | Undisclosed | Dmitry Sytnik; Paul Muzok | App Store: 4.8/5<br>Google Play: 4.5/5 |
+| [ON1 Photo RAW for Mobile](https://www.on1.com/products/photo-raw/mobile/) | Unverified | Undisclosed | Craig Keudell | App Store: 4.5/5<br>Google Play: 4.3/5 |
+| [Adobe Lightroom Mobile and Web](https://www.adobe.com/products/photoshop-lightroom/mobile.html) | $1.67/month | Undisclosed | Charles Geschke; John Warnock (Adobe) | App Store: 4.8/5<br>Google Play: 4.5/5 |
+| [Snapseed](https://apps.apple.com/us/app/snapseed-photo-editor/id439438619) | — | Undisclosed | Nils Kokemohr (Nik Software; now Google) | App Store: 4.9/5<br>Google Play: 4.8/5 |
+| [Photoshop Express](https://apps.apple.com/us/app/photoshop-express-photo-editor/id331975235) | $4.99/month | Undisclosed | Charles Geschke; John Warnock (Adobe) | App Store: 4.7/5<br>Google Play: 4.4/5 |
+| [Darkroom Mobile](https://darkroom.co/) | $3.33/month | Undisclosed | Jasper Hauser; Majd Taby | App Store: 4.8/5 |
 
 ### 1.1. Features
 
@@ -43,54 +43,54 @@ Broad mobile/web editors with substantive correction and retouching tools. These
 
 Portraits, product catalogs, property listings, vehicles, food and publishing have different fidelity and throughput requirements. Guided-capture apps help composition before or around capture; they are not all restorers of imported photos. Vehicle/product background workflows concern the photographed subject; hypothetical renovation or professional preview remains a separate [visualization](audit-professional-visualization-competitors.md) task.
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Facetune](https://www.facetuneapp.com/) | Portrait retouching | $6.5/month | Undisclosed | Amit Goldstein; Itai Tsiddon; Nir Pochter; Yaron Inger; Zeev Farbman (Lightricks) | App Store: 4.6/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [AirBrush](https://airbrush.com/) | Portrait retouching | $8/month | Undisclosed | Unverified | App Store: 4.8/5<br>Google Play: 4.1/5 | Preuves détaillées (privées) |
-| [TouchRetouch](https://apps.apple.com/us/app/touchretouch/id373311252) | Object removal | $1.25/month | Undisclosed | Unverified | App Store: 4.7/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
-| [Evoto Mobile and Online](https://www.evoto.ai/) | Portrait retouching | $4.92/month | Undisclosed | Mitta Zhang | App Store: 4.9/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [Retouch4me Online](https://retouch4.me/online-photo-retouching) | Portrait retouching | Unverified | Undisclosed | Alexey Tsarev; Oleg Sharonov; Vitaly Glebochkin | Unverified | Preuves détaillées (privées) |
-| [Autoenhance.ai](https://autoenhance.ai/) | Property photo enhancement | $58/month | Undisclosed | Adrian Gill; Jamie McInally | Unverified | Preuves détaillées (privées) |
-| [Spyne Studio AI](https://www.spyne.ai/products/car-merchandising) | Vehicle merchandising | On request | Undisclosed | Deepiti Prasad; Sanjay Varnwal | App Store: 3.7/5<br>Google Play: 2.8/5<br>G2: 4.8/5 | Preuves détaillées (privées) |
-| [CarCutter](https://www.carcutter.com/) | Vehicle photographs | On request | Undisclosed | Florian König; Patrick Schwarzenberger; Stefan Fedl | App Store: 3.1/5<br>Google Play: 3.2/5<br>G2: 4.5/5 | Preuves détaillées (privées) |
-| [Car Studio AI](https://carstudio.ai/) | Vehicle photographs | $30.99/month | Undisclosed | Ahmet Eren Öztürkmen | App Store: 4.3/5<br>Google Play: 2.6/5<br>G2: 5/5 | Preuves détaillées (privées) |
-| [Photoroom](https://www.photoroom.com/) | Seller images | $7.5/month | Undisclosed | Eliot Andres; Matt Rouif | App Store: 4.8/5<br>Google Play: 4.7/5 | Preuves détaillées (privées) |
-| [Pixelcut](https://www.pixelcut.ai/) | Seller images | $8/month | Undisclosed | Dominique Yahyavi; Prasanth Veerina | App Store: 4.7/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Pebblely](https://pebblely.com/) | Product backgrounds | $7.5/month | Undisclosed | Alfred Lua; Swee Kiat Lim | G2: 4/5 | Preuves détaillées (privées) |
-| [FoodShot AI](https://foodshot.ai/) | Food photographs | $9/month | Undisclosed | Ali Tanış | App Store: 4.9/5<br>Google Play: 4.4/5<br>G2: 5/5 | Preuves détaillées (privées) |
-| [Pixometry](https://pixometry.com/) | Print and publishing | Unverified | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [Viesus](https://www.viesus.com/) | Image quality automation | $10/month | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [slay](https://www.slaycamera.com/) | Guided capture | $2.99/month | Undisclosed | Ibrohim Abdivokhidov | Unverified | Preuves détaillées (privées) |
-| [YoungPhoto](https://apps.apple.com/us/app/youngphoto-aesthetic-camera/id6763737180) | Guided capture | — | Undisclosed | Unverified | App Store: 4.5/5 | Preuves détaillées (privées) |
-| [GudoCam](https://gudocam.com/en/) | Guided capture | $3.33/month | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [Perfectly Clear Cloud](https://perfectlyclear.ai/products/perfectly-clear-cloud/) | Batch image enhancement | — | Undisclosed | Brad Malcolm; Jeff Stephens | Unverified | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Facetune](https://www.facetuneapp.com/) | Portrait retouching | $6.5/month | Undisclosed | Amit Goldstein; Itai Tsiddon; Nir Pochter; Yaron Inger; Zeev Farbman (Lightricks) | App Store: 4.6/5<br>Google Play: 4.4/5 |
+| [AirBrush](https://airbrush.com/) | Portrait retouching | $8/month | Undisclosed | Unverified | App Store: 4.8/5<br>Google Play: 4.1/5 |
+| [TouchRetouch](https://apps.apple.com/us/app/touchretouch/id373311252) | Object removal | $1.25/month | Undisclosed | Unverified | App Store: 4.7/5<br>Google Play: 4.4/5 |
+| [Evoto Mobile and Online](https://www.evoto.ai/) | Portrait retouching | $4.92/month | Undisclosed | Mitta Zhang | App Store: 4.9/5<br>Google Play: 4.6/5 |
+| [Retouch4me Online](https://retouch4.me/online-photo-retouching) | Portrait retouching | Unverified | Undisclosed | Alexey Tsarev; Oleg Sharonov; Vitaly Glebochkin | Unverified |
+| [Autoenhance.ai](https://autoenhance.ai/) | Property photo enhancement | $58/month | Undisclosed | Adrian Gill; Jamie McInally | Unverified |
+| [Spyne Studio AI](https://www.spyne.ai/products/car-merchandising) | Vehicle merchandising | On request | Undisclosed | Deepiti Prasad; Sanjay Varnwal | App Store: 3.7/5<br>Google Play: 2.8/5<br>G2: 4.8/5 |
+| [CarCutter](https://www.carcutter.com/) | Vehicle photographs | On request | Undisclosed | Florian König; Patrick Schwarzenberger; Stefan Fedl | App Store: 3.1/5<br>Google Play: 3.2/5<br>G2: 4.5/5 |
+| [Car Studio AI](https://carstudio.ai/) | Vehicle photographs | $30.99/month | Undisclosed | Ahmet Eren Öztürkmen | App Store: 4.3/5<br>Google Play: 2.6/5<br>G2: 5/5 |
+| [Photoroom](https://www.photoroom.com/) | Seller images | $7.5/month | Undisclosed | Eliot Andres; Matt Rouif | App Store: 4.8/5<br>Google Play: 4.7/5 |
+| [Pixelcut](https://www.pixelcut.ai/) | Seller images | $8/month | Undisclosed | Dominique Yahyavi; Prasanth Veerina | App Store: 4.7/5<br>Google Play: 4.2/5 |
+| [Pebblely](https://pebblely.com/) | Product backgrounds | $7.5/month | Undisclosed | Alfred Lua; Swee Kiat Lim | G2: 4/5 |
+| [FoodShot AI](https://foodshot.ai/) | Food photographs | $9/month | Undisclosed | Ali Tanış | App Store: 4.9/5<br>Google Play: 4.4/5<br>G2: 5/5 |
+| [Pixometry](https://pixometry.com/) | Print and publishing | Unverified | Undisclosed | Unverified | Unverified |
+| [Viesus](https://www.viesus.com/) | Image quality automation | $10/month | Undisclosed | Unverified | Unverified |
+| [slay](https://www.slaycamera.com/) | Guided capture | $2.99/month | Undisclosed | Ibrohim Abdivokhidov | Unverified |
+| [YoungPhoto](https://apps.apple.com/us/app/youngphoto-aesthetic-camera/id6763737180) | Guided capture | — | Undisclosed | Unverified | App Store: 4.5/5 |
+| [GudoCam](https://gudocam.com/en/) | Guided capture | $3.33/month | Undisclosed | Unverified | Unverified |
+| [Perfectly Clear Cloud](https://perfectlyclear.ai/products/perfectly-clear-cloud/) | Batch image enhancement | — | Undisclosed | Brad Malcolm; Jeff Stephens | Unverified |
 
 ## 3. AI-Native
 
 Enhancement-first AI products are grouped once here, including repair, colorization, detail reconstruction and upscaling. An additional playful-generation mode does not invalidate a documented improvement task; [fun AI photo transformation](audit-fun-ai-photo-editing-competitors.md) remains a neighboring audit. The web/mobile editions of Topaz, HitPaw, VanceAI and Upscayl are assessed separately from installed software.
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Remini](https://remini.ai/) | $9.99/month | Undisclosed | Shuo Huang | App Store: 4.6/5<br>Google Play: 4.1/5 | Preuves détaillées (privées) |
-| [YouCam Enhance](https://www.perfectcorp.com/consumer/apps/yce) | $3.33/month | Undisclosed | Alice Chang (Perfect Corp.) | App Store: 4.6/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Let’s Enhance](https://letsenhance.io/) | $9/month | Undisclosed | Sofiia Shvets; Vlad Pranskevičius | Capterra: 4.5/5<br>G2: 4.6/5 | Preuves détaillées (privées) |
-| [VanceAI Web](https://vanceai.com/) | $15/month | Undisclosed | Tao Feng | G2: 4.5/5 | Preuves détaillées (privées) |
-| [Visify](https://apps.apple.com/us/app/visify-ai-photo-generator/id6472172759) | Unverified | Undisclosed | Yaroslav Morozov (Universe Group) | App Store: 4.7/5 | Preuves détaillées (privées) |
-| [PhotoBoost (Tap AI)](https://play.google.com/store/apps/details?id=tap.photo.boost.restoration) | $3.33/month | Undisclosed | Ofir Krisspel (Tap Mobile) | App Store: 4.6/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [PhotoApp](https://apps.apple.com/us/app/photoapp-ai-photo-enhancer/id1596089614) | $2.92/month | Undisclosed | Cem Ortabaş; Kaan Ortabaş (HubX) | App Store: 4.6/5<br>Google Play: 4.2/5 | Preuves détaillées (privées) |
-| [Pixelup](https://apps.apple.com/us/app/pixelup-ai-photo-enhancer-app/id1589599169) | Unverified | Undisclosed | Unverified | App Store: 4.4/5<br>Google Play: 3.9/5 | Preuves détaillées (privées) |
-| [EnhanceFox](https://apps.apple.com/us/app/photo-enhancer-enhancefox-ai/id1544212575) | $0.83/month | Undisclosed | Unverified | App Store: 4.3/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [PicWish](https://picwish.com/) | $5/month | Undisclosed | Unverified | App Store: 4/5<br>Google Play: 2.8/5 | Preuves détaillées (privées) |
-| [Upscale.media](https://www.upscale.media/) | $5.84/month | Undisclosed | Farooq Adam; Harsh Shah; Sreeraman MG (Pixelbin / Fynd) | App Store: 4.3/5<br>Google Play: 3.7/5<br>G2: 4.6/5 | Preuves détaillées (privées) |
-| [Bigjpg](https://bigjpg.com/) | — | Undisclosed | Unverified | App Store: 4/5<br>Google Play: 3.6/5 | Preuves détaillées (privées) |
-| [ImageColorizer](https://imagecolorizer.com/) | $1.67/month | Undisclosed | Unverified | App Store: 4.6/5<br>Google Play: 4.3/5 | Preuves détaillées (privées) |
-| [Topaz for Web and Mobile](https://www.topazlabs.com/tools/photo-restoration) | $16.58/month | Undisclosed | Albert Yang | App Store: 4.6/5 | Preuves détaillées (privées) |
-| [HitPaw Online Photo Enhancer](https://online.hitpaw.com/online-photo-enhancer.html) | $16.67/month | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
-| [Upscayl Cloud](https://upscayl.org/) | $7.5/month | Undisclosed | Unverified | Unverified | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [Remini](https://remini.ai/) | $9.99/month | Undisclosed | Shuo Huang | App Store: 4.6/5<br>Google Play: 4.1/5 |
+| [YouCam Enhance](https://www.perfectcorp.com/consumer/apps/yce) | $3.33/month | Undisclosed | Alice Chang (Perfect Corp.) | App Store: 4.6/5<br>Google Play: 4.2/5 |
+| [Let’s Enhance](https://letsenhance.io/) | $9/month | Undisclosed | Sofiia Shvets; Vlad Pranskevičius | Capterra: 4.5/5<br>G2: 4.6/5 |
+| [VanceAI Web](https://vanceai.com/) | $15/month | Undisclosed | Tao Feng | G2: 4.5/5 |
+| [Visify](https://apps.apple.com/us/app/visify-ai-photo-generator/id6472172759) | Unverified | Undisclosed | Yaroslav Morozov (Universe Group) | App Store: 4.7/5 |
+| [PhotoBoost (Tap AI)](https://play.google.com/store/apps/details?id=tap.photo.boost.restoration) | $3.33/month | Undisclosed | Ofir Krisspel (Tap Mobile) | App Store: 4.6/5<br>Google Play: 4.6/5 |
+| [PhotoApp](https://apps.apple.com/us/app/photoapp-ai-photo-enhancer/id1596089614) | $2.92/month | Undisclosed | Cem Ortabaş; Kaan Ortabaş (HubX) | App Store: 4.6/5<br>Google Play: 4.2/5 |
+| [Pixelup](https://apps.apple.com/us/app/pixelup-ai-photo-enhancer-app/id1589599169) | Unverified | Undisclosed | Unverified | App Store: 4.4/5<br>Google Play: 3.9/5 |
+| [EnhanceFox](https://apps.apple.com/us/app/photo-enhancer-enhancefox-ai/id1544212575) | $0.83/month | Undisclosed | Unverified | App Store: 4.3/5<br>Google Play: 4.3/5 |
+| [PicWish](https://picwish.com/) | $5/month | Undisclosed | Unverified | App Store: 4/5<br>Google Play: 2.8/5 |
+| [Upscale.media](https://www.upscale.media/) | $5.84/month | Undisclosed | Farooq Adam; Harsh Shah; Sreeraman MG (Pixelbin / Fynd) | App Store: 4.3/5<br>Google Play: 3.7/5<br>G2: 4.6/5 |
+| [Bigjpg](https://bigjpg.com/) | — | Undisclosed | Unverified | App Store: 4/5<br>Google Play: 3.6/5 |
+| [ImageColorizer](https://imagecolorizer.com/) | $1.67/month | Undisclosed | Unverified | App Store: 4.6/5<br>Google Play: 4.3/5 |
+| [Topaz for Web and Mobile](https://www.topazlabs.com/tools/photo-restoration) | $16.58/month | Undisclosed | Albert Yang | App Store: 4.6/5 |
+| [HitPaw Online Photo Enhancer](https://online.hitpaw.com/online-photo-enhancer.html) | $16.67/month | Undisclosed | Unverified | Unverified |
+| [Upscayl Cloud](https://upscayl.org/) | $7.5/month | Undisclosed | Unverified | Unverified |
 
-## 4. Evidence
+## 4. Notes and limitations
 
-Detailed evidence. The final SQLite file uses the unchanged canonical 15 tables, 137 fields and 10 views. Compatible, traceable prior observations are reclassified with exact provenance; superseded or incompatible material is removed from the final data, with earlier versions preserved in Git history. The bounded pass covers 44 retained offers, not every app in the market. Four late leads (AureaCam, Realtog, PropertyPolish and RoomLab) remain unqualified outside this comparison and are recorded in the same candidate register. Source blocks remain open limitations, not successful checks.
+The final SQLite file uses the unchanged canonical 15 tables, 137 fields and 10 views. Compatible, traceable prior observations are reclassified with exact provenance; superseded or incompatible material is removed from the final data, with earlier versions preserved in Git history. The bounded pass covers 44 retained offers, not every app in the market. Four late leads (AureaCam, Realtog, PropertyPolish and RoomLab) remain unqualified outside this comparison and are recorded in the same candidate register. Source blocks remain open limitations, not successful checks.
 
 - **Revenue:** Undisclosed means no admissible, comparable current revenue was established for the retained edition. Company-wide figures, unknown economic periods and estimates combining desktop, API or other products remain contextual evidence, not edition MRR. Sensor Tower's cloud name-search quota was already exhausted; that route was not retried or bypassed. Exact public store-profile reads returned empty/unusable content or technical failures. Worldwide revenue geography, metric and period could not be verified. Indexed excerpts never substitute for a successful profile read. The 24-month cutoff is 12 October 2024.
 - **Access:** Native fetches and actual directory searches are distinguished from engine `site:` searches. The scraper Worker had no available authorized credentials and remains unattempted. Trustpilot's prior origin refusal persisted after one proof-backed retry. Capterra/G2 refusals for specified mixed offers and the repeated Fotor Capterra refusal were respected; eligible G2 and pure-SaaS Capterra searches continued. Missing profiles, missing scores, denied access and unknown applicability are distinct in SQL.

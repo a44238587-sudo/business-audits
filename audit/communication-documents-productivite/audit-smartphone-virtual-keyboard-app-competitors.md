@@ -12,13 +12,13 @@ International comparison of smartphone text-entry keyboards on the App Store and
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [ai.type](https://www.aitype.com/) | — | Undisclosed | Eitan Fitusi; Udi Yehezkel | Google Play: 4.0/5 | Preuves détaillées (privées) |
-| [AnySoftKeyboard](https://anysoftkeyboard.github.io/) | — | Undisclosed | Menny Even-Danan (creator) | Google Play: 3.0/5 | Preuves détaillées (privées) |
-| [Bobble AI Keyboard](https://www.bobble.ai/) | $7.92/month* | Undisclosed | Ankit Prasad; Rahul Prasad; Mohd Wassem | App Store: 4.6/5<br>Google Play: 4.1/5 | Preuves détaillées (privées) |
-| [Kika Keyboard](https://www.kikakeyboard.com/) | $5.00/month | Undisclosed | Bill Hu | App Store: 4.6/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [Tappa Keyboard](https://www.tappa.com/) | — | Undisclosed | Colin Jeavons; Justin Sherry (Mocha Global predecessor) | App Store: 4.0/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [ai.type](https://www.aitype.com/) | — | Undisclosed | Eitan Fitusi; Udi Yehezkel | Google Play: 4.0/5 |
+| [AnySoftKeyboard](https://anysoftkeyboard.github.io/) | — | Undisclosed | Menny Even-Danan (creator) | Google Play: 3.0/5 |
+| [Bobble AI Keyboard](https://www.bobble.ai/) | $7.92/month* | Undisclosed | Ankit Prasad; Rahul Prasad; Mohd Wassem | App Store: 4.6/5<br>Google Play: 4.1/5 |
+| [Kika Keyboard](https://www.kikakeyboard.com/) | $5.00/month | Undisclosed | Bill Hu | App Store: 4.6/5<br>Google Play: 4.6/5 |
+| [Tappa Keyboard](https://www.tappa.com/) | — | Undisclosed | Colin Jeavons; Justin Sherry (Mocha Global predecessor) | App Store: 4.0/5 |
 
 ### 1.1. Features
 
@@ -34,21 +34,19 @@ International comparison of smartphone text-entry keyboards on the App Store and
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Desh Keyboard](https://www.deshkeyboard.com/) | Indic transliteration | — | Undisclosed | Saneem Perinkadakkat; Ajnas Kt; Jazeem Basheer | App Store: 4.7/5<br>Google Play: 4.6/5 | Preuves détaillées (privées) |
-| [MessagEase](https://www.exideas.com/ME/) | Nine-key gesture entry | Unknown | Undisclosed | Saied Nesbat (creator) | App Store: 4.0/5<br>Google Play: 2.5/5 | Preuves détaillées (privées) |
-| [Unexpected Keyboard](https://github.com/Julow/Unexpected-Keyboard/) | Directional symbol entry | — | Undisclosed | Jules Aguillon (maintainer) | Google Play: 4.2/5 | Preuves détaillées (privées) |
+| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [Desh Keyboard](https://www.deshkeyboard.com/) | Indic transliteration | — | Undisclosed | Saneem Perinkadakkat; Ajnas Kt; Jazeem Basheer | App Store: 4.7/5<br>Google Play: 4.6/5 |
+| [MessagEase](https://www.exideas.com/ME/) | Nine-key gesture entry | Unknown | Undisclosed | Saied Nesbat (creator) | App Store: 4.0/5<br>Google Play: 2.5/5 |
+| [Unexpected Keyboard](https://github.com/Julow/Unexpected-Keyboard/) | Directional symbol entry | — | Undisclosed | Jules Aguillon (maintainer) | Google Play: 4.2/5 |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Evidence<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [CleverType](https://www.clevertype.co/) | Unknown | Undisclosed | Anjal Saneen | App Store: 4.1/5<br>Google Play: 4.4/5 | Preuves détaillées (privées) |
+| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| :---: | :---: | :---: | :---: | :---: |
+| [CleverType](https://www.clevertype.co/) | Unknown | Undisclosed | Anjal Saneen | App Store: 4.1/5<br>Google Play: 4.4/5 |
 
-## 4. Evidence
-
-Detailed canonical SQL evidence.
+## 4. Notes and limitations
 
 22 of 22 researched features have evidence-backed support for at least one retained product; 12 meet the threshold of three confirmed generalists and appear above. The SQL preserves 198 retained-product/feature pairs, plus evidence for excluded products. Directional symbol gestures, clipboard functions and larger-key adaptations are researched separately from word-swipe typing, cloud AI and accessibility permissions.
 
