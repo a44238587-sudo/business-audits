@@ -1,122 +1,82 @@
 # AI-Native Visual Editors Research Audit
 
-
-Last modified: 3 November 2026.
-
-31 visual-editing products: 16 generalist workspaces and 15 specialist tools. Selection requires editing existing visuals, arranging editable compositions or connecting models in repeatable visual workflows. Figma Weave is operated within Figma's diversified product portfolio and is excluded as a secondary offer; model-provider-led products are also excluded. This is a web/SaaS comparison, without a claim of exhaustive market coverage.
+Last modified: 29 November 2026.
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [Magnific](https://www.magnific.com/) | $12.85/month | $19,166,667 MRR | [Joaquín Cuenca](https://x.com/cuenca); Alejandro Sánchez; Pablo Blanes | Trustpilot: 4/5<br>G2: 4.7/5<br>Capterra: 3.3/5 |
-| [Lovart](https://www.lovart.ai/) | $19/month | >$6,666,667 MRR | Melvin Chen; [Haofan Wang](https://x.com/Haofan_Wang); Elena Leung | Trustpilot: 1.5/5<br>G2: 4.7/5 |
-| [OpenArt](https://openart.ai/) | $14/month | >$5,833,333 MRR | [Coco Mao](https://x.com/cocokechun); [John Qiao](https://x.com/johnqiao0618) | Trustpilot: 3.6/5<br>G2: 2.7/5<br>Capterra: 1/5 |
-| [Kittl](https://www.kittl.com/) | $19/month | Undisclosed | Nicolas Heymann; Tobias Saul | Trustpilot: 4.7/5<br>G2: 4.7/5<br>Capterra: 4.8/5 |
-| [Dzine](https://www.dzine.ai/) | $7/month | Undisclosed | [Chen Fang](https://x.com/FCSYT); Jue Wang | Trustpilot: 2.9/5 |
-| [Fuser](https://fuser.studio/) | $22.50/month | Undisclosed | [Dalena Tran](https://x.com/dalenaxtran); [Hirad Sab](https://x.com/hiradsab) | Not verified |
-| [FLORA](https://flora.ai/) | $18/month | Undisclosed | [Weber Wong](https://x.com/weberwongwong) | Not verified |
-| [Visuali](https://visuali.io/) | $20/month | Undisclosed | Not verified | Not verified |
-| [Pixomi AI Studio](https://pixomi.ai/studio/) | Undisclosed | Undisclosed | Not verified | Not verified |
-| [Reclips Canvas](https://reclips.ai/products/canvas) | Undisclosed | Undisclosed | Not verified | G2: 4.4/5 |
-| [Mobbi Canvas](https://www.mobbi.ai/blog/mobbi-canvas-launch) | Undisclosed | Undisclosed | Luv L. | Not verified |
-| [Imgo](https://imgo.ai/en/features/canvas-editor) | Undisclosed | Undisclosed | Not verified | Not verified |
-| [Wireflow](https://www.wireflow.ai/visual-ai-canvas-editor) | $24/month | Undisclosed | [Michael Aubry](https://x.com/michaelaubry); Andrew Adams | Not verified |
-| [Gloria](https://www.usegloria.com/) | Undisclosed | Undisclosed | Not verified | Not verified |
-| [LabTool.AI](https://www.labtool.ai/) | Undisclosed | Undisclosed | Not verified | Not verified |
-| [NodeTool](https://nodetool.ai/cloud) | Undisclosed | Undisclosed | Not verified | Not verified |
+| [Magnific](https://www.magnific.com/) | Subscription · ≈$160.10/year | ≈$19.17m MRR | Alejandro Sánchez; Joaquín Cuenca; Pablo Blanes | [Capterra](https://www.capterra.com/p/10023365/Freepik/): 3.3/5<br>[G2](https://www.g2.com/products/magnific/reviews): 4.7/5<br>[Trustpilot](https://www.trustpilot.com/review/www.magnific.com): 3.9/5 |
+| [Lovart](https://www.lovart.ai/) | Subscription · $19/month | ≈$6.67m MRR | Elena Leung; Haofan Wang; Melvin Chen | [G2](https://www.g2.com/products/lovart-ai/reviews): 4.7/5<br>[Trustpilot](https://www.trustpilot.com/review/www.lovart.ai): 1.5/5 |
+| [OpenArt](https://openart.ai/) | Subscription · $14/month | ≈$5.83m MRR | Coco Mao; [John Qiao](https://x.com/johnqiao0618/with_replies) | [Capterra](https://www.capterra.com/p/10015082/OpenArt/): 1/5<br>[G2](https://www.g2.com/products/openart/reviews): 2.7/5<br>[Trustpilot](https://www.trustpilot.com/review/openart.ai): 3.4/5 |
+| [Visuali](https://visuali.io/) | Subscription · $20/month | ≈$266 MRR |  | |
+| [Codia Studio](https://codia.ai/features/studio) | Subscription · $192/year | Undisclosed |  | |
+| [Dzine](https://www.dzine.ai/) | Subscription · $8.99/month | Undisclosed | Chen Fang; Jue Wang | [Trustpilot](https://www.trustpilot.com/review/dzine.ai): 2.9/5 |
+| [FLORA](https://flora.ai/) | Subscription · $18/month | Undisclosed | Weber Wong | |
+| [Fuser](https://fuser.studio/) | Subscription · $48/year | Undisclosed | Dalena Tran; [Hirad Sab](https://x.com/hiradsab) | |
+| [GenCanvas.ai](https://gencanvas.ai/) | Quote | Undisclosed |  | |
+| [Imgo](https://imgo.ai/en/features/canvas-editor) | Subscription · $19.9/month | Undisclosed |  | |
+| [Kittl](https://www.kittl.com/) | Subscription · $15/month | Undisclosed | Nicolas Heymann; Tobias Saul | [Capterra](https://www.capterra.com/p/10011139/Kittl/): 4.8/5<br>[G2](https://www.g2.com/products/kittl/reviews): 4.7/5<br>[Trustpilot](https://www.trustpilot.com/review/kittl.com): 4.6/5 |
+| [LabTool.AI](https://www.labtool.ai/) | Subscription · $189/year | Undisclosed | Joseph Xie | |
+| [Mobbi Canvas](https://www.mobbi.ai/blog/mobbi-canvas-launch) | Subscription · $15/month | Undisclosed | Luv L. | |
+| [NodeTool](https://nodetool.ai/cloud) | Free | Undisclosed |  | |
+| [Picsart Flow](https://picsart.com/flow/) | Subscription · $126/year | Undisclosed |  | |
+| [Pixomi AI Studio](https://pixomi.ai/studio/) | Subscription · $29.9/month | Undisclosed |  | |
+| [Planegraph](https://planegraph.com/workflow) | Subscription · $19/month | Undisclosed |  | |
+| [Reclips Canvas](https://reclips.ai/products/canvas) | Subscription · $20/month | Undisclosed |  | [G2](https://www.g2.com/products/reclips-ai/reviews): 4.4/5 |
+| [Wireflow](https://www.wireflow.ai/docs) | Subscription · $36/month | Undisclosed | Andrew Adams; [Michael Aubry](https://x.com/michaelaubry) | |
 
 ### 1.1. Features
 
-Eighteen principal criteria cover editing control, creative workflows, production scale and team use. Seventeen meet the three-generalist display threshold; batch processing remains documented in SQL. ✅ means verified support; ❌ means support is not credited, not verified absence.
+A feature not confirmed after research is considered absent for this comparison.
 
-| Product<br> | Image generation<br> | Video generation<br> | API access<br> | Background removal<br> | Background replacement<br> | Brand kits<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Magnific | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| Lovart | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
-| OpenArt | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
-| Kittl | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Dzine | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Fuser | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| FLORA | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| Visuali | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |
-| Pixomi AI Studio | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| Reclips Canvas | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| Mobbi Canvas | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| Imgo | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| Wireflow | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| Gloria | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
-| LabTool.AI | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| NodeTool | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-
-| Product<br> | Typography<br> | Image upscaling<br> | Multilayer editing<br> | Multiple models<br> | Prompt-based photo editing<br> | Reusable editing workflows / templates<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Magnific | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Lovart | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| OpenArt | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ |
-| Kittl | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Dzine | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |
-| Fuser | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| FLORA | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ |
-| Visuali | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| Pixomi AI Studio | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Reclips Canvas | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Mobbi Canvas | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ |
-| Imgo | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Wireflow | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Gloria | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| LabTool.AI | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| NodeTool | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
-
-| Product<br> | Localized editing<br> | Team workspace collaboration<br> | Video editing<br> | Canvas workspace<br> | Visual node-based workflow canvas<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| Magnific | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Lovart | ✅ | ✅ | ✅ | ✅ | ❌ |
-| OpenArt | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Kittl | ❌ | ✅ | ❌ | ✅ | ❌ |
-| Dzine | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Fuser | ✅ | ✅ | ✅ | ✅ | ✅ |
-| FLORA | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Visuali | ✅ | ❌ | ❌ | ✅ | ❌ |
-| Pixomi AI Studio | ❌ | ❌ | ✅ | ✅ | ✅ |
-| Reclips Canvas | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Mobbi Canvas | ❌ | ❌ | ✅ | ✅ | ✅ |
-| Imgo | ❌ | ❌ | ✅ | ✅ | ❌ |
-| Wireflow | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Gloria | ❌ | ✅ | ❌ | ✅ | ✅ |
-| LabTool.AI | ✅ | ✅ | ❌ | ✅ | ❌ |
-| NodeTool | ❌ | ❌ | ✅ | ✅ | ❌ |
+| Products | API access | Background removal | Background replacement | Batch image processing | Brand kits | Canvas workspace | Image generation | Image upscaling | Localized editing | Multilayer editing | Multiple models | Prompt-based photo editing | Reusable editing workflows / templates | Team workspace collaboration | Typography | Video editing | Video generation | Visual node-based workflow canvas |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Magnific | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Lovart | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
+| OpenArt | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ |
+| Visuali | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Codia Studio | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ |
+| Dzine | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| FLORA | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Fuser | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| GenCanvas.ai | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
+| Imgo | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |
+| Kittl | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| LabTool.AI | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
+| Mobbi Canvas | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| NodeTool | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| Picsart Flow | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Pixomi AI Studio | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Planegraph | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Reclips Canvas | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Wireflow | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Niche | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Photoroom](https://www.photoroom.com/) | E-commerce listing visuals | $7.50/month | Undisclosed | [Matthieu Rouif](https://x.com/matthieurouif); Eliot Andres | Trustpilot: 2.2/5<br>G2: 4.3/5<br>Capterra: 4.6/5 |
-| [Pixelcut](https://www.pixelcut.ai/) | Product visuals for sellers | $8/month | Undisclosed | [Dominique Yahyavi](https://x.com/dyah10); [Prasanth Veerina](https://x.com/pveerina) | Trustpilot: 1.7/5 |
-| [Kive](https://kive.ai/) | Brand product imagery | $40/month | Undisclosed | [Olof Lindh](https://x.com/lindh) | Trustpilot: 2.8/5<br>G2: 4.3/5 |
-| [Claid](https://claid.ai/) | Product photography and API | Undisclosed | Undisclosed | [Sofiia Shvets](https://x.com/Sofi_Shvets); [Vlad Pranskevičius](https://x.com/vlprans) | Trustpilot: 4.1/5<br>G2: 4.5/5 |
-| [Pebblely](https://pebblely.com/) | Product backgrounds | $9/month | Undisclosed | [Alfred Lua](https://x.com/alfred_lua); Swee Kiat Lim | Trustpilot: 2.9/5 |
-| [Flair](https://flair.ai/) | Product photoshoot staging | $8/month | Undisclosed | [Mickey Friedman](https://x.com/mickeyxfriedman); Erich Chen | Trustpilot: 2.3/5 |
-| [Mokker](https://mokker.ai/) | Product background replacement | $13/month | Undisclosed | Mirko Vodegel; Nikolaus Redl; Lukas Fechtig | G2: 4.8/5 |
-| [Tab Story](https://www.tabstory.net/tools/infinite-canvas) | Comics and webtoons | — | Undisclosed | Not verified | Not verified |
-| [Designkit](https://www.designkit.com/) | E-commerce design | Undisclosed | Undisclosed | Not verified | Not verified |
-| [HeyOz](https://heyoz.com/) | Advertising creatives | Undisclosed | Undisclosed | Not verified | G2: 5/5 |
-| [Pixeroom](https://pixeroom.com/) | Bulk product photos | $3.90/month | Undisclosed | Not verified | Not verified |
-| [Retouchable](https://retouchable.ai/) | Product retouching | Undisclosed | Undisclosed | Not verified | Not verified |
-| [StudioShelf](https://aistudioshelf.com/) | E-commerce product visuals | Undisclosed | Undisclosed | Not verified | Not verified |
-| [MakeSKU](https://makesku.com/tools/ai-product-photo-editor) | Product image preparation | Undisclosed | Undisclosed | Not verified | Not verified |
-| [Aluo](https://aluo.ai/) | Product image canvas | Undisclosed | Undisclosed | Ivanvolt | Not verified |
-
-## 4. Notes and limitations
-
-The current canonical SQL contains 31 retained products, 18 principal criteria and 31 concise source-linked functional syntheses. All 18 criteria have been researched and have positive evidence somewhere in the retained selection; 17 meet the generalist matrix threshold. The former 139-criterion inventory is replaced, not hidden elsewhere in the final schema. This is a documented commercial comparison, not a hands-on quality benchmark.
-
-Compatible research from 8–19 October is reused with its actual dates and provenance. The 157 saved internal directory searches are actual browser actions, not native fetches or Worker calls. Required retained-company searches are documented; inaccessible pages, unknown prices or identities and non-comparable revenue remain explicit. The 30 historical review-control warnings and ten blocked conditional queries concern excluded or pending candidates, not the 31 retained offers. Publication alone does not establish a fully verified fact for every field.
-
-Prices are USD monthly equivalents; annual commitments, seat units, promotions and conversion details remain in SQL. Lovart, OpenArt, Kittl, Visuali, Kive and Flair retain compatible 8 October pricing where later reads did not fully reconfirm the terms. Magnific uses AUD 222 annually: AUD 18.50/month × 0.6947 USD/AUD (Reserve Bank of Australia, 16 October 2026), rounded to $12.85/month. NodeTool Cloud is a free evaluation alpha with an unknown future paid tier. Undisclosed does not mean free.
-
-Displayed MRR figures are ARR divided by 12: Magnific $230 million (28 April 2026), Lovart more than $80 million (10 December 2025), OpenArt more than $70 million (2025). Magnific covers the integrated platform formerly called Freepik, not only its legacy upscaler. Annual-sales estimates, unverified periods and mixed product/group figures are not relabeled MRR. This inherited audit compares web/SaaS offers; mobile applications are not independently audited and store receipts are not substituted for SaaS revenue.
-
-Ratings have different observation dates and sample sizes. On 30 October, Lovart’s Trustpilot aggregate was confirmed at 1.5/5 from 81 reviews, and Magnific’s Capterra aggregate at 3.3/5 from three reviews, resolving the previously withheld conflicts. Magnific’s rating concerns the integrated suite. Other compatible ratings and personal X attributions retain their recorded evidence dates. Homonymous WireFlow, Labtools.AI and Flair HR profiles are not attributed; search-result absence is not proof that a profile does not exist.
-
-One lead remains unqualified: GenCanvas describes a hosted Studio offer but also limits current access to a pilot on the customer’s own GCP environment. This contradiction remained visible on 30 October; hosted commercial availability was not established. Fourteen excluded offers and the pending lead remain documented in the single candidate list. No additional products were added merely to reach the maximum of 50.
+| [Kive](https://kive.ai/) | Brand product imagery | Subscription · $40/month | ≈$123,890 MRR | [Olof Lindh](https://x.com/lindh) | [Capterra](https://www.capterra.com/p/10015185/Kive/): 1/5<br>[G2](https://www.g2.com/products/kive/reviews): 3.2/5<br>[Trustpilot](https://www.trustpilot.com/review/kive.ai): 2.7/5 |
+| [Flowstep](https://www.flowstep.ai/) | Editable UI design | Subscription · $144/year | ≈$43 MRR | Kaarel Roben; Matt Clannachan; Sami Nieminen; Svyatoslav Polishchuk | [G2](https://www.g2.com/products/flowstep-38e2db16-2bbd-4132-98fd-a1e4160a3272/reviews): 4.9/5 |
+| [Aixio](https://aixio.app/) | Editable layered visuals | Bundle · $2.49 | Undisclosed |  | |
+| [Aluo](https://aluo.ai/) | Product image canvas | Subscription · $99/year | Undisclosed | Ivanvolt | |
+| [CartoMind](https://cartomind.ai/) | Editable AI infographics | Bundle · $4.9 | Undisclosed | Henry | |
+| [Claid](https://claid.ai/) | Product photography and API | Subscription · $15/month | Undisclosed | Sofiia Shvets; [Vlad Pranskevičius](https://twitter.com/vlprans/with_replies) | [G2](https://www.g2.com/products/claid/reviews): 4.5/5<br>[Trustpilot](https://www.trustpilot.com/review/claid.ai): 4.1/5 |
+| [Designkit](https://www.designkit.com/ai-photo-editor/product-photos) | E-commerce design | Subscription · $15/month | Undisclosed |  | |
+| [Flair](https://flair.ai/) | Product photoshoot staging | Subscription · $10/month | Undisclosed | [Mickey Friedman](https://x.com/mickeyxfriedman) | [G2](https://www.g2.com/products/flair-ai-flair-ai/reviews): 4.3/5<br>[Trustpilot](https://www.trustpilot.com/review/flair.ai): 2.3/5 |
+| [Flato](https://www.flato.ai/) | Editable presentation design | Subscription · $100/year | Undisclosed |  | |
+| [Gesso Build](https://gesso.build/) | Editable UI design | Subscription · $200/year | Undisclosed | Min Kim; Tob Siripak | |
+| [HeyOz](https://heyoz.com/) | Advertising creatives | Subscription · $19.99/month | Undisclosed | Ahad Shams | [G2](https://www.g2.com/products/heyoz/reviews): 5/5<br>[Trustpilot](https://www.trustpilot.com/review/heyoz.com): 3.2/5 |
+| [Lume Pics](https://lume.pics/) | Product photography workflows | Subscription · $90/year | Undisclosed | Emrah Saglik | |
+| [MakeSKU](https://makesku.com/tools/ai-product-photo-editor) | Product image preparation | Free | Undisclosed |  | |
+| [Pebblely](https://pebblely.com/) | Product backgrounds | Subscription · $9/month | Undisclosed | [Alfred Lua](https://x.com/alfred_lua); Swee Kiat Lim | [G2](https://www.g2.com/products/pebblely/reviews): 4/5<br>[Trustpilot](https://www.trustpilot.com/review/pebblely.com): 2.9/5 |
+| [Photoroom](https://www.photoroom.com/) | E-commerce listing visuals | Subscription · ≈$4.39/month | Undisclosed | Eliot Andres; [Matthieu Rouif](https://x.com/matthieurouif) | [Capterra](https://www.capterra.com/p/10012666/PhotoRoom/reviews/): 4.6/5<br>[G2](https://www.g2.com/products/photoroom/reviews): 4.3/5<br>[Trustpilot](https://www.trustpilot.com/review/www.photoroom.com): 2.2/5 |
+| [Pixelcut](https://www.pixelcut.ai/) | Product visuals for sellers | Subscription · $10/month | Undisclosed | Dominique Yahyavi; Prasanth Veerina | [Trustpilot](https://www.trustpilot.com/review/pixelcut.ai): 1.7/5 |
+| [Pixeroom](https://pixeroom.com/) | Bulk product photos | Subscription · $46.8/year | Undisclosed |  | |
+| [Presti](https://www.presti.ai/) | Visual catalog production | Subscription · $504/year | Undisclosed | Abdellah Lamrani Alaoui; Hamza Bennis; Nabil Toumi; Saad Bencherif | |
+| [Product Shoot](https://productshoot.com/) | Product photography workflows | Subscription · $15/month | Undisclosed |  | |
+| [Retouchable](https://retouchable.ai/) | Product retouching | Subscription · $264/year | Undisclosed |  | |
+| [Scenario](https://www.scenario.com/workflows) | Visual asset workflows | Subscription · $120/year | Undisclosed | Emmanuel de Maistre; Hervé Nivon | |
+| [Shelfcanvas](https://shelfcanvas.com/) | E-commerce product editing | Bundle · $22 | Undisclosed |  | |
+| [StudioShelf](https://aistudioshelf.com/) | E-commerce product visuals | Subscription · $4.9/month | Undisclosed |  | |
+| [Tab Story](https://www.tabstory.net/tools/infinite-canvas) | Comics and webtoons | Bundle · $9.99 | Undisclosed |  | |
