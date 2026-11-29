@@ -1,0 +1,10 @@
+#!/bin/sh
+# Shared GitHub storage and Actions guard. Missing policy fails closed.
+set -eu
+policy=/home/allan/Desktop/github/app/cloudflare/scripts/github-archive-policy.mjs
+if [ ! -f "$policy" ]; then
+  echo "WARNING: shared GitHub guard is missing; publication refused." >&2
+  exit 1
+fi
+node "$policy" .
+exec node "$policy" --index .
