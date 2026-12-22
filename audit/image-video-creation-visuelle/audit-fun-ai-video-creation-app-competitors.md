@@ -1,109 +1,104 @@
-# Audit de la création et du montage vidéo grand public avec IA
+# Consumer AI video editing and creation Research Audit
 
-Respecter les règles dans AGENTS.md.
-Ce fichier ne peut être modifié qu’avec l’accord exprès de l’utilisateur.
+Last modified: 22 December 2026.
 
-Dernière modification : 3 novembre 2026.
+## 1. Generalists
 
-Les limites d’accès et d’attribution restent explicites dans les preuves. Le périmètre couvre les usages accessibles de type CapCut : découpage et assemblage ordinaires, sous-titres, travail du son, montage assisté et création de séquences avec l’IA, sur mobile ou dans un navigateur. CapCut sert de repère de besoin et n’est pas compté parmi les alternatives retenues. La sélection comprend **39 produits : 32 généralistes et 7 niches**. Les générateurs et les éditeurs classiques enrichis d’IA restent distingués par leurs fonctions réellement documentées.
+| Products | Price | Revenue | Founders / X | Customer ratings |
+| :---: | :---: | :---: | :---: | :---: |
+| [Descript](https://www.descript.com/) | Subscription · $192/year | ≈$4.58m MRR | [Andrew Mason](https://x.com/andrewmason) |  |
+| [Kaiber](https://helpcenter.kaiber.ai/en/articles/4547036-kaiber-on-mobile-vs-desktop) | Subscription · $96/year | ≈$216,667 MRR |  |  |
+| [Magic Hour](https://magichour.ai/) | Subscription · $144/year | ≈$141,667 MRR | David Hu; [Runbo Li](https://x.com/runboli) |  |
+| [Fliki](https://fliki.ai/) | Subscription · $28/month | ≈$116,667 MRR | Atul Yadav; Sabir Ahmed |  |
+| [Animoto](https://help.animoto.com/hc/en-us/articles/33692693987091-AI-Video-Creator) | Subscription · $108/year | Undisclosed | Brad Jefferson; Jason Hsiao; Stevie Clifton; Tom Clifton |  |
+| [Async](https://async.com/) | Subscription · $143.9/year | Undisclosed | Arto Yeritsyan | [G2](https://www.g2.com/products/async-creator/reviews): 4.7/5<br>[Trustpilot](https://www.trustpilot.com/review/async.com): 3.4/5 |
+| [Captions](https://www.captions.ai/) | Subscription · $4.99/month | Undisclosed | Dwight Churchill; [Gaurav Misra](https://x.com/gmharhar) |  |
+| [Clipfly](https://www.clipfly.ai/) | Subscription · $59.99/year | Undisclosed | 彭韬; 段江 |  |
+| [Cutaway](https://cutaway.design/) | Subscription · $193.99/year | Undisclosed | Yazan Aesmael |  |
+| [DomoAI](https://domoai.app/) | Subscription · $108/year | Undisclosed |  |  |
+| [DriftEdit](https://driftedit.app/) | Free | Undisclosed |  |  |
+| [Filmora](https://filmora.wondershare.com/) | Subscription · $44.99/year | Undisclosed | Tobee Wu |  |
+| [FlexClip](https://www.flexclip.com/) | Subscription · $143.88/year | Undisclosed | David Lin (Lin Xiao) | [G2](https://www.g2.com/products/flexclip/reviews): 4.6/5 |
+| [GoEnhance AI](https://www.goenhance.ai/) | Subscription · $96/year | Undisclosed |  |  |
+| [Higgsfield](https://higgsfield.ai/) | Subscription · $19/month | Undisclosed | [Alex Mashrabov](https://x.com/alexmashrabov) | [Capterra](https://www.capterra.com/p/10125646/Higgsfield/): 4.5/5<br>[G2](https://www.g2.com/products/higgsfield/reviews): 4.4/5<br>[Trustpilot](https://www.trustpilot.com/review/higgsfield.ai): 3.9/5 |
+| [InShot](https://inshot.com/) | Subscription · $19.99/year | Undisclosed |  |  |
+| [InVideo](https://invideo.io/) | Subscription · $120/year | Undisclosed | Harsh Vakharia; Pankit Chheda; [Sanket Shah](https://x.com/_sankyy) | [App Store](https://apps.apple.com/us/app/invideo-ai-video-editor/id6471394316): 4.5/5 |
+| [Kapwing](https://www.kapwing.com/) | Subscription · $192/year | Undisclosed | [Eric Lu](https://www.twitter.com/realericlu); [Julia Enthoven](https://x.com/JuliaEnthoven) |  |
+| [KineMaster](https://www.kinemaster.com/) | Subscription · $59.99/year | Undisclosed | Il-taek Lim; Jae-won Chung |  |
+| [Klipeo](https://klipeo.com/) | Subscription · $20/month | Undisclosed |  |  |
+| [Luma AI](https://lumalabs.ai/) | Subscription · $300/year | Undisclosed |  |  |
+| [Nim](https://nim.video/) | Subscription · $17/month | Undisclosed | [Yury Lifshits](https://x.com/yurylifshits) |  |
+| [Pictory](https://pictory.ai/) | Subscription · $14.5/month | Undisclosed | Abid Mohammed; Vikram Chalana; Vishal Chalana |  |
+| [Pika](https://pika.art/) | Subscription · $96/year | Undisclosed | [Chenlin Meng](https://x.com/chenlin_meng); [Demi Guo](https://x.com/demi_guo_) |  |
+| [PixVerse](https://pixverse.ai/) | Subscription · $96/year | Undisclosed | Changhu Wang; Jaden Xie | [Capterra](https://www.capterra.com/p/10137660/Pixverse/): 4.4/5 |
+| [Pollo AI](https://pollo.ai/) | Subscription · $15/month | Undisclosed | Bill Zhu |  |
+| [PowerDirector](https://www.cyberlink.com/products/powerdirector-video-editing-software/overview_en_US.html) | Subscription · $27/year | Undisclosed | Jau Huang | [App Store](https://apps.apple.com/us/app/id1473574597): 4.6/5 |
+| [Runway](https://runwayml.com/) | Subscription · $144/year | Undisclosed | Alejandro Matamala-Ortiz; [Anastasis Germanidis](https://x.com/agermanidis); Cristóbal Valenzuela | [Capterra](https://www.capterra.com/p/10101463/Runway/): 4.3/5<br>[Trustpilot](https://www.trustpilot.com/review/runwayml.com): 1.1/5 |
+| [VDIT](https://vditapp.com/) | Subscription · $29.99/year | Undisclosed |  |  |
+| [VEED](https://www.veed.io/) | Subscription · $146.99/year | Undisclosed | [Sabba Keynejad](https://x.com/sab8a); Tim Mamedov |  |
+| [Videoleap](https://www.videoleapapp.com/) | Subscription · $70/year | Undisclosed | Nir Pochter; Yaron Inger; Zeev Farbman |  |
+| [VivaVideo](https://www.vivavideo.tv/) | Subscription · $35.99/year | Undisclosed | Han Sheng | [App Store](https://apps.apple.com/us/app/vivavideo-video-cut-editor/id738897668?platform=iphone&see-all=reviews): 4.8/5 |
+| [WeVideo](https://www.wevideo.com/) | Subscription · $240/year | Undisclosed | Bjørn Rustberggaard; Jostein Svendsen; Roger Larsen | [Trustpilot](https://www.trustpilot.com/review/wevideo.com): 2.7/5 |
+| [YouCut](https://play.google.com/store/apps/details?gl=us&hl=en&id=com.camerasideas.trimmer) | Subscription · $25.99/year | Undisclosed |  |  |
 
-## 1. Généralistes
+### 1.1. Features
 
-| Produit<br> | Premier abonnement payant / mois<br> | Revenus<br> | Fondateurs / X<br> | Notes clients<br> | Preuves<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Animoto (navigateur)](https://animoto.com/) | Non vérifié | Non comparable — montant documenté | Tom Clifton; Stevie Clifton; Brad Jefferson; Jason Hsiao | [Capterra: 4.2/5](https://www.capterra.com/p/158773/Animoto/)<br>[G2: 4.3/5](https://www.g2.com/products/animoto/reviews#reviews)<br>[Trustpilot: 3.7/5](https://www.trustpilot.com/review/www.animoto.com) | Animoto — preuves |
-| [Async](https://async.com/) | $11.99/mois; devise à confirmer | Non comparable — montant documenté | Arto Yeritsyan | [App Store: 4.2/5](https://apps.apple.com/us/app/async-recording/id1576384002)<br>[Capterra: 3.7/5](https://www.capterra.com/p/10004341/Podcastle/)<br>[G2: 4.7/5](https://www.g2.com/products/async-creator/reviews)<br>[Trustpilot: 3.5/5](https://www.trustpilot.com/review/async.com) | Async — preuves |
-| [Captions](https://www.captions.ai/) | [$4.99/mois](https://captions.ai/help/docs/subscriptions) | Non comparable — montant documenté | Gaurav Misra; Dwight Churchill | [App Store: 4.7/5](https://apps.apple.com/us/app/captions-ai-edits-your-video/id1541407007)<br>[Capterra: 4.5/5](https://www.capterra.com/p/10014909/Captions/)<br>[G2: 4.3/5](https://www.g2.com/products/mirage-captions/reviews)<br>[Google Play: 4.2/5](https://play.google.com/store/apps/details?id=com.nocap.captions)<br>[Trustpilot: 4.4/5](https://www.trustpilot.com/review/captions.ai) | Captions — preuves |
-| [Clipfly](https://www.clipfly.ai/) | [$5/mois](https://apps.apple.com/al/app/clipfly-ai-video-generator/id6738775064) | Non divulgué | 彭韬; 段江 | [App Store: 4.6/5](https://apps.apple.com/us/app/clipfly-ai-dance-generator/id6738775064)<br>[Google Play: 3.9/5](https://play.google.com/store/apps/details?id=ai.video.generator.editor)<br>[Trustpilot: 4.5/5](https://www.trustpilot.com/review/www.clipfly.ai) | Clipfly — preuves |
-| [Descript](https://www.descript.com/) | [$16/mois](https://www.descript.com/pricing) | Non comparable — montant documenté | [Andrew Mason](https://x.com/andrewmason) | [Capterra: 4.6/5](https://www.capterra.com/p/230702/Descript/)<br>[G2: 4.6/5](https://www.g2.com/products/descript/reviews#reviews)<br>[Trustpilot: 2.6/5](https://www.trustpilot.com/review/descript.com) | Descript — preuves |
-| [DomoAI](https://domoai.app/) | [$9/mois; devise à confirmer](https://www.domoai.app/es/pricing) | Non divulgué | Non vérifiés | [Trustpilot: 2.2/5](https://www.trustpilot.com/review/domoai.app) | DomoAI — preuves |
-| [Filmora (mobile)](https://filmora.wondershare.com/) | [$3.83/mois](https://apps.apple.com/us/app/filmora-ai-video-editor-maker/id1019382747) | Non divulgué | Tobee Wu | [App Store: 4.7/5](https://apps.apple.com/us/app/filmora-ai-video-editor-maker/id1019382747)<br>[Google Play: 4/5](https://play.google.com/store/apps/details?id=com.wondershare.filmorago) | Filmora — preuves |
-| [FlexClip (navigateur sur ordinateur)](https://www.flexclip.com/) | [$11.99/mois](https://www.flexclip.com/pricing.html) | Non divulgué | David Lin (Lin Xiao) | [Capterra: 4.5/5](https://www.capterra.com/p/234132/FlexClip/)<br>[G2: 4.6/5](https://www.g2.com/products/flexclip/reviews)<br>[Trustpilot: 4.5/5](https://www.trustpilot.com/review/flexclip.com) | FlexClip — preuves |
-| [Fliki](https://fliki.ai/) | [$20.17/mois](https://fliki.ai/pricing) | Non comparable — montant documenté | Atul Yadav; Sabir Ahmed | [Capterra: 4.7/5](https://www.capterra.com/p/246351/Fliki/)<br>[G2: 4.7/5](https://www.g2.com/products/fliki-ai/reviews)<br>[Trustpilot: 4.2/5](https://www.trustpilot.com/review/fliki.ai) | Fliki — preuves |
-| [GoEnhance AI](https://www.goenhance.ai/) | Non vérifié | Non divulgué | Non vérifiés | Aucune note vérifiée | GoEnhance AI — preuves |
-| [Higgsfield](https://higgsfield.ai/) | [$15/mois; devise à confirmer](https://higgsfield.ai/blog/higgsfield-vs-runway-2026) | Non comparable — montant documenté | Alex Mashrabov | [G2: 4.4/5](https://www.g2.com/products/higgsfield/reviews)<br>[Trustpilot: 4/5](https://www.trustpilot.com/review/higgsfield.ai) | Higgsfield — preuves |
-| [InShot](https://inshot.com/) | [$1.67/mois](https://apps.apple.com/us/app/inshot-video-editor/id997362197) | Non divulgué | Non vérifiés | [App Store: 4.8/5](https://apps.apple.com/us/app/inshot-video-editor/id997362197)<br>[Google Play: 4.8/5](https://play.google.com/store/apps/details?id=com.camerasideas.instashot) | InShot — preuves |
-| [InVideo](https://invideo.io/) | Non vérifié | Non comparable — montant documenté | Sanket Shah; Harsh Vakharia; Pankit Chheda | [App Store: 4.5/5](https://apps.apple.com/us/app/invideo-ai-video-editor/id6471394316)<br>[Capterra: 4.5/5](https://www.capterra.com/p/180680/InVideo/)<br>[G2: 4.2/5](https://www.g2.com/products/invideo/reviews#reviews)<br>[Google Play: 3.9/5](https://play.google.com/store/apps/details?id=io.invideo.ai)<br>[Trustpilot: 2.9/5](https://www.trustpilot.com/review/ai.invideo.io) | InVideo — preuves |
-| [Kaiber](https://kaiber.ai/) | [$8/mois; devise à confirmer](https://kaiber.ai/pricing) | Non comparable — montant documenté | Non vérifiés | [App Store: 4.6/5](https://apps.apple.com/us/app/kaiber/id6458980808)<br>[G2: 4.6/5](https://www.g2.com/products/kaiber/reviews)<br>[Trustpilot: 2.7/5](https://www.trustpilot.com/review/kaiber.ai) | Kaiber — preuves |
-| [Kapwing](https://www.kapwing.com/) | [$16/mois](https://www.kapwing.com/pricing) | Non comparable — montant documenté | Eric Lu; Julia Enthoven | [Capterra: 4.4/5](https://www.capterra.com/p/180041/Kapwing/)<br>[G2: 3.9/5](https://www.g2.com/products/kapwing/reviews)<br>[Trustpilot: 1.9/5](https://www.trustpilot.com/review/www.kapwing.com) | Kapwing — preuves |
-| [KineMaster](https://www.kinemaster.com/) | [$5/mois](https://kinemaster.com/blog/Video-app-price-comparison) | Non comparable — montant documenté | Il-taek Lim; Jae-won Chung | [App Store: 4.7/5](https://apps.apple.com/us/app/kinemaster-ai-video-editor/id1609369954)<br>[Google Play: 4.4/5](https://play.google.com/store/apps/details?hl=en_US&id=com.nexstreaming.app.kinemasterfree) | KineMaster — preuves |
-| [Klipeo (navigateur, bêta)](https://klipeo.com/) | [$15/mois](https://klipeo.com/pricing/compare) | Non divulgué | Non vérifiés | Aucune note vérifiée | Klipeo — preuves |
-| [Luma AI](https://lumalabs.ai/) | Non vérifié | Non comparable — montant documenté | Non vérifiés | [App Store: 4.5/5](https://apps.apple.com/us/app/luma-dream-machine/id6478852867)<br>[Trustpilot: 1.5/5](https://www.trustpilot.com/review/lumalabs.ai) | Luma AI — preuves |
-| [Magic Hour](https://magichour.ai/) | [$12/mois; devise à confirmer](https://magichour.ai/api) | Non comparable — montant documenté | David Hu; Runbo Li | [G2: 4.9/5](https://www.g2.com/products/magic-hour/reviews)<br>[Trustpilot: 2.9/5](https://www.trustpilot.com/review/magichour.ai) | Magic Hour — preuves |
-| [Nim](https://nim.video/) | Non vérifié | Non divulgué | Non vérifiés | [Trustpilot: 2.2/5](https://www.trustpilot.com/review/nim.video) | Nim — preuves |
-| [Pictory](https://pictory.ai/) | [$25/mois](https://pictory.ai/pricing/?el=5000&htrafficsource=pictoryblog) | Non comparable — montant documenté | Vishal Chalana; Abid Mohammed; Vikram Chalana | [Capterra: 4.8/5](https://www.capterra.com/p/229347/Pictory/)<br>[G2: 4.6/5](https://www.g2.com/products/pictory-ai/reviews#reviews)<br>[Trustpilot: 4.2/5](https://www.trustpilot.com/review/pictory.ai) | Pictory — preuves |
-| [Pika](https://pika.art/) | [$8/mois](https://apps.apple.com/us/app/pika-video/id6680155400) | Non divulgué | Chenlin Meng; Demi Guo | [App Store (Pika principal): 4.7/5](https://apps.apple.com/us/app/pika-ai-video/id6680155400)<br>[Trustpilot: 1.7/5](https://www.trustpilot.com/review/pika.art) | Pika — preuves |
-| [PixVerse](https://pixverse.ai/) | [$4.17/mois](https://apps.apple.com/us/app/pixverse-lite/id6767802142?at=11l3Wi&ct=appfollow) | Non comparable — montant documenté | Changhu Wang; Jaden Xie | [App Store (Lite): 4.3/5](https://apps.apple.com/us/app/pixverse-lite/id6767802142)<br>[G2: 4.9/5](https://www.g2.com/products/pixverse/reviews)<br>[Google Play: 4.5/5](https://play.google.com/store/apps/details?id=com.pixverseai.pixverse)<br>[Trustpilot: 2.3/5](https://www.trustpilot.com/review/pixverse.ai) | PixVerse — preuves |
-| [Pollo AI](https://pollo.ai/) | Non vérifié | Non divulgué | Bill Zhu | [App Store: 4.5/5](https://apps.apple.com/us/app/pollo-ai-ai-video-image/id6740024098)<br>[Capterra: 4.9/5](https://www.capterra.com/p/10035900/Pollo-AI/)<br>[G2: 4.7/5](https://www.g2.com/products/pollo-ai/reviews)<br>[Google Play (vitrine IN): 4.1/5](https://play.google.com/store/apps/details?id=ai.pollo.ai)<br>[Trustpilot: 4.3/5](https://www.trustpilot.com/review/pollo.ai) | Pollo AI — preuves |
-| [PowerDirector (mobile)](https://www.cyberlink.com/products/powerdirector-video-editing-software/overview_en_US.html) | [$2.92/mois](https://apps.apple.com/us/app/powerdirector-ai-video-editor/id1473574597) | Non comparable — montant documenté | Jau Huang | [App Store: 4.6/5](https://apps.apple.com/us/app/powerdirector-ai-video-editor/id1473574597)<br>[Google Play: 4.2/5](https://play.google.com/store/apps/details?id=com.cyberlink.powerdirector.DRA140225_01) | PowerDirector — preuves |
-| [Runway](https://runwayml.com/) | [$12/mois](https://apps.apple.com/us/app/runwayml/id1665024375) | Non comparable — montant documenté | Alejandro Matamala-Ortiz; Anastasis Germanidis; Cristóbal Valenzuela | [App Store: 4.5/5](https://apps.apple.com/us/app/runway-ai-image-video/id1665024375)<br>[G2: 4.2/5](https://www.g2.com/products/runway-2022-01-04/reviews)<br>[Trustpilot: 1.2/5](https://www.trustpilot.com/review/runwayml.com) | Runway — preuves |
-| [VDIT](https://vditapp.com/) | [$2.5/mois](https://apps.apple.com/us/app/vdit-captions-subtitles/id1483410865) | Non divulgué | Non vérifiés | [App Store: 4.8/5](https://apps.apple.com/us/app/vdit-captions-subtitles/id1483410865) | VDIT — preuves |
-| [VEED](https://www.veed.io/) | [$10/mois; devise à confirmer](https://www.veed.io/pricing) | Non comparable — montant documenté | Sabba Keynejad; Tim Mamedov | [App Store (complet): 1/5](https://apps.apple.com/us/app/veed-ai-video-creation/id6776691383)<br>[App Store (Lite): 4.8/5](https://apps.apple.com/us/app/veed-lite-quick-video-edits/id1634439688)<br>[Capterra: 3.2/5](https://www.capterra.com/p/193780/VEED/)<br>[G2: 4.6/5](https://www.g2.com/products/veed/reviews)<br>[Trustpilot: 4.2/5](https://www.trustpilot.com/review/veed.io) | VEED — preuves |
-| [Videoleap (mobile)](https://www.videoleapapp.com/) | [$5.83/mois](https://www.videoleapapp.com/video-editing-tools) | Non divulgué | Yaron Inger; Nir Pochter; Zeev Farbman | [App Store: 4.6/5](https://apps.apple.com/us/app/videoleap-ai-video-editor/id1255135442)<br>[Google Play: 4.5/5](https://play.google.com/store/apps/details?id=com.lightricks.videoleap) | Videoleap — preuves |
-| [VivaVideo](https://www.vivavideo.tv/) | Non vérifié | Non divulgué | Han Sheng | [Google Play: 4.3/5](https://play.google.com/store/apps/details?id=com.quvideo.xiaoying) | VivaVideo — preuves |
-| [WeVideo (offre créateur)](https://www.wevideo.com/) | [$20/mois; devise à confirmer](https://www.wevideo.com/pricing#individual-business) | Non comparable — montant documenté | Roger Larsen; Bjørn Rustberggaard; Jostein Svendsen | [Capterra (détail): 4.6/5](https://www.capterra.com/p/173401/WeVideo/)<br>[Capterra (en-tête): 4.7/5](https://www.capterra.com/p/173401/WeVideo/)<br>[G2: 4.6/5](https://www.g2.com/products/wevideo/reviews#reviews)<br>[Trustpilot: 2.7/5](https://www.trustpilot.com/review/wevideo.com) | WeVideo — preuves |
-| [YouCut](https://youcut.app/) | [$2.17/mois](https://apps.apple.com/us/app/youcut-ai-video-editor/id1620499741) | Non divulgué | Non vérifiés | [App Store: 4.8/5](https://apps.apple.com/us/app/youcut-ai-video-editor/id1620499741)<br>[Google Play: 4.8/5](https://play.google.com/store/apps/details?id=com.camerasideas.trimmer) | YouCut — preuves |
+A feature not confirmed after research is considered absent for this comparison.
 
-### 1.1. Fonctionnalités
-
-✅ signifie qu’une fonction est étayée pour au moins une offre et une plateforme citées ; elle n’est pas nécessairement comprise dans l’abonnement minimal. ❌ signifie que le support n’est pas crédité dans les sources examinées, sans prouver une absence. Les restrictions d’offre et de plateforme sont conservées pour chaque couple dans les preuves. Seules les fonctions confirmées chez au moins trois généralistes figurent ci-dessous.
-
-| Produit<br> | Découpage et assemblage<br> | Pistes et superpositions<br> | Sous-titres automatiques<br> | Voix depuis du texte<br> | Nettoyage audio<br> | Montage automatique<br> | Suppression des silences<br> | Long vers courts<br> | Recadrage<br> | Retrait du fond vidéo<br> | Montage par transcription<br> | Montage par dialogue<br> | Texte vers vidéo générée<br> | Image vers vidéo<br> | Modèles vidéo<br> | Augmentation de résolution<br> | Restylisation vidéo<br> | Export sans filigrane<br> | Retrait d’objets vidéo<br> | Synchronisation labiale<br> | Suivi de mouvement<br> | Montage sur le rythme<br> | Téléchargement vidéo<br> | Transfert de mouvement<br> | Vidéos musicales<br> | Prolongement vidéo<br> | Transitions entre images<br> | Références multiples<br> | Publication directe<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Animoto | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Async | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Captions | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Clipfly | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Descript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| DomoAI | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ |
-| Filmora | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ |
-| FlexClip | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Fliki | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ |
-| GoEnhance AI | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Higgsfield | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| InShot | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| InVideo | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Kaiber | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| Kapwing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| KineMaster | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Klipeo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ |
-| Luma AI | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |
-| Magic Hour | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Nim | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
-| Pictory | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ |
-| Pika | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| PixVerse | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Pollo AI | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
-| PowerDirector | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Runway | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| VDIT | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| VEED | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Videoleap | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| VivaVideo | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| WeVideo | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| YouCut | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Products | Audio noise removal | Automatic captions | Automatic video assembly | Beat synchronization | Conversational video editing | Image-to-video | Lip sync | Multitrack and overlays | Reference-video motion transfer | Resize and automatic reframing | Silence and filler removal | Text-to-speech voiceover | Text-to-video | Transcript-based editing | Trim, split and merge | Video background removal | Video restyling | Video templates | Video upscaling | Watermark-free export |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Descript | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
+| Kaiber | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Magic Hour | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Fliki | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
+| Animoto | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
+| Async | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Captions | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
+| Clipfly | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Cutaway | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
+| DomoAI | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| DriftEdit | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Filmora | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| FlexClip | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
+| GoEnhance AI | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Higgsfield | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| InShot | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
+| InVideo | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Kapwing | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| KineMaster | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Klipeo | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Luma AI | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Nim | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ |
+| Pictory | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ |
+| Pika | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| PixVerse | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Pollo AI | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| PowerDirector | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Runway | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| VDIT | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| VEED | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Videoleap | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| VivaVideo | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
+| WeVideo | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
+| YouCut | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
 
 ## 2. Niches
 
-| Produit<br> | Niche<br> | Premier abonnement payant / mois<br> | Revenus<br> | Fondateurs / X<br> | Notes clients<br> | Preuves<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Freebeat](https://freebeat.ai/hi/ai-singing-photo) | Clips musicaux | [Minimum mensuel non vérifié (6.99 $/semaine observés; devise à confirmer)](https://freebeat.ai/en/pricing?ops_group=footer_column_freebeat_ai_links&ops_id=footer_footer_column_freebeat_ai_links_link_pricing&ops_journey_id=ops_mqvlfk17_2k48h7eu&ops_name=Pricing&ops_position=link&ops_surface=footer) | Non divulgué | Non vérifiés | [App Store: 4.3/5](https://apps.apple.com/us/app/freebeat-ai-music-video-maker/id6788983333)<br>[Google Play (en-tête): 2.8/5](https://play.google.com/store/apps/details?id=com.freebeat.ai)<br>[Google Play (mobile): 2.9/5](https://play.google.com/store/apps/details?id=com.freebeat.ai)<br>[Trustpilot: 1.4/5](https://www.trustpilot.com/review/freebeat.ai) | Freebeat — preuves |
-| [Hula](https://play.google.com/store/apps/details?hl=en&id=com.prequelapp.hula) | Effets sur photos | [$3.33/mois](https://apps.apple.com/us/app/hula-ai-trend-video-generator/id6739294055) | Non comparable — montant documenté | Non vérifiés | [App Store: 4.6/5](https://apps.apple.com/us/app/hula-ai-trend-video-generator/id6739294055)<br>[Google Play: 4.3/5](https://play.google.com/store/apps/details?id=com.prequelapp.hula) | Hula — preuves |
-| [OpusClip](https://www.opus.pro/) | Extraits de vidéos longues | [$14.5/mois](https://www.opus.pro/fr-fr/pricing) | Non comparable — montant documenté | Jay Wu (Zhongjie Wu); Young Zhao; Grace Wang | [App Store: 4.9/5](https://apps.apple.com/us/app/opusclip-ai-video-clipping/id6743615403)<br>[G2: 4.6/5](https://www.g2.com/products/opusclip/reviews)<br>[Google Play: 2.6/5](https://play.google.com/store/apps/details?id=pro.opus.clip&hl=en_US)<br>[Trustpilot: 4/5](https://www.trustpilot.com/review/opus.pro) | OpusClip — preuves |
-| [Revive](https://play.google.com/store/apps/details/Revive_Animation_AI_Photos?hl=en&id=revive.app) | Photos parlantes et chantantes | [$19.99/mois](https://apps.apple.com/gb/app/revive-ai-photo-video-maker/id1616862692) | Non divulgué | Non vérifiés | [App Store: 4.7/5](https://apps.apple.com/us/app/revive-ai-face-photo-animator/id1616862692)<br>[Google Play: 4.5/5](https://play.google.com/store/apps/details?id=revive.app) | Revive — preuves |
-| [Submagic](https://www.submagic.co/) | Sous-titres et formats courts | [$12/mois](https://www.submagic.co/fr/tarification) | Non comparable — montant documenté | David Zitoun; Tsi-fei Chan | [Capterra: 5/5](https://www.capterra.com/p/10009489/submagic/)<br>[G2: 4.6/5](https://www.g2.com/products/submagic/reviews)<br>[Trustpilot: 4.5/5](https://www.trustpilot.com/review/submagic.co) | Submagic — preuves |
-| [Video Blade](https://video-blade.com/) | Histoires et clips musicaux | Non vérifié | Non divulgué | Non vérifiés | Aucune note vérifiée | Video Blade — preuves |
-| [Wisecut](https://www.wisecut.ai/) | Montage de prises de parole | [$15.75/mois](https://wisecut.ai/pricing) | Non divulgué | Vicente Machado; Ivo Machado | [Capterra: 4.7/5](https://www.capterra.com/p/236150/Wisecutvideo/)<br>[G2: 4.6/5](https://www.g2.com/products/wisecut-video/reviews)<br>[Trustpilot (app.wisecut.ai): 2.9/5](https://www.trustpilot.com/review/app.wisecut.ai)<br>[Trustpilot (wisecut.video): 3.7/5](https://www.trustpilot.com/review/wisecut.video) | Wisecut — preuves |
+| Products | Niche | Price | Revenue | Founders / X | Customer ratings |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [OpusClip](https://www.opus.pro/) | Long-form to short clips | Subscription · $15/month | ≈$858,333 MRR | Grace Wang; Jay Wu (Zhongjie Wu); Young Zhao | [Capterra](https://www.capterra.com/p/10114411/OpusClip/): 3.6/5<br>[Trustpilot](https://www.trustpilot.com/review/opus.pro): 3.9/5 |
+| [Submagic](https://www.submagic.co/) | Short-form captions and editing | Subscription · $144/year | ≈$666,667 MRR | David Zitoun; Tsi-fei Chan | [Trustpilot](https://www.trustpilot.com/review/submagic.co): 4.5/5 |
+| [Enkio](https://enkio.wondershare.com/) | Music-synchronized videos | Subscription · $19.99/month | Undisclosed |  | [App Store](https://apps.apple.com/us/app/enkio-ai-music-video-generator/id6758744926): 4.4/5 |
+| [Freebeat](https://freebeat.ai/hi/ai-singing-photo) | Music-synchronized videos | Subscription · $6.99/week | Undisclosed | Bruce Chen; Henry Fan | [Capterra](https://www.capterra.com/p/10184509/freebeat/): 0.5/5 |
+| [Hula](https://play.google.com/store/apps/details?hl=en&id=com.prequelapp.hula) | Playful photo-to-video effects | Subscription · $39.99/year | Undisclosed |  |  |
+| [Revive](https://play.google.com/store/apps/details/Revive_Animation_AI_Photos?hl=en&id=revive.app) | Singing and talking photos | Subscription · $3.49/week | Undisclosed |  |  |
+| [Video Blade](https://video-blade.com/) | Story and music shorts | Subscription · $192/year | Undisclosed |  |  |
+| [Wisecut](https://www.wisecut.ai/) | Automatic highlights and silence trimming | Subscription · $29/month | Undisclosed | Ivo Machado; Vicente Machado |  |
 
-## 4. Notes et limites
+## 3. AI-Native
 
-Les données compatibles des 10 et 11 octobre 2026 sont reprises avec leur provenance exacte ; les nouvelles recherches sont datées du 12 octobre 2026. Les dates propres à chaque observation restent dans les preuves.
-
-- **Sélection :** Cutaway et NewTake restent à vérifier et ne sont pas classés parmi les produits retenus : leurs fonctions correspondent au besoin, mais l’activité principale de leur opérateur n’est pas suffisamment établie. VN est écarté après confirmation de son éditeur Ubiquiti, principalement actif dans les réseaux ; LightCut est écarté après l’annonce officielle de son arrêt.
-- **Couverture fonctionnelle :** 32 fonctions recherchées, 30 confirmées pour au moins un produit et 29 affichées. Les 1248 couples produit–fonction sont renseignés, dont 460 présences documentées ; les fonctions sous le seuil restent dans les preuves. Aucune fonction n’est créditée à partir du seul nom d’un outil.
-- **Tarifs :** les montants en dollars sont des équivalents mensuels normalisés, arrondis à deux décimales. Les engagements annuels, unités, sièges, quotas et promotions sont détaillés dans les preuves. Lorsque la devise USD n’est pas établie, le montant original en « $ » est conservé avec la mention « devise à confirmer », sans conversion en USD. Le tarif Higgsfield est une cotation mensuelle ; un minimum annuel éventuel reste à vérifier. Un symbole « $ » sans devise vérifiée n’est pas assimilé à l’USD. La conversion de Fliki et Revive utilise le taux BCE du 9 octobre 2026, consulté le 10 octobre ; elle ne garantit pas le taux de paiement. Les variantes contradictoires d’InVideo et les pages officielles inaccessibles d’Animoto laissent leur minimum non vérifié.
-- **Offres et plateformes :** Filmora et PowerDirector sont comparés sur mobile. Le tarif Captions affiché correspond à Android Lite ; les fonctions avancées sur iPhone nécessitent des offres supérieures. VEED complet et VEED Lite ont des notes distinctes. FlexClip n’autorise pas la création ou le montage de projets vidéo sur téléphone. Animoto est retenu comme société opérationnelle vidéo dédiée au sein de Redbrick, avec séparation de son application native. Chez WeVideo, seuls les sous-titres automatiques sont confirmés pour tous les utilisateurs ; ils sont fournis après export sous forme de fichier VTT et de commande de lecteur. Les autres outils IA réservés aux enseignants et administrateurs ne sont pas attribués à l’offre créateur. Kaiber distingue sa suite web actuelle Canvas, Beat Sync et Editor de son ancienne application native ; son abonnement annuel Starter vaut 96 $ pour 6 000 crédits annuels, sans transfert aux achats mobiles. Klipeo est comparé sur navigateur ; son APK Android direct n’a pas été testé, ses boutiques mobiles sont annoncées à venir, et son entité juridique reste inconnue.
-- **Revenus :** aucun classement chiffré commun n’est établi lorsque la devise, la période ou le périmètre sont incompatibles. L’ARR d’AISphere concerne la société et ses deux produits ; il n’est pas classé comme MRR propre de PixVerse. Les estimations GetLatka et les chiffres de groupes restent des contextes identifiés, sans attribution aux applications ni conversion silencieuse en MRR comparable. « Non comparable » signale un montant documenté dont la devise, la période ou le périmètre ne permettent pas ce classement ; « Non divulgué » signale l’absence de montant utilisable trouvé. Les profils Sensor Tower Worldwide restent bloqués par une dépendance d’accès ; aucune tentative ou date n’a été inventée et aucun revenu régional n’est présenté comme mondial.
-- **Montants documentés, sans classement commun :** [Submagic](https://getlatka.com/companies/submagic.co/interviews/submagic-david-zitoun-2025) déclare 8 M$ d’ARR le 5 juin 2025 ; [Fliki](https://getlatka.com/companies/fliki.ai) est estimé par GetLatka à 1,4 M$ de revenus annuels en juillet 2025 ; [Runway](https://sacra.com/c/runway/) est estimé par Sacra à 200 M$ d’ARR en août 2026, avec API et clients professionnels. Le code ISO de ces « $ » n’est pas explicitement établi. [Higgsfield](https://higgsfield.ai/blog/higgsfield-1b-annualized-revenue-run-rate) annonce plus de 1 Md$ de rythme de revenus annualisé le 29 septembre 2026 : les quatre dernières semaines multipliées par 13, sans être un ARR ni un chiffre d’affaires annuel réalisé. La cible Runway de 300 M$ pour fin 2025 est exclue comme prévision. AISphere annonçait plus de 40 M USD d’ARR en octobre 2025 pour deux produits ; cette donnée de société ne devient pas un revenu propre à PixVerse. Les autres montants, y compris les figures historiques et de groupes, sont conservés individuellement avec leurs limites dans les preuves.
-- **Contrôles non résolus :** les recherches directes dans les annuaires ont rencontré des erreurs techniques pour Async / Trustpilot ; FlexClip / G2 ; InVideo / App Store ; Klipeo / G2 ; Klipeo / Trustpilot ; OpusClip / Trustpilot ; Submagic / Trustpilot ; WeVideo / Trustpilot ; Higgsfield / G2 ; Higgsfield / Trustpilot ; Luma AI / G2 ; Runway / G2 ; Runway / Trustpilot. L’existence d’une page lisible ne transforme pas ces saisies échouées en recherches réussies. L’applicabilité reste inconnue pour Async / Android ; Kaiber / Android ; Luma AI / Android ; Pika / Android ; Runway / Android ; VDIT / Android ; VivaVideo / iOS. L’indisponibilité iOS de VivaVideo concerne la vitrine américaine vérifiée et ne prouve pas un arrêt mondial.
-- **Notes et identités :** les notes concernent les profils, éditions et dates conservés dans les preuves ; elles ne sont ni moyennées ni transférées entre plateformes. WeVideo comporte une contradiction interne Capterra de 4,6 et 4,7 pour le même total de 191 avis. Les cohortes Trustpilot de Wisecut restent distinctes. Les noms de fondateurs sans lien X n’ont pas de profil personnel vérifié. Les recherches bloquées et l’applicabilité encore inconnue ne sont pas présentées comme complètes.
+| Products | Price | Revenue | Founders / X | Customer ratings |
+| :---: | :---: | :---: | :---: | :---: |
+| [Cardboard](https://www.cardboard.ai/learn/meet-cardboard) | Subscription · $8/month | Undisclosed | [Ishan Sharma](https://x.com/ishandeveloper); [Saksham Aggarwal](https://x.com/sxmawl) |  |
+| [Montage](https://getmontage.ai/) | Subscription · $240/year | Undisclosed | Ben |  |
+| [Vidova](https://vidova.ai/docs/introduction) | Subscription · $29/month | Undisclosed | Younes Laaroussi | [Trustpilot](https://www.trustpilot.com/review/vidova.ai): 3.2/5 |
