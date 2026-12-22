@@ -51,7 +51,7 @@ Public register of business audit reports selected for publication.
 - [Fun AI Photo Transformations and Image Editing Mobile Apps Research Audit](audit/image-video-creation-visuelle/audit-fun-ai-photo-editing-competitors.md) (revised 22 December 2026)
 - [Consumer AI Video Editing and Creation Research Audit](audit/image-video-creation-visuelle/audit-fun-ai-video-creation-app-competitors.md)
 - [Mobile and Simple Web Image Editing Competitor Audit](audit/image-video-creation-visuelle/audit-image-editing-competitors.md) (revised 22 December 2026)
-- [Mobile and Web Photo Enhancement Research Audit](audit/image-video-creation-visuelle/audit-professional-photo-enhancement-competitors.md)
+- [Mobile and Web Photo Enhancement Research Audit](audit/image-video-creation-visuelle/audit-professional-photo-enhancement-competitors.md) (revised 22 December 2026)
 - [Professional Customer Preview Visualization Across Sectors Research Audit](audit/image-video-creation-visuelle/audit-professional-visualization-competitors.md)
 - [YouTube Thumbnail Creation Competitor Audit](audit/image-video-creation-visuelle/audit-youtube-thumbnail-competitors.md)
 
