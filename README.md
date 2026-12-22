@@ -47,7 +47,7 @@ Public register of business audit reports selected for publication.
 
 - [AI-Native Visual Editors Research Audit](audit/image-video-creation-visuelle/audit-ai-native-visual-editors-competitors.md)
 - [Automated Video Clipping and Captioning Research Audit](audit/image-video-creation-visuelle/audit-automated-clipping-competitors.md) (revised 22 December 2026)
-- [Instagram & TikTok Slideshow Generation Research Audit](audit/image-video-creation-visuelle/audit-automatic-slideshow-generation-competitors.md)
+- [Instagram & TikTok Slideshow Generation Research Audit](audit/image-video-creation-visuelle/audit-automatic-slideshow-generation-competitors.md) (revised 22 December 2026)
 - [Fun AI Photo Transformations and Image Editing Mobile Apps Research Audit](audit/image-video-creation-visuelle/audit-fun-ai-photo-editing-competitors.md) (revised 22 December 2026)
 - [Consumer AI Video Editing and Creation Research Audit](audit/image-video-creation-visuelle/audit-fun-ai-video-creation-app-competitors.md)
 - [Mobile and Simple Web Image Editing Competitor Audit](audit/image-video-creation-visuelle/audit-image-editing-competitors.md)

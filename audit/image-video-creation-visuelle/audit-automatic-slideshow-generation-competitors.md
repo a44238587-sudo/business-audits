@@ -1,70 +1,69 @@
-# Instagram & TikTok Slideshow Generation Research Audit
+# Instagram &amp; TikTok Slideshow Generation Research Audit
 
-
-Last modified: 3 November 2026.
-
-**Status: Research revised with documented access and data limits.**
-
-AI-assisted or automated social carousels, photo-mode slideshows and image/text slide videos for Instagram and TikTok. This comparison covers 20 focused products, separating general carousel creation from narrower TikTok-automation and product-marketing workflows. Business presentations, pitch decks and broad video/design suites are outside scope. Provider documentation was checked; generated outputs were not tested.
+Last modified: 22 December 2026.
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [ReelFarm](https://reel.farm/) | $49/month | $35,200 MRR | [Matt Welter](https://x.com/_mattwelter) | Trustpilot: 3.2/5 |
-| [PostNitro](https://postnitro.ai/) | $12.50/month | $490 MRR | [Muneeb Awan](https://x.com/muneeb_builds), [Seerat Awan](https://x.com/seeratawan01) | Trustpilot: 4.2/5 |
-| [Supaslides](https://supaslides.app/) | $15.83/month | $77 MRR | Bartosz Wilczynski | Unverified |
-| [aiCarousels](https://www.aicarousels.com/) | $10/month | Undisclosed | [Fernando Pessagno](https://x.com/Fer_MOMENTO) | G2: 5/5<br>Trustpilot: 3.4/5 |
-| [Carousel AI](https://carousel-ai.com/) | $8/month | Undisclosed | Undisclosed | Unverified |
-| [Carousel Post: AI Slides Maker](https://apps.apple.com/ca/app/carousel-post-ai-slides-maker/id6755541833) | $2.92/month | Undisclosed | Anthony Harvey | Unverified |
-| [Carousel: AI Posts for Insta](https://instacarousel.com/) | $2.92/month | Undisclosed | Undisclosed | App Store: 4.8/5 |
-| [CarouselMaker.co](https://carouselmaker.co/en) | $7.50/month | Undisclosed | Undisclosed | Unverified |
-| [Carousels Generator](https://carousels-generator.com/features) | $16/month | Undisclosed | Undisclosed | Unverified |
-| [Scorper](https://scorper.ai/) | $7.50/month | Undisclosed | Faisal | Unverified |
-| [Swipe Carousel](https://www.swipecarousel.com/) | Unverified | Undisclosed | Undisclosed | Unverified |
+| [ReelFarm](https://reel.farm/) | Subscription · $19/month | ≈$30,000 MRR | [Matt Welter](https://x.com/_mattwelter) | [Trustpilot](https://www.trustpilot.com/review/reel.farm): 3.2/5 |
+| [Scorper](https://scorper.ai/) | Subscription · $126/year | ≈$8,333 MRR | Faisal Choudhry |  |
+| [PostNitro](https://postnitro.ai/) | Subscription · $150/year | $5,000 MRR | [Muneeb Awan](https://x.com/muneeb_builds); [Seerat Awan](https://x.com/seeratawan01) | [Trustpilot](https://www.trustpilot.com/review/postnitro.ai): 4.2/5 |
+| [Supaslides](https://supaslides.app/) | Subscription · $190/year | $172 MRR | [Bartosz Wilczyński](https://x.com/wilczyn) |  |
+| [Carousel AI](https://carousel-ai.com/) | Subscription · $8/month | $31 MRR | Caio Avelino |  |
+| [aiCarousels](https://www.aicarousels.com/) | Subscription · $120/year | Undisclosed | [Fernando Pessagno](https://x.com/Fer_MOMENTO) | [G2](https://www.g2.com/products/aicarousles-ab-aicarousels/reviews): 5/5 |
+| [Carousel Maker (.com)](https://carouselmaker.com/) | Subscription · $54/year | Undisclosed | [Justas Markus](https://x.com/JustasMarkus); Simonas Petkevicius |  |
+| [Carousel Post Maker: Viral AI](https://anthonyharveyapps.com/apps/carousel-post-swipe-posts) | Subscription · $34.99/year | Undisclosed | Anthony Harvey | [App Store](https://apps.apple.com/us/app/carousel-post-maker-viral-ai/id6755541833): 5/5 |
+| [Carousel: AI Posts for Insta](https://instacarousel.com/) | Subscription · $38.99/year | Undisclosed | Dmitry Matyukhin |  |
+| [CarouselMaker.co](https://carouselmaker.co/en) | Subscription · $90/year | Undisclosed |  |  |
+| [Carousels Generator](https://carousels-generator.com/features) | Subscription · $192/year | Undisclosed | Martin Ramdane; Nolann Bougrainville; Xavier Vincent |  |
+| [CRO AI: Carousel Story Maker](https://apps.apple.com/us/app/cro-ai-carousel-story-maker/id6760288036) | Subscription · $14.99/month | Undisclosed |  | [App Store](https://apps.apple.com/us/app/cro-ai-carousel-story-maker/id6760288036): 5/5 |
+| [InstaCarousel.io](https://www.instacarousel.io/) | Subscription · $60/year | Undisclosed | [Sanskar Tiwari](https://x.com/IndianAppGuy) |  |
+| [Karouselmaker](https://karouselmaker.com/) | Subscription · $19/month | Undisclosed | Blaise Muhune |  |
 
 ### 1.1. Features
 
-| Product<br> | AI images<br> | AI slide text<br> | API / MCP<br> | Brand styling<br> | Brand writing style<br> | Instagram publishing<br> | Slide reordering<br> | Multiple social accounts<br> | Multiple brands<br> | Own images<br> | PDF export<br> | PNG export<br> | Prompt input<br> | Scheduling / autopilot<br> | Automatic slide sequence<br> | Slide editing<br> | Captions / hashtags / hooks<br> | Team collaboration<br> | Templates<br> | TikTok publishing<br> | URL input<br> | 9:16 output<br> | Video / animation<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| ReelFarm | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| PostNitro | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Supaslides | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| aiCarousels | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Carousel AI | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Carousel Post: AI Slides Maker | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Carousel: AI Posts for Insta | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ |
-| CarouselMaker.co | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Carousels Generator | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
-| Scorper | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| Swipe Carousel | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ |
+A feature not confirmed after research is considered absent for this comparison.
 
-A checkmark credits documented support, subject to the offer/platform restrictions in SQL. A cross means support was not credited; it does not assert a verified absence. Six supported feature cells retain historical verification dated 7 October 2026 and were not freshly reverified; SQL identifies each one. Image export, animated video and native photo-carousel publishing are distinct.
+| Products | 9:16 output | AI images | AI slide text | Analytics | API / MCP | Automatic slide sequence | Brand styling | Captions / hooks | Instagram publishing | Multiple social accounts | Own images | PDF export | PNG export | Scheduling / autopilot | Slide editing | Templates | TikTok publishing | URL input | Video / animation |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| ReelFarm | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scorper | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| PostNitro | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Supaslides | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| Carousel AI | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| aiCarousels | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| Carousel Maker (.com) | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| Carousel Post Maker: Viral AI | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Carousel: AI Posts for Insta | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| CarouselMaker.co | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| Carousels Generator | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| CRO AI: Carousel Story Maker | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| InstaCarousel.io | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Karouselmaker | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Niche | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [CineRads](https://www.cinerads.com/) | Product marketing | $17.50/month | Undisclosed | Antoine, Esteban | Unverified |
-| [Content Carousel](https://contentcarousel.com/) | Product marketing | $19/month | Undisclosed | Undisclosed | Unverified |
-| [SlideFarm](https://slidefarm.web.app/) | TikTok automation | $9.99/month | Undisclosed | [Borys Kuśmirek](https://x.com/borys_kus) | App Store: 5/5 |
-| [SlidesCockpit](https://slidescockpit.com/) | TikTok automation | Unverified | Undisclosed | Artur | Unverified |
-| [Slidetik](https://www.slidetik.ai/) | Product marketing | $8.94/month | Undisclosed | Undisclosed | Unverified |
-| [Slideys](https://slideys.app/) | Product marketing | $13.25/month | Undisclosed | matt67ybam (self-claimed maker; Reddit handle) | Unverified |
-| [Slizo](https://www.slizo.io/) | Product marketing | $19/month | Undisclosed | Rachel | Unverified |
-| [Slyde](https://www.slyde.run/) | TikTok automation | $16.15/month | Undisclosed | Undisclosed | Unverified |
-| [VerticalFlair](https://www.verticalflair.com/) | TikTok automation | $19/month | Undisclosed | Arxyv | Unverified |
+| [CineRads](https://www.cinerads.com/) | Product marketing | Subscription · $210/year | $25 MRR | [Antoine](https://x.com/donantonio2912); Esteban |  |
+| [Exposure: Carousel &amp; Scrapbook](https://exposure-app.com/) | Photo-led carousel design | Subscription · $29.99/year | Undisclosed | Ruben Röhner; Viviane Lenders |  |
+| [Loomta](https://loomta.com/) | Agent slideshow automation | Subscription · $84/year | Undisclosed |  |  |
+| [MiniBite](https://minibite.ai/) | TikTok / product marketing | Subscription · $19/month | Undisclosed | [Ergin Satir](https://twitter.com/erginsatir) |  |
+| [Reelbase](https://reelbase.io/) | TikTok slideshow automation | Subscription · $189/year | Undisclosed | [Lander Willems](https://x.com/WWWillems) |  |
+| [SlideFarm](https://slidefarm.web.app/) | TikTok automation | Subscription · $9.99/month | Undisclosed | [Borys Kuśmirek](https://x.com/borys_kus) | [App Store](https://apps.apple.com/us/app/id6756182464): 5/5 |
+| [Slidefluence](https://www.slidefluence.app/) | TikTok slideshow automation | Subscription · $97/month | Undisclosed |  |  |
+| [SlidesCockpit](https://slidescockpit.com/) | TikTok automation | Free | Undisclosed | [Artur](https://x.com/artur_abra) |  |
+| [SlidesTok](https://slidestok.com/) | App-to-social slideshow generation | Subscription · $9/month | Undisclosed | [Pritam Finds](https://x.com/iPritamX) |  |
+| [SlideStorm](https://www.slidestorm.ai/) | TikTok slideshows | Subscription · $19/month | Undisclosed | Ewan Tindale |  |
+| [Slidetik](https://www.slidetik.ai/) | Product marketing | Subscription · ≈$102.52/year | Undisclosed | Wajid Ali |  |
+| [Slideys](https://slideys.app/) | Product marketing | Subscription · $159/year | Undisclosed | matt67ybam |  |
+| [Slidur](https://slidur.com/) | Photo-led TikTok slideshows | Subscription · $19/month | Undisclosed |  |  |
+| [Slizo](https://www.slizo.io/) | Product marketing | Subscription · $168/year | Undisclosed | Rachel |  |
+| [VerticalFlair](https://www.verticalflair.com/) | TikTok automation | Subscription · $19/month | Undisclosed | Arxyv |  |
 
-## 4. Notes and limitations
+## 3. AI-Native
 
-The canonical SQL contains the candidate decisions, actual searches and page reads, prices, revenue periods, ownership, customer-rating controls, and 39 common features. 33 features have documented support for at least one retained product; 23 meet the threshold of three retained generalists and appear above. Features below that threshold remain in SQL.
-
-The earlier presentation/deck comparison has been removed from the retained set. Compatible historical facts were reclassified with exact Git provenance; earlier versions remain in Git history. The final SQL contains only the mandatory canonical schema and classified evidence, without legacy archive tables.
-
-Prices are monthly equivalents of the lowest evidenced paid subscription, including annual commitments where stated. aiCarousels is $120/year; PostNitro Starter is $150/year, while its native scheduling starts at Creator+ ($30/month on monthly billing). Trials, free tiers and add-ons that require a separate paid plan are excluded. Slidetik and Slyde annual equivalents are calculated from their explicit advertised discounts; checkout totals were not observed. Slizo displays the directly read monthly price; an indexed $168/year offer remains unverified because the annual-plan reread was blocked. EUR and CAD amounts use the ECB reference rates dated 12 October 2026. Other billing limits, currencies and calculations are in SQL.
-
-Revenue is unavailable for many independent products. ReelFarm’s $35,200 MRR is a founder-reported figure dated 25 October 2025, reproduced by ARR Founder, not an independently verified current balance. Supaslides’ $77 MRR is the TrustMRR snapshot dated 6 October 2026. PostNitro’s $490 MRR is a connected-payment snapshot last synchronized on 18 September 2026, not freshly verified total-company revenue. Older, undated, cumulative and non-recurring company figures remain separate and are not relabeled as current MRR. In particular, a missing value is never interpreted as zero.
-
-Sensor Tower discovery and exact Worldwide app-profile checks remain blocked by a previously observed plan request limit; no new successful lookup is claimed. The scraper credential is unavailable, so the Worker remains unattempted. Native technical failures, denied access, empty directory results and unattempted controls are recorded separately. Some public pages were successfully read in the cloud browser after native-fetch technical failures. Native domain-filter searches of review directories are identified as external searches, not internal directory queries.
-
-Personal X links use verified attribution, including traceable prior profile evidence where current access fails. Publisher identities are not automatically treated as product founders. Platform applicability and any unresolved obligations remain explicit in SQL; this is a bounded specialist comparison with documented gaps, not an exhaustive market census or an assertion that every obligation is complete.
+| Products | Price | Revenue | Founders / X | Customer ratings |
+| :---: | :---: | :---: | :---: | :---: |
+| [SlideTok](https://slidetok.com/) | Subscription · $49/month | Undisclosed | Joseph Mambwe |  |
