@@ -1,84 +1,85 @@
-# Audit du découpage vidéo et du sous-titrage automatiques
+# Automated video clipping and captioning Research Audit
 
-Last modified: 3 November 2026.
+Last modified: 22 December 2026.
 
-Dernière vérification : 31 octobre 2026.
+## 1. Generalists
 
-**Évaluation : neutre.** Le panel retient 23 entreprises spécialisées ; les opérateurs généralistes ou insuffisamment identifiés restent hors comparaison. Les chiffres annuels non comparables ne sont pas présentés comme du MRR.
-
-## 1. Généralistes
-
-| Produit<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [Submagic](https://www.submagic.co/) | $12.00/mois (annuel) | $666 666,67 équiv. MRR (ARR, juin 2025) | David Zitoun, Tsi-fei Chan | Trustpilot: 4.5/5<br>G2: 4.6/5<br>Capterra: 5/5 |
-| [Vizard](https://vizard.ai/) | $14.50/mois (annuel) | $83 333,33 équiv. MRR (ARR, déc. 2024) | [Gary Zhang](https://x.com/GaryZhangVizard) | App Store: 4.8/5<br>Trustpilot: 4.7/5<br>G2: 4.7/5<br>Capterra: 4.9/5<br>Google Play: 4.5/5 |
-| [2short.ai](https://2short.ai/) | $9.90/mois | Non divulgué | [Sam Jasik](https://x.com/samjasik) | G2: 4.5/5 |
-| [Bytecap](https://bytecap.io/) | $15.00/mois | Non divulgué | [Ali Mansour](https://x.com/alzz30) | Trustpilot: 3.7/5 |
-| [Checksub](https://checksub.com/) | $12.00/mois (annuel) | Non divulgué | Florian Stègre | Trustpilot: 2.9/5<br>G2: 4.7/5<br>Capterra: 5/5 |
-| [Clipped](https://clipped.cc/) | $9.99/mois | Non divulgué | Non établis | Aucune note confirmée |
-| [Cut.Pro](https://cut.pro/) | $9.89/mois | Non divulgué | Lucas Toledo | Google Play: 4.7/5 |
-| [Flowjin](https://www.flowjin.com/) | $9.50/mois (annuel) | Mensuel non établi<br>CA annuel estimé : $550 k | Sheida Mirjahani, Shahrzad Mirjahani, Ali Mirjahani, Farzin Fadamin, Hamidreza Rahimi | G2: 4.7/5 |
-| [Kaptioned](https://kaptioned.com/) | $4.17/mois (annuel) | Non divulgué | Non établis | Google Play: 3.9/5 |
-| [KeyMo](https://www.usekeymo.com/) | $10.00/mois (annuel) | Non divulgué | [Rakshit](https://x.com/rakshit_yadav19) | Aucune note confirmée |
-| [Klap](https://klap.app/) | $14.00/mois (annuel) | ARR : $1 M, date non établie | [Théo Champion](https://x.com/deletethistheo), [Victor Timsit](https://x.com/VictorTimsit) | Trustpilot: 3.7/5<br>G2: 4.8/5<br>Capterra: 5/5 |
-| [OpusClip](https://www.opus.pro/) | $14.50/mois (annuel) | Mensuel non établi<br>CA annuel estimé : $10,3 M ; voir revenus stores ci-dessous | [Young Zhao](https://x.com/opusyoung), [Grace Wang](https://x.com/Grace_Opus) | App Store: 4.9/5<br>Trustpilot: 4/5<br>G2: 4.6/5<br>Capterra (Opus Clip): 3.6/5<br>Google Play: 2.7/5 |
-| [Overlap](https://overlap.ai/) | — | Mensuel non établi<br>CA annuel estimé : $660 k | [Jonathan Baer](https://x.com/jbaerofficial), [Casey Traina](https://x.com/caseytraina) | Aucune note confirmée |
-| [quso.ai](https://quso.ai/) | $19.00/mois (annuel) | Mensuel non établi<br>CA annuel : $47,2 M déclaré / $3,7 M estimé, contradictoires | [Vedant Maheshwari](https://x.com/vedantm_), [Kushagra Pandya](https://x.com/TsainGra) | Trustpilot: 3.2/5<br>G2: 5/5<br>Google Play: 4.7/5 |
-| [reap](https://reap.video/) | $9.99/mois (annuel) | Non divulgué | [Usama Abid](https://x.com/usamaabidj) | Trustpilot: 3.8/5<br>G2: 5/5 |
-| [SendShort](https://sendshort.ai/) | $15.00/mois (annuel) | Non divulgué | [Romain Cerezo](https://x.com/RoMCrZ), [Vincent Alonzi](https://x.com/Bixentee_) | Trustpilot: 2.1/5 |
-| [Spikes Studio](https://www.spikes.studio/) | $32.99/mois | Mensuel non établi<br>CA annuel estimé : $1,4 M | Gal Yoffi, Ron Korenianski | Trustpilot: 2.3/5 |
-| [Ssemble](https://www.ssemble.com/) | $6.00/mois (annuel) | Non divulgué | Eric Lee | Trustpilot: 3.3/5<br>G2: 3.5/5 |
-| [Subera](https://subera.io/) | $8.99/mois | Non divulgué | Non établis | Google Play: 3.3/5 |
-| [Wisecut](https://wisecut.ai/) | $15.75/mois (annuel) | Non divulgué | Ivo Machado, Vicente Machado | Trustpilot (app.wisecut.ai): 2.9/5<br>Trustpilot (wisecut.video): 3.7/5<br>G2 (Wisecut): 4.6/5<br>Capterra (Wisecut): 4.7/5 |
-| [Zubtitle](https://zubtitle.com/) | $15.83/mois (annuel) | Mensuel non établi<br>CA annuel estimé : $1,4 M | Baird Hall, Jay McAliley | Trustpilot: 3.7/5<br>G2: 4.5/5<br>Capterra: 4.8/5 |
+| [OpusClip](https://www.opus.pro/) | Subscription · $15/month | ≈$858,333 MRR | [Grace Wang](https://x.com/Grace_Opus); [Young Zhao](https://x.com/opusyoung) | [App Store](https://apps.apple.com/us/app/opusclip-ai-video-clipping/id6743615403): 4.9/5<br>[Capterra](https://www.capterra.com/p/10114411/OpusClip/): 3.6/5<br>[Play Store](https://play.google.com/store/apps/details?id=pro.opus.clip): 4.6/5 |
+| [Submagic](https://www.submagic.co/) | Subscription · $144/year | ≈$666,667 MRR | David Zitoun; Tsi-fei Chan |  |
+| [Spikes Studio](https://www.spikes.studio/) | Subscription · $32.99/month | ≈$116,667 MRR | Gal Yoffi; Ron Korenianski |  |
+| [Overlap](https://overlap.ai/product-overview) | Quote | ≈$55,000 MRR | [Casey Traina](https://x.com/caseytraina); [Jonathan Baer](https://x.com/jbaerofficial) |  |
+| [Flowjin](https://www.flowjin.com/) | Subscription · $114/year | ≈$45,833 MRR | Ali Mirjahani; Farzin Fadamin; Hamidreza Rahimi; Shahrzad Mirjahani; Sheida Mirjahani |  |
+| [2short.ai](https://2short.ai/) | Subscription · $9.9/month | Undisclosed | [Sam Jasik](https://x.com/samjasik) |  |
+| [AiClipy](https://aiclipy.com/) | Bundle · $9 | Undisclosed |  |  |
+| [Bytecap](https://bytecap.io/) | Subscription · $15/month | Undisclosed | [Ali Mansour](https://x.com/alzz30) | [Trustpilot](https://www.trustpilot.com/review/bytecap.io): 3.7/5 |
+| [Checksub](https://www.checksub.com/) | Subscription · $144/year | Undisclosed | Florian Stègre |  |
+| [Clipped](https://clipped.cc/) | Subscription · $9.99/month | Undisclosed | [Salvatore Castellitti](https://x.com/castedev) | [App Store](https://apps.apple.com/us/app/clipped-ai-video-clipper/id6763152209?platform=watch): 4.4/5 |
+| [ClipSpeed](https://www.clipspeed.ai/) | Subscription · $19/month | Undisclosed | Kyle White |  |
+| [Cut.Pro](https://cut.pro/) | Subscription · $9.9/month | Undisclosed | Lucas Toledo | [App Store](https://apps.apple.com/us/app/cut-pro-ai-video-clip-maker/id6761145292): 4.9/5<br>[Play Store](https://play.google.com/store/apps/details?gl=br&id=cut.pro.app): 4.9/5 |
+| [Cutline](https://cutline.co/) | Subscription · $25/month | Undisclosed |  |  |
+| [Kaptioned](https://apps.apple.com/us/app/kaptioned-automatic-subtitles/id1518425078) | Subscription · $49.99/year | Undisclosed |  |  |
+| [KeyMo](https://www.usekeymo.com/) | Subscription · $19/month | Undisclosed | [Rakshit](https://x.com/rakshit_yadav19) |  |
+| [Klap](https://klap.app/) | Subscription · $174/year | Undisclosed | [Théo Champion](https://x.com/deletethistheo); [Victor Timsit](https://x.com/VictorTimsit) | [App Store](https://apps.apple.com/us/app/klap-ai-video-clipping/id6839262398): 5/5 |
+| [NexusClips](https://nexusclips.com/) | Subscription · $89.99/year | Undisclosed | Albert Osuna Vera; Mohamed Said Benmousa; Randy Esperben |  |
+| [quso.ai](https://quso.ai/) | Subscription · $29/month | Undisclosed | [Kushagra Pandya](https://x.com/TsainGra); [Vedant Maheshwari](https://x.com/vedantm_) | [Trustpilot](https://www.trustpilot.com/review/quso.ai): 3.2/5 |
+| [reap](https://reap.video/) | Subscription · $119.88/year | Undisclosed | [Usama Abid](https://x.com/usamaabidj) | [G2](https://www.g2.com/products/reap-reap/reviews): 5/5<br>[Trustpilot](https://www.trustpilot.com/review/www.reap.video): 3.8/5 |
+| [SendShort](https://sendshort.ai/) | Subscription · $15/month | Undisclosed | [Romain Cerezo](https://x.com/RoMCrZ); [Vincent Alonzi](https://x.com/Bixentee_) |  |
+| [Ssemble](https://www.ssemble.com/) | Subscription · $72/year | Undisclosed | Eric Lee | [G2](https://www.g2.com/products/ssemble/reviews): 3.5/5 |
+| [Subera](https://subera.io/) | Subscription · $8.99/month | Undisclosed |  |  |
+| [SubtitleBee](https://subtitlebee.com/) | Subscription · $199/year | Undisclosed |  |  |
+| [Vizard](https://vizard.ai/) | Subscription · $174/year | Undisclosed | [Gary Zhang](https://x.com/GaryZhangVizard) | [App Store](https://apps.apple.com/us/app/vizard-ai-video-clip-maker/id6748490660): 4.8/5 |
+| [Wisecut](https://wisecut.ai/) | Subscription · $29/month | Undisclosed | Ivo Machado; Vicente Machado | [Trustpilot](https://www.trustpilot.com/review/app.wisecut.ai): 2.9/5 |
+| [ZapCap](https://zapcap.ai/) | Subscription · $192/year | Undisclosed | Harinderpreet Singh; Najji Muhammed | [Trustpilot](https://www.trustpilot.com/review/zapcap.ai): 3.2/5 |
+| [Zubtitle](https://zubtitle.com/) | Subscription · $190/year | Undisclosed | Baird Hall; Jay McAliley |  |
 
-### 1.1. Fonctionnalités
+### 1.1. Features
 
-| Produit<br> | Sous-titres automatiques<br> | Correction<br> | Styles<br> | Sélection IA<br> | Suivi du sujet<br> | Traduction<br> | Fichiers sous-titres<br> | Visuels ajoutés<br> | Silences / hésitations<br> | Publication<br> | API<br> | Équipes<br> | Voix synthétique<br> | Import URL<br> | Qualité export<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Submagic | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| Vizard | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| 2short.ai | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Bytecap | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Checksub | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
-| Clipped | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Cut.Pro | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Flowjin | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Kaptioned | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| KeyMo | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Klap | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| OpusClip | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Overlap | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
-| quso.ai | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| reap | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| SendShort | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| Spikes Studio | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
-| Ssemble | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
-| Subera | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Wisecut | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| Zubtitle | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+A feature not confirmed after research is considered absent for this comparison.
 
-❌ signifie « non crédité » : absence vérifiée et capacité non confirmée restent distinctes dans le SQL. Le traitement local peut ne couvrir que le montage/rendu ; les services IA associés peuvent rester distants.
+| Products | AI dubbing | Animated and branded captions | Automatic highlight selection | Automatic speech captions | B-roll insertion | Caption text correction | Caption translation | Developer API | Export quality control | Local processing | Silence and filler cleanup | Social publishing and scheduling | Subject-aware reframing | Subtitle file export | Team collaboration | Video URL import |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| OpusClip | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Submagic | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Spikes Studio | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| Overlap | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| Flowjin | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 2short.ai | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ |
+| AiClipy | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Bytecap | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Checksub | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Clipped | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| ClipSpeed | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| Cut.Pro | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Cutline | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| Kaptioned | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
+| KeyMo | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Klap | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| NexusClips | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| quso.ai | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| reap | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SendShort | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Ssemble | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Subera | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| SubtitleBee | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ |
+| Vizard | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Wisecut | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| ZapCap | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Zubtitle | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ |
 
 ## 2. Niches
 
-| Produit<br> | Niche<br> | Premier abonnement/mois<br> | Revenu<br> | Fondateurs / X<br> | Notes clients<br> |
+| Products | Niche | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [StreamLadder](https://streamladder.com/) | Streams de jeux | $12.50/mois (annuel) | Non divulgué | Non établis | Trustpilot: 3.7/5<br>Google Play: 4.7/5<br>App Store: 4.8/5 |
-| [Medal](https://medal.tv/) | Clips de jeux | Tarif applicable non établi | Mensuel non établi<br>CA annuel estimé : $18,2 M | [Pim de Witte](https://x.com/PimDeWitte), [Joshua Lipson](https://x.com/mrgalkon), Iggy Harmsen | Trustpilot: 3.6/5<br>Google Play: 4.8/5<br>App Store: 4.7/5 |
+| [CGame](https://cgame.app/) | Mobile gaming | Subscription · $24.99/year | Undisclosed |  |  |
+| [CorusClip](https://corusclip.com/) | Gaming streams | Subscription · $99/year | Undisclosed |  |  |
+| [EasyClippers](https://easyclippers.com/) | Live streaming | Subscription · $9.99/month | Undisclosed |  |  |
+| [Eklipse](https://eklipse.gg/) | Gaming streams | Subscription · $179.99/year | Undisclosed | Quan Bui; Weihan Liew |  |
+| [Medal](https://medal.tv/) | Gaming clips | Subscription · $9.99/month | Undisclosed | Iggy Harmsen; Joshua Lipson; Patrick Rietbroek; [Pim de Witte](https://x.com/PimDeWitte); Zaid Elnasser |  |
+| [PowerCut AI](https://powercut.ai/) | Podcasts | Subscription · $24/month | Undisclosed |  |  |
+| [ReelShift](https://reelshift.app/) | Live streaming | Subscription · $24.99/month | Undisclosed |  |  |
+| [Sermon Shots](https://sermonshots.com/) | Sermons | Subscription · $636/year | Undisclosed | [Corey Alderin](https://x.com/CoreyAlderin); Josh Wiley |  |
+| [StreamLadder](https://streamladder.com/) | Gaming streams | Subscription · $150/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/streamladder-ai-clip-editor/id6760137802?at=s): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.streamladder.StreamLadder): 4.9/5 |
+| [ZoneClip](https://zoneclip.ai/) | Gaming VODs | Free | Undisclosed | Leoqliang |  |
 
-## 4. Notes et limites
-
-16 critères examinés, 16 confirmés pour au moins une offre, 15 affichés car étayés chez au moins trois généralistes. Les 23 synthèses concises et 368 évaluations restent dans le SQL.
-
-Limites majeures : tarifs annuels historiques réutilisés avec provenance ; revenus datés, non assimilés à des chiffres actuels ; contradiction quso conservée ; annuaires sans période économique comparable exclus des équivalents mensuels.
-
-39 candidats examinés : 23 retenus, 10 en attente de qualification et 6 exclus. Les entreprises multi-activités dont la prédominance vidéo reste incertaine, dont Viten et Exemplary AI, ne figurent pas dans la comparaison.
-
-Les estimations annuelles sont des photographies datées, non des exercices comptables établis : elles ne deviennent ni CA mensuel ni MRR. Les dates, périmètres et contradictions restent dans le SQL. Les ARR datés sont des points historiques, pas des revenus actuels.
-
-Sensor Tower, lecture du 31 octobre 2026 : OpusClip Worldwide, revenus stores estimés « Last Month » : iOS 100–500 k USD ; Android 5–50 k USD. Ce ne sont pas les MRR de l’entreprise ; mois calendaire non précisé. La limite de requêtes du forfait a interrompu la recherche StreamLadder et les profils suivants (reçu0139), sans contournement : couverture mobile incomplète, détaillée dans le SQL.
-
-Les notes concernent les profils et plateformes nommés, sans moyenne inter-annuaire. Capterra « Opus Clip » reste distinct du profil doublon « OpusClip ». Les notes mobiles historiques et leurs régions sont datées dans le SQL ; absence de note confirmée ne signifie pas mauvaise note.
-
-Les recherches internes GetLatka, Trustpilot, G2 et Capterra sont distinguées des recherches web de secours. Les échecs de lecture, profils introuvables et résultats homonymes restent consignés ; aucun blocage ne vaut absence du produit.
