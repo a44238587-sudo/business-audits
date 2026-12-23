@@ -1,66 +1,107 @@
-# Calculator and Math-Solver Apps Research Audit
+# Calculator and math-solver apps Research Audit
 
+Last modified: 23 December 2026.
 
-Last modified: 3 November 2026.
-
-Native iOS/Android calculators and mathematics solvers from specialist or near-specialist operators. Calculator Air remains the expressly requested exception to the publisher-focus filter. Broad homework assistants and general-purpose knowledge engines are outside this comparison. Product families appear once, with distinct app identities, prices and store observations preserved in evidence. Categories follow the documented core workflow; an optional AI add-on alone does not make a calculator AI-native.
+Research audit. The 50 retained specialist offers were selected from 117 candidate records. 66 were excluded and 1 was identified as a duplicate. 20 principal capabilities were researched; 15 meet the generalist display threshold. These counts describe the audited selection, not the size of the market.
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [CalcTastic](https://calctastic.com/) | — | Android · Scientific Calculator: &lt;$5,000 estimated store revenue<br>Android · Scientific Calculator Plus: &lt;$5,000 estimated store revenue | Unverified | Google Play: 4.6/5 |
-| [Calculator Air: AI Math Solver](https://airapps.co/calculator) | $5.83/month | iOS: $300,000 estimated store revenue | Filipe Ferreira; Janina Ferreira · Air Apps | App Store: 4.7/5 |
-| [Desmos Graphing Calculator](https://www.desmos.com/) | — | iOS: &lt;$5,000 estimated store revenue | Eli Luberoff | App Store: 4.3/5<br>Google Play: 4.6/5 |
-| [GeoGebra Calculator Suite](https://www.geogebra.org/) | — | iOS: &lt;$5,000 estimated store revenue<br>Android: &lt;$5,000 estimated store revenue | Markus Hohenwarter | App Store: 4.3/5<br>Google Play: 4.4/5 |
-| [HiPER Scientific Calculator](https://hiperlabs.eu/) | $0.99/month | iOS: &lt;$5,000 estimated store revenue<br>Android: &lt;$5,000 estimated store revenue<br>Android · HiPER Calc Pro: &lt;$5,000 estimated store revenue | Unverified | App Store: 4.7/5<br>Google Play: 4.7/5 |
-| [Maple Calculator](https://www.maplesoft.com/products/MapleCalculator/) | $2.5/month | iOS: &lt;$5,000 estimated store revenue<br>Android: &lt;$5,000 estimated store revenue | Keith Geddes; Gaston Gonnet | App Store: 4.7/5<br>Google Play: 4.4/5 |
-| [Mathlab Graphing Calculator](https://www.mathlab.us/) | — | Android · Graphing Calculator + Math: &lt;$5,000 estimated store revenue<br>Android · Graphing Calculator + Math PRO: &lt;$5,000 estimated store revenue | Unverified | Google Play: 4.8/5 |
-| [PCalc](https://www.pcalc.com/ios/) | — | iOS · PCalc: &lt;$5,000 estimated store revenue<br>iOS · PCalc Lite: &lt;$5,000 estimated store revenue | James Thomson (creator) | App Store: 4.7/5 |
-| [RealCalc](https://www.quartic-software.co.uk/) | — | Android · RealCalc Plus: &lt;$5,000 estimated store revenue | Unverified | Google Play: 4.6/5 |
-| [NCalc (Scientific Calculator Plus 991 / Calc84)](https://ncalc-app.web.app/) | $0.25/month (Calc84 variant) | Undisclosed | Duy Tran (creator) | App Store: 4.7/5 |
+| [All in One Calculator - Math](https://allinonecalculator.com/) | Subscription · $7.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/all-in-one-calculator/id6749750659): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=all.in.one.calculator): 4.6/5 |
+| [CalcTastic](https://play.google.com/store/apps/details?id=com.shaytasticsoftware.calctasticfree) | Free | Undisclosed |  | |
+| [Calculator (TricolorCat)](https://play.google.com/store/apps/dev?id=7862706639021254039) | Free | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=com.tricolorcat.calculator): 4.2/5 |
+| [Calculator Air](https://airapps.co/calculator) | Subscription · $9.99/week | Undisclosed | Filipe Ferreira; Janina Ferreira | [App Store](https://apps.apple.com/us/app/calculator-air-ai-math-solver/id1173365557): 4.7/5 |
+| [Calvance: Calculator on Canvas](https://www.calvanceapp.com/) | Subscription · $29.99/year | Undisclosed |  | |
+| [Calzy](https://calzy.app/) | Purchase · $1.99 | Undisclosed |  | [App Store](https://apps.apple.com/us/app/calzy/id623690732): 4.7/5 |
+| [Desmos Graphing Calculator](https://help.desmos.com/hc/en-us/articles/202529279-Desmos-Graphing-Calculator-User-Guide) | Free | Undisclosed | Eli Luberoff | [App Store](https://apps.apple.com/us/app/desmos-graphing-calculator/id653517540): 4.3/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.desmos.calculator): 4.6/5<br>[Trustpilot](https://www.trustpilot.com/review/desmos.com): 4.3/5 |
+| [Desmos Scientific Calculator](https://apps.apple.com/us/app/desmos-scientific-calculator/id1235292051) | Free | Undisclosed | Eli Luberoff | [Play Store](https://play.google.com/store/apps/details?id=com.desmos.scientific): 4.3/5<br>[Trustpilot](https://www.trustpilot.com/review/desmos.com): 4.3/5 |
+| [GeoGebra Calculator Suite](https://www.geogebra.org/download) | Free | Undisclosed | Markus Hohenwarter | [App Store](https://apps.apple.com/us/app/geogebra-calculator-suite/id1504416652): 4.2/5<br>[Capterra](https://www.capterra.com/p/230508/GeoGebra/reviews/): 4.8/5<br>[G2](https://www.g2.com/products/geogebra/reviews): 4.5/5<br>[Play Store](https://play.google.com/store/apps/details?id=org.geogebra.android.calculator.suite): 4.4/5<br>[Trustpilot](https://www.trustpilot.com/review/www.geogebra.org): 1.5/5 |
+| [Graphing Calculator + Math PRO](https://play.google.com/store/apps/details?id=us.mathlab.android.calc.edu) | Purchase · $9.99 | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=us.mathlab.android.calc.edu): 4.8/5 |
+| [GraphMath](https://www.graphmath.com/) | Free | Undisclosed |  | |
+| [HiPER Calc Pro](https://play.google.com/store/apps/details?id=cz.hipercalc.pro) | Purchase · $5.99 | Undisclosed | Jindřich Houska | |
+| [HiPER Scientific Calculator](https://hiperlabs.eu/hsc/features.html) | Purchase · $7.99 | Undisclosed | Jindřich Houska | [App Store](https://apps.apple.com/us/app/hiper-scientific-calculator/id1645513530): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=cz.hipercalc): 4.7/5 |
+| [Maple Calculator](https://www.maplesoft.com/products/MapleCalculator/) | Subscription · $29.99/year | Undisclosed | Gaston Gonnet; Keith Geddes | [App Store](https://apps.apple.com/us/app/maple-calculator-math-solver/id1466659419): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.maplesoft.companion): 4.6/5 |
+| [Mathlab Graphing Calculator](https://www.mathlab.us/) | Free | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=us.mathlab.android): 4.8/5 |
+| [MathPapa Algebra Calculator](https://www.mathpapa.com/mobile-app/) | Subscription · $9.99/month | Undisclosed | Priscilla Pham; Robert Ikeda | |
+| [OpenCalc](https://play.google.com/store/apps/details?id=com.darkempire78.opencalculator) | Free | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=com.darkempire78.opencalculator): 4.2/5 |
+| [Panecal Scientific Calculator](https://apps.apple.com/us/app/panecal-scientific-calculator/id668500803) | Free | Undisclosed |  | |
+| [PCalc](https://www.pcalc.com/ios/) | Purchase · $9.99 | Undisclosed | James Thomson | |
+| [PCalc Lite](https://apps.apple.com/us/app/pcalc-lite/id300311831) | Purchase · $9.99 | Undisclosed | James Thomson | [App Store](https://apps.apple.com/us/app/pcalc-lite/id300311831): 4.4/5 |
+| [PocketCAS](https://apps.apple.com/gb/developer/timing-software-gmbh/id333261118) | Purchase · $29.99 | Undisclosed |  | |
+| [Real Scientific Calculator (HiEdu)](https://play.google.com/store/apps/dev?id=8305913367930580475) | Free | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=com.buta.caculator): 4.6/5 |
+| [RealCalc](https://play.google.com/store/apps/details?id=uk.co.nickfines.RealCalc) | Free | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=uk.co.nickfines.RealCalc): 4.6/5 |
+| [RealCalc Plus](https://play.google.com/store/apps/details?id=uk.co.nickfines.RealCalcPlus) | Purchase · $3.99 | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=uk.co.nickfines.RealCalcPlus): 4.9/5 |
+| [Scientific Calculator Plus](https://play.google.com/store/apps/details?id=com.shaytasticsoftware.calctastic) | Purchase · $3.99 | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=com.shaytasticsoftware.calctastic): 4.8/5 |
+| [Scientific Calculator Plus 991](https://ncalc-app.web.app/) | Subscription · $3.99/year | Undisclosed | Duy Tran | |
+| [Scientific calculator plus 991 (SAMATICA)](https://samatica.com/) | Free | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=advanced.scientific.calculator.calc991.plus): 4.8/5 |
+| [SFX Scientific Calculator](https://apps.apple.com/us/app/sfx-scientific-calculator/id1548427958) | Free | Undisclosed |  | |
+| [Stellar Scientific Calculator](https://play.google.com/store/apps/developer?id=Daan) | Free | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=com.locus.scientificcalculator): 4.4/5 |
+| [Tydlig](https://tydligapp.com/) | Purchase · $1.99 | Undisclosed |  | [App Store](https://apps.apple.com/us/app/tydlig/id721606556): 4.8/5 |
 
 ### 1.1. Features
 
-| Product<br> | 3D graphs<br> | Advanced math problem coverage<br> | Basic arithmetic<br> | Camera recognition and solving<br> | Currency conversion<br> | Dedicated graphing calculator<br> | Direct handwriting input<br> | Calculation history<br> | Image or file import<br> | Matrices and vectors<br> | Offline basic/scientific calculation<br> | Programmer calculations<br> | RPN input<br> | Scientific functions<br> | Statistics<br> | Step-by-step explanations<br> | Unit conversion<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| CalcTastic | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| Calculator Air: AI Math Solver | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ |
-| Desmos Graphing Calculator | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
-| GeoGebra Calculator Suite | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
-| HiPER Scientific Calculator | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Maple Calculator | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ |
-| Mathlab Graphing Calculator | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
-| PCalc | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
-| RealCalc | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
-| NCalc (Scientific Calculator Plus 991 / Calc84) | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ |
+A feature not confirmed after research is considered absent for this comparison.
 
-✅ means documented support within the evidenced offer/platform; ❌ means support is not credited. SQL distinguishes verified absence, unconfirmed support and unresearched capability. These are documentation checks, not independent tests of correctness. Family membership does not establish feature parity.
+| Products | 3D graphs | Advanced math problem coverage | Basic arithmetic | Calculation history | Camera recognition and solving | Currency conversion | Dedicated graphing calculator | Matrices and vectors | Offline basic/scientific calculation | Programmer calculations | RPN input | Scientific functions | Statistics | Step-by-step explanations | Unit conversion |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [All in One Calculator - Math](https://allinonecalculator.com/) | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ |
+| [CalcTastic](https://play.google.com/store/apps/details?id=com.shaytasticsoftware.calctasticfree) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| [Calculator (TricolorCat)](https://play.google.com/store/apps/dev?id=7862706639021254039) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| [Calculator Air](https://airapps.co/calculator) | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| [Calvance: Calculator on Canvas](https://www.calvanceapp.com/) | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
+| [Calzy](https://calzy.app/) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| [Desmos Graphing Calculator](https://help.desmos.com/hc/en-us/articles/202529279-Desmos-Graphing-Calculator-User-Guide) | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
+| [Desmos Scientific Calculator](https://apps.apple.com/us/app/desmos-scientific-calculator/id1235292051) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
+| [GeoGebra Calculator Suite](https://www.geogebra.org/download) | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
+| [Graphing Calculator + Math PRO](https://play.google.com/store/apps/details?id=us.mathlab.android.calc.edu) | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
+| [GraphMath](https://www.graphmath.com/) | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| [HiPER Calc Pro](https://play.google.com/store/apps/details?id=cz.hipercalc.pro) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| [HiPER Scientific Calculator](https://hiperlabs.eu/hsc/features.html) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| [Maple Calculator](https://www.maplesoft.com/products/MapleCalculator/) | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ |
+| [Mathlab Graphing Calculator](https://www.mathlab.us/) | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
+| [MathPapa Algebra Calculator](https://www.mathpapa.com/mobile-app/) | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ |
+| [OpenCalc](https://play.google.com/store/apps/details?id=com.darkempire78.opencalculator) | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| [Panecal Scientific Calculator](https://apps.apple.com/us/app/panecal-scientific-calculator/id668500803) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| [PCalc](https://www.pcalc.com/ios/) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| [PCalc Lite](https://apps.apple.com/us/app/pcalc-lite/id300311831) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| [PocketCAS](https://apps.apple.com/gb/developer/timing-software-gmbh/id333261118) | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| [Real Scientific Calculator (HiEdu)](https://play.google.com/store/apps/dev?id=8305913367930580475) | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| [RealCalc](https://play.google.com/store/apps/details?id=uk.co.nickfines.RealCalc) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| [RealCalc Plus](https://play.google.com/store/apps/details?id=uk.co.nickfines.RealCalcPlus) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| [Scientific Calculator Plus](https://play.google.com/store/apps/details?id=com.shaytasticsoftware.calctastic) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| [Scientific Calculator Plus 991](https://ncalc-app.web.app/) | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ |
+| [Scientific calculator plus 991 (SAMATICA)](https://samatica.com/) | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
+| [SFX Scientific Calculator](https://apps.apple.com/us/app/sfx-scientific-calculator/id1548427958) | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ |
+| [Stellar Scientific Calculator](https://play.google.com/store/apps/developer?id=Daan) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
+| [Tydlig](https://tydligapp.com/) | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Niche | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [ClassCalc](https://classcalc.com/) | Classroom and exam-safe calculators | $1/student/month | iOS: &lt;$5,000 estimated store revenue<br>Android: &lt;$5,000 estimated store revenue | Daniel Haiem; Todd Mackey | App Store: 4.9/5<br>Google Play: 4.4/5 |
-| [Taculator 84](https://taculator.com/) | TI-84-style graphing calculator | $1.25/month | iOS · Taculator84: &lt;$5,000 estimated store revenue<br>Android · Taculator84: &lt;$5,000 estimated store revenue<br>iOS · GraphNCalc84: &lt;$5,000 estimated store revenue<br>iOS · Calculate84 Plus: &lt;$5,000 estimated store revenue | Marco Wenisch | App Store: 4.5/5<br>Google Play: 3.8/5 |
+| [Calculate84](https://calculate84.com/) | TI-84-style graphing | Subscription · $6.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/calculate84/id1459712793): 4.8/5 |
+| [ClassCalc](https://classcalc.com/features/) | Classroom and exam-safe calculators | Subscription · $12/year | Undisclosed | Daniel Haiem; Todd Mackey | |
+| [GeoGebra Graphing Calculator](https://help.geogebra.org/hc/en-us/articles/8379920754717-Graphing-Calculator) | Graph plotting | Free | Undisclosed | Markus Hohenwarter | [Capterra](https://www.capterra.com/p/230508/GeoGebra/reviews/): 4.8/5<br>[G2](https://www.g2.com/products/geogebra/reviews): 4.5/5<br>[Play Store](https://play.google.com/store/apps/details?id=org.geogebra.android): 4.3/5<br>[Trustpilot](https://www.trustpilot.com/review/www.geogebra.org): 1.5/5 |
+| [Grapher - Equation Plotter](https://grapher.andro.io/) | Equation plotting | Free | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=be.grapher): 4.1/5 |
+| [Graphing Calculator - Algeo](https://algeocalc.com/) | Graph plotting | Free | Undisclosed |  | |
+| [Graphing Calculator 84: Calc84](https://apps.apple.com/us/app/ncalc-graphing-calculator-84/id1509489130) | TI-84-style graphing | Subscription · $2.99/year | Undisclosed | Duy Tran | [App Store](https://apps.apple.com/us/app/ncalc-graphing-calculator-84/id1509489130): 4.6/5 |
+| [Graphing Calculator Plus](https://incptmobis.com/) | TI-84-style graphing | Purchase · $3.99 | Undisclosed |  | [Play Store](https://play.google.com/store/apps/details?id=com.incptmobis.calculatorplus): 4.2/5 |
+| [Graphing Calculator X84](https://incptmobis.com/) | TI-84-style graphing | Free | Undisclosed |  | |
+| [GraphNCalc84](https://apps.apple.com/us/app/graphncalc84-for-ti-84-plus/id1434568484) | TI-84-style graphing | Purchase · $9.99 | Undisclosed | Marco Wenisch | [Play Store](https://play.google.com/store/apps/details?id=com.taculator.graphncalc84): 3.8/5 |
+| [Matrix Solver Step by Step](https://apps.apple.com/us/app/matrix-solver-step-by-step/id1623894950) | Linear algebra and matrix steps | Free | Undisclosed |  | |
+| [NumWorks Graphing Calculator](https://www.numworks.com/) | Hardware calculator companion | Free | Undisclosed | Romain Goyet | [Play Store](https://play.google.com/store/apps/details?id=com.numworks.calculator): 4.3/5<br>[Trustpilot](https://www.trustpilot.com/review/www.numworks.com): 2.4/5 |
+| [Symbolab Graphing Calculator](https://apps.apple.com/us/app/symbolab-graphing-calculator/id1435182798) | Graph plotting | Free | Undisclosed | Adam Arnon; Lev Alyshayev; Michal Avny | [Trustpilot](https://www.trustpilot.com/review/es.symbolab.com): 3.1/5 |
+| [Taculator 84](https://taculator.com/) | TI-84-style graphing calculator | Subscription · $14.99/year | Undisclosed | Marco Wenisch | [Play Store](https://play.google.com/store/apps/details?id=com.taculator.android): 4/5 |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [Cymath](https://www.cymath.com/) | $5/month | Android: &lt;$5,000 estimated store revenue | Jeff Lee | Google Play: 4.3/5 |
-| [MalMath: Step by step solver](https://www.malmath.com/) | $2.08/month | iOS: &lt;$5,000 estimated store revenue<br>Android: &lt;$5,000 estimated store revenue | Alban Robelli; Erjon Pacarizi | App Store: 1/5<br>Google Play: 3.5/5 |
-| [Mathos AI](https://www.mathos.ai/) | $3.75/month | iOS · Mathtube current linked iOS: &lt;$5,000 estimated store revenue<br>Android · Mathos Android: &lt;$5,000 estimated store revenue | Tianwei Yue; Yanjia Guo (YJ Guo) | App Store (Mathtube): 4.9/5<br>Google Play: 4.6/5 |
-| [Mathway](https://www.mathway.com/) | $3.33/month | iOS: $90,000 estimated store revenue<br>Android: $10,000 estimated store revenue | Frank Balcavage; Jake Kuehner | App Store: 4.9/5<br>Google Play: 4.1/5 |
-| [Photomath](https://www.photomath.com/) | $5.83/month | iOS: $300,000 estimated store revenue<br>Android: $30,000 estimated store revenue | Damir Sabol; Saša Škevin | App Store: 4.8/5<br>Google Play: 4.3/5 |
-| [Symbolab - AI Math Solver](https://www.symbolab.com/) | $2.92/month | iOS: $10,000 estimated store revenue<br>Android: $5,000 estimated store revenue | Michal Avny; Adam Arnon; Lev Alyshayev | App Store: 4.6/5<br>Google Play: 4.3/5 |
-
-## 4. Notes and limitations
-
-- **Coverage:** 18 retained products; 28 common feature dimensions across 504 retained-product pairs, 27 supported by at least one retained product and 17 displayed after the three-generalist threshold. 58 candidates remain pending. This is a documented research pass, not an exhaustive market census.
-- **Revenue:** figures shown are separate Sensor Tower Worldwide · Last Month store estimates, not MRR, profit, subscription-only receipts or total company revenue. The calendar month is not established. Strict upper bounds remain bounds; stores and variants are not summed or ranked as comparable MRR. Historical inactive profiles stay in SQL, outside current tables. NCalc 991’s profile is rate-limited (429); Calc84’s profile was not requested during that restriction. RealCalc’s free-app capture is incomplete, so only its separately verified Plus estimate is displayed. Desmos Android’s surviving observation lacks the complete scope/value capture and is not credited. Missing profiles remain explicitly blocked or unattempted.
-- **Company revenue:** Air Apps publisher figures, Mathos’s undated founder ARR claim, Photomath’s regional legal-entity total income and Mathway’s historical 2019 net revenue retain their original scopes and dates in SQL. None is allocated to mobile apps or used as current comparable app MRR.
-- **Prices:** monthly figures are subscription equivalents, with annual prepayment and other commitments retained in SQL. One-time purchases are shown as —. Calculator Air has conflicting monthly offers; Symbolab and Taculator have duplicate SKUs with unverified eligibility. Cymath’s $5 Plus offer is verified on its shared website, while current Android checkout entitlement remains unverified. ClassCalc is per student with no verified minimum quantity. Lowest listed offer does not guarantee universal eligibility.
-- **Identities and ratings:** Mathos links the current iOS Mathtube app, whose seller differs from MetaDigits; no corporate relationship or rename is inferred. Cymath iOS is globally inactive. Ratings reflect particular storefronts, device samples and dates; rounded counts and variant ratings are not combined. Founder roles, historical titles, third-party attribution and blocked proofs remain explicit. Only verified X profiles are linked.
-- **Feature limits:** native apps are distinguished from websites, companion apps and product-family variants. Graphing means dedicated free-form interactive plotting, not merely solution diagrams. Premium, platform, network and dated entitlement restrictions remain attached to each pair. In particular, Maple’s step-limit statement is historical and Mathway’s history evidence is Android-specific.
-- **Source limits and provenance:** 62 page contexts have no usable source content. Native-first checks, unavailable Worker fallback, access refusals and actual retries are retained without invented executions. SAMATICA’s refused browser navigation and uncertain qualification remain open. Compatible older Calculator Air evidence points to its exact Git revision; incompatible legacy data is absent from the canonical SQL. The final reconstruction was checked against the unchanged canonical schema, foreign keys and recorded obligations; publication does not resolve inaccessible information.
+| [Cymath](https://www.cymath.com/about) | Subscription · $4.99/month | Undisclosed | Jeff Lee | |
+| [MalMath](https://www.malmath.com/) | Subscription · $24.99/year | Undisclosed | Alban Robelli; Erjon Pacarizi | [Play Store](https://play.google.com/store/apps/details?id=com.malmath.apps.mm): 3.5/5 |
+| [MathGPT - AI Math Solver](https://math-gpt.org/) | Subscription · $48.99/year | Undisclosed | Nour Gajial; Yanni Kouloumbis | [App Store](https://apps.apple.com/us/app/mathgpt-ai-math-solver/id6736904451): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.mathgptllc.mathgpt): 4.8/5<br>[Trustpilot](https://www.trustpilot.com/review/math-gpt.org): 3.4/5 |
+| [Mathos AI](https://www.mathos.ai/app) | Subscription · $2.99/week | Undisclosed | Qi Lyu; Tianwei Yue; Yanjia Guo (YJ Guo) | [Trustpilot](https://www.trustpilot.com/review/www.mathgptpro.com): 3.2/5 |
+| [Mathway](https://www.mathway.com/) | Subscription · $39.99/year | Undisclosed | Frank Balcavage; Jake Kuehner | [Play Store](https://play.google.com/store/apps/details?id=com.bagatrix.mathway.android): 4.1/5<br>[Trustpilot](https://www.trustpilot.com/review/mathway.com): 1.7/5 |
+| [Photomath](https://photomath.com/) | Subscription · $9.99/month | Undisclosed | Damir Sabol; Saša Škevin | [Play Store](https://play.google.com/store/apps/details?id=com.microblink.photomath): 4.6/5 |
+| [Symbolab](https://www.symbolab.com/) | Subscription · $34.99/year | Undisclosed | Adam Arnon; Lev Alyshayev; Michal Avny | [Play Store](https://play.google.com/store/apps/details?id=com.devsense.symbolab): 4.3/5<br>[Trustpilot](https://www.trustpilot.com/review/es.symbolab.com): 3.1/5 |
