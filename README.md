@@ -53,7 +53,7 @@ Public register of business audit reports selected for publication.
 - [Mobile and Simple Web Image Editing Competitor Audit](audit/image-video-creation-visuelle/audit-image-editing-competitors.md) (revised 22 December 2026)
 - [Mobile and Web Photo Enhancement Research Audit](audit/image-video-creation-visuelle/audit-professional-photo-enhancement-competitors.md) (revised 22 December 2026)
 - [Professional Customer Preview Visualization Across Sectors Research Audit](audit/image-video-creation-visuelle/audit-professional-visualization-competitors.md) (revised 22 December 2026)
-- [YouTube Thumbnail Creation Competitor Audit](audit/image-video-creation-visuelle/audit-youtube-thumbnail-competitors.md)
+- [YouTube Thumbnail Creation Research Audit](audit/image-video-creation-visuelle/audit-youtube-thumbnail-competitors.md) (revised 23 December 2026)
 
 ### Marketing, Prospecting, and B2B Services
 
