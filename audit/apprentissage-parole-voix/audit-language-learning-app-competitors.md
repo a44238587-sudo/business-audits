@@ -1,116 +1,94 @@
 # Foreign Language Learning Apps Research Audit
 
+Last modified: 23 December 2026.
 
-Last modified: 3 November 2026.
-
-This revision records 118 candidates: **50 retained**, 53 pending bounded qualification and 15 exclusions or prioritization decisions. The 50-offer ceiling is not a completeness target: new leads remain in SQL, not an untracked second list. Retention is not certification that every research obligation is complete.
-
-The comparison covers structured self-study, focused input/vocabulary tools, human instruction and AI conversation. Language depth, platform parity and paid entitlements vary; catalog size or store ratings do not establish learning outcomes.
+Research audit. The 50 retained specialist offers were selected from 132 candidate records. 82 were excluded and 0 were identified as duplicates. 20 principal capabilities were researched; 20 meet the generalist display threshold. These counts describe the audited selection, not the size of the market.
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [Duolingo](https://www.duolingo.com/) | $7.00/month | $86.0M/month average subscription revenue (Q2 2026) | Luis von Ahn<br>Severin Hacker | App Store: 4.7/5<br>Google Play: 4.7/5 |
-| [Babbel](https://www.babbel.com/) | $7.50/month | $25.8M/month average sales (FY2024; Babbel GmbH) | Thomas Holl<br>Markus Witte<br>Lorenz Heine<br>Toine Diepstraten | App Store: 4.7/5<br>Google Play: 4.2/5 |
-| [Promova](https://promova.com/) | $7.00/month | $3.33M/month average company sales (2024; founder interview) | Andrew Skrypnyk<br>Misha Galian<br>Valeriia Vakulska | App Store: 4.6/5<br>Google Play: 4.3/5 |
-| [Mondly](https://www.mondly.com/) | $6.24/month | $2.13M/month average sales (FY2025; ATI Studios) | Alexandru (Alex) Iliescu<br>Tudor Iliescu | App Store: 4.7/5<br>Google Play: 4.5/5 |
-| [EWA](https://appewa.com/) | $4.17/month | $190K estimated net app-store revenue (Aug 2026; Android; indexed-only) | Max Korneev<br>Stepan Nikitin<br>Anton Aleshkevich<br>Stas Morozov | App Store: 4.7/5<br>Google Play: 4.7/5 |
-| [Speakly](https://speakly.me/) | $2.50/month | $120K/month average sales (FY2025; Speakly OÜ) | Ott Ojamets<br>Ingel Keskpaik | App Store: 4.4/5<br>Google Play: 4.4/5 |
-| [Innovative Language](https://www.innovativelanguage.com/) | $4.00/month | <$83.3K/month average estimated sales (2025; US entity) | Peter Galante<br>Eran Dekel<br>Aki Yoshikawa | App Store: 4.7/5<br>Google Play: 4.4/5 |
-| [QLango](https://qlango.com/) | $1.67/month | $8.35K/month average total revenue (FY2025; QLANGO d.o.o.) | Marko Požarnik | App Store: 4.7/5<br>Google Play: 4.2/5 |
-| [Bunpo](https://bunpo.app/) | $2.50/month | Undisclosed | Yuki Yamamoto | App Store: 4.9/5<br>Google Play: 4.7/5 |
-| [Busuu](https://www.busuu.com/) | $5.83/month | Undisclosed | Bernhard Niesner<br>Adrian Hilti | App Store: 4.7/5<br>Google Play: 4.7/5 |
-| [Ling](https://ling-app.com/) | $4.08/month | Undisclosed | Simon Bacher<br>Kanyarat (Khwan) Nuchangpuek | App Store: 4.6/5<br>Google Play: 4.6/5 |
-| [LingoDeer](https://www.lingodeer.com/) | $8.00/month | Undisclosed | Wang Zhulong | App Store: 4.7/5<br>Google Play: 4.4/5 |
-| [LinguaLift](https://www.lingualift.com/) | Undisclosed | Undisclosed | Philip Seifi<br>Ollie Capehorn | App Store: 2.3/5<br>Google Play: 2.9/5 |
-| [Mango Languages](https://www.mangolanguages.com/) | $10.00/month | Undisclosed | Jason Teshuba<br>Mike Teshuba<br>Ryan Whalen<br>Mike Goulas | App Store: 4.8/5<br>Google Play: 4.8/5 |
-| [Memrise](https://www.memrise.com/) | $5.17/month | Undisclosed | Ed Cooke<br>Ben Whately<br>Greg Detre | App Store: 4.8/5<br>Google Play: 4.4/5 |
-| [MosaLingua](https://www.mosalingua.com/en/) | $4.13/month | Undisclosed | Samuel Michelot<br>Luca Sadurny | App Store: 4.6/5<br>Google Play: 3.9/5 |
-| [Rosetta Stone](https://www.rosettastone.com/) | $13.25/month | Undisclosed | Allen Stoltzfus<br>John Fairfield<br>Eugene Stoltzfus | App Store: 4.6/5<br>Google Play: 4.7/5 |
-| [Seedlang](https://www.seedlang.com/) | $5.00/month | Undisclosed | Jeremy Smith | App Store: 4.9/5<br>Google Play: 4.8/5 |
+| [Babbel](https://apps.apple.com/us/app/babbel-language-learning/id829587759) | Subscription · $89.99/year | ≈$25.76m MRR | Lorenz Heine; Markus Witte; Thomas Holl; Toine Diepstraten | [App Store](https://apps.apple.com/us/app/babbel-language-learning/id829587759): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.babbel.mobile.android.en&hl=en_US&gl=US): 4.6/5 |
+| [Busuu](https://www.busuu.com/) | Subscription · $70/year | ≈$3.53m MRR | Adrian Hilti; Bernhard Niesner | [G2](https://www.g2.com/products/busuu/reviews): 4.5/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.busuu.android.enc&hl=en_US&gl=US): 4.7/5<br>[Trustpilot](https://www.trustpilot.com/review/www.busuu.com): 4.2/5 |
+| [Mango Languages](https://mangolanguages.com/) | Subscription · $119.99/year | ≈$2.08m MRR | Jason Teshuba; Mike Goulas; Mike Teshuba; Ryan Whalen | [G2](https://www.g2.com/products/mango-languages/reviews): 4.1/5<br>[Play Store](https://play.google.com/store/apps/details?gl=US&hl=en&id=com.mango.android): 4.8/5 |
+| [Memrise](https://www.memrise.com/) | Subscription · $61.99/year | ≈$700,000 MRR | Ben Whately; Ed Cooke; [Greg Detre](https://twitter.com/gregdetre/) | [Play Store](https://play.google.com/store/apps/details?id=com.memrise.android.memrisecompanion&hl=en_US&gl=US): 4.4/5 |
+| [EWA](https://appewa.com/?lang=en) | Subscription · $49.99/year | ≈$550,000 MRR | Anton Aleshkevich; Max Korneev; Stas Morozov; Stepan Nikitin | [Play Store](https://play.google.com/store/apps/details?id=com.ewa.ewaapp&hl=en_US&gl=US): 4.7/5 |
+| [Ling](https://ling-app.com/) | Subscription · $48.99/year | ≈$440,000 MRR | Kanyarat (Khwan) Nuchangpuek; Simon Bacher | [Play Store](https://play.google.com/store/apps/details?id=com.simyasolutions.ling.universal&hl=en_US&gl=US): 4.7/5 |
+| [Mondly](https://www.mondly.com) | Subscription · $74.9/year | ≈$310,000 MRR | Alexandru (Alex) Iliescu; Tudor Iliescu | [Play Store](https://play.google.com/store/apps/details?hl=en_US&id=com.atistudios.mondly.languages): 4.5/5 |
+| [LingoDeer](https://www.lingodeer.com/) | Subscription · $95.99/year | ≈$130,000 MRR | Wang Zhulong | [Play Store](https://play.google.com/store/apps/details?gl=US&hl=en&id=com.lingodeer): 4.4/5 |
+| [Speakly](https://speakly.me/) | Subscription · $47.99/year | ≈$120,065 MRR | Ingel Keskpaik; Ott Ojamets | [Play Store](https://play.google.com/store/apps/details?id=com.owlab.speakly&hl=en_US&gl=US): 4.4/5 |
+| [Bunpo](https://www.bunpo.app/) | Subscription · $79.99/year | ≈$55,000 MRR | Yuki Yamamoto | [App Store](https://apps.apple.com/us/app/bunpo-language-learning/id1279720052): 4.9/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.bunpoapp&hl=en_US&gl=US): 4.7/5 |
+| [Seedlang](https://apps.apple.com/us/app/learn-german-with-seedlang/id1521550965) | Subscription · $59.98/year | ≈$10,000 MRR | Jeremy Smith | [Play Store](https://play.google.com/store/apps/details?id=com.seedlang.mobile.android.all&hl=en_US&gl=US): 4.8/5 |
+| [QLango](https://www.qlango.com/) | Subscription · $19.99/year | ≈$8,348 MRR | Marko Požarnik | [Play Store](https://play.google.com/store/apps/details?id=co.uk.exocron.android.qlango&hl=en_US&gl=US): 4.2/5 |
+| [Duolingo](https://apps.apple.com/us/app/duolingo-learn-languages/id570060128) | Subscription · $83.99/year | Undisclosed | [Luis von Ahn](https://x.com/luisvonahn); [Severin Hacker](https://x.com/severinhacker) | [App Store](https://apps.apple.com/us/app/duolingo-learn-languages/id570060128): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.duolingo&hl=en_US&gl=US): 4.8/5 |
+| [Gymglish](https://www.gymglish.com/en/about) | Subscription · $16.8/month | Undisclosed | Antoine Brenner; Benjamin Levy | [Play Store](https://play.google.com/store/apps/details?id=com.gymglish.ggmobile): 4.6/5<br>[Trustpilot](https://www.trustpilot.com/review/gymglish.com): 4.3/5 |
+| [Innovative Language](https://www.innovativelanguage.com/) | Subscription · $2.2/month | Undisclosed | Aki Yoshikawa; Eran Dekel; Peter Galante | [Play Store](https://play.google.com/store/apps/details?id=com.innovativelanguage.innovativelanguage101&hl=en_US&gl=US): 4.4/5<br>[Trustpilot](https://www.trustpilot.com/review/innovativelanguage.com): 2.6/5 |
+| [Promova](https://promova.com/) | Subscription · $83.99/year | Undisclosed | Andrew Skrypnyk; Misha Galian; Valeriia Vakulska | [Play Store](https://play.google.com/store/apps/details?id=com.appsci.tenwords&hl=en_US&gl=US): 4.3/5 |
+| [Rosetta Stone](https://www.rosettastone.com/) | Subscription · $159/year | Undisclosed | Allen Stoltzfus; Eugene Stoltzfus; John Fairfield | [G2](https://www.g2.com/products/rosetta-stone/reviews): 4.2/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.rosettastone.sapphire&hl=en_US&gl=US): 4.4/5<br>[Trustpilot](https://www.trustpilot.com/review/rosettastone.com): 2/5 |
 
 ### 1.1. Features
 
-✅ credits evidenced support; ❌ means support is not credited, not necessarily absent. SQL distinguishes absence, uncertainty and historical evidence. Twenty principal criteria are retained; 16 meet the threshold of three supporting generalists. Fifty sourced product syntheses preserve important capabilities and limits beyond this matrix.
+A feature not confirmed after research is considered absent for this comparison.
 
-| Product<br> | AI conversation<br> | Authentic video<br> | Gamification<br> | Grammar guidance<br> | Listening practice<br> | Offline study<br> | Peer feedback<br> | Progress tracking<br> | Pronunciation feedback<br> | Reading practice<br> | Spaced repetition<br> | Speaking practice<br> | Structured course<br> | Vocabulary practice<br> | Web learning<br> | Writing practice<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Duolingo | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Babbel | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ |
-| Promova | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| Mondly | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| EWA | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
-| Speakly | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| Innovative Language | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ |
-| QLango | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Bunpo | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Busuu | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| Ling | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| LingoDeer | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| LinguaLift | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| Mango Languages | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| Memrise | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| MosaLingua | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ |
-| Rosetta Stone | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Seedlang | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Products | AI conversation | AI materials | Authentic video | Content import | Gamification | Grammar guidance | Human tutoring | Listening practice | Live group classes | Offline study | Peer feedback | Progress tracking | Pronunciation feedback | Reading practice | Spaced repetition | Speaking practice | Structured course | Vocabulary practice | Web learning | Writing practice |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [Babbel](https://apps.apple.com/us/app/babbel-language-learning/id829587759) | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Busuu](https://www.busuu.com/) | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Mango Languages](https://mangolanguages.com/) | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Memrise](https://www.memrise.com/) | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| [EWA](https://appewa.com/?lang=en) | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Ling](https://ling-app.com/) | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Mondly](https://www.mondly.com) | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [LingoDeer](https://www.lingodeer.com/) | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Speakly](https://speakly.me/) | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Bunpo](https://www.bunpo.app/) | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Seedlang](https://apps.apple.com/us/app/learn-german-with-seedlang/id1521550965) | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [QLango](https://www.qlango.com/) | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Duolingo](https://apps.apple.com/us/app/duolingo-learn-languages/id570060128) | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Gymglish](https://www.gymglish.com/en/about) | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Innovative Language](https://www.innovativelanguage.com/) | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Promova](https://promova.com/) | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [Rosetta Stone](https://www.rosettastone.com/) | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Niche | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Lingoda](https://www.lingoda.com/) | Live teacher-led courses | Undisclosed | $5.65M/month average company sales (2024; registry-derived secondary) | Felix Wunderlich<br>Fabian Wunderlich | App Store: 4.8/5<br>Google Play: 3.8/5 |
-| [Drops](https://www.languagedrops.com/) | Visual vocabulary games | $3.33/month | $706.3K/month average sales (FY2024; PlanB Labs) | Daniel Farkas<br>Mark Szulyovszky | App Store: 4.7/5<br>Google Play: 4.3/5 |
-| [Lingvist](https://lingvist.com/) | Adaptive vocabulary | $4.67/month | $162.6K/month average sales (FY2025; Estonian entity) | Mait Müntel<br>Ott Jalakas<br>Tanel Hiir | App Store: 4.6/5<br>Google Play: 4.6/5 |
-| [Speechling](https://speechling.com/) | Human pronunciation coaching | Undisclosed | $13.75K/month average nonprofit revenue (FY ended May 2026) | Hongyu Chen | App Store: 4.8/5<br>Google Play: 4.4/5 |
-| [Beelinguapp](https://beelinguapp.com/) | Bilingual reading/audio | $1.54/month | Undisclosed | Eva Drago | App Store: 4.4/5<br>Google Play: 4.1/5 |
-| [Bright](https://brightmobileapps.com/) | Vocabulary-first practice | $3.33/month | Undisclosed | Dmitrii Basalkin | App Store: 4.7/5<br>Google Play: 4.4/5 |
-| [Cake](https://cake.day/) | English/Korean entertainment clips | $13.99/month | Undisclosed | Not verified | App Store: 4.9/5<br>Google Play: 4.7/5 |
-| [Chineasy](https://www.chineasy.com/) | Visual Chinese literacy | Undisclosed | Undisclosed | ShaoLan Hsueh | App Store: 4.8/5<br>Google Play: 4.2/5 |
-| [Clozemaster](https://www.clozemaster.com/) | Contextual vocabulary | $5.83/month | Undisclosed | Not verified | App Store: 4.8/5<br>Google Play: 4.7/5 |
-| [Dreaming](https://www.dreaming.com/) | Comprehensible-input video | $7.99/month | Undisclosed | Laurence Wong<br>Pablo Roman Humanes | App Store: 4.8/5<br>Google Play: 4.4/5 |
-| [Falou](https://falou.app/) | Speaking-first practice | Undisclosed | Undisclosed | Gabriel Higuchi<br>Vitor Marques<br>Matheus Medina<br>Gabriel Santos | App Store: 4.8/5<br>Google Play: 4.7/5 |
-| [FluentU](https://www.fluentu.com/) | Authentic-video immersion | $12.00/month | Undisclosed | Alan Park | App Store: 4.3/5<br>Google Play: 3.7/5 |
-| [Glossika](https://ai.glossika.com/) | Sentence-based fluency | $10.83/month | Undisclosed | Michael (Mike) Campbell | App Store: 1.5/5<br>Google Play: No rating |
-| [HelloChinese](https://www.hellochinese.cc/) | Mandarin course | $5.83/month | Undisclosed | Li Chong (李崇)<br>Vera (Xiaoli) Zhang | App Store: 4.9/5<br>Google Play: 4.8/5 |
-| [HelloTalk](https://www.hellotalk.com/) | Native-speaker exchange | $6.67/month | Undisclosed | Zackery Ngai | App Store: 4.6/5<br>Google Play: 3.4/5 |
-| [HiNative](https://hinative.com/) | Native-speaker Q&A | $2.92/month | Undisclosed | Yangyang Xi | App Store: 4.7/5<br>Google Play: 3.8/5 |
-| [Language Transfer](https://www.languagetransfer.org/) | Free audio reasoning courses | — | Undisclosed | Not verified | App Store: 4.9/5<br>Google Play: 4.9/5 |
-| [LingQ](https://www.lingq.com/) | Reading and listening | $8.99/month | Undisclosed | Steve Kaufmann<br>Mark Kaufmann | App Store: 4.7/5<br>Google Play: 4.4/5 |
-| [Preply](https://preply.com/) | Human tutor marketplace | Undisclosed | Undisclosed | Kirill Bigai<br>Dmytro Voloshyn<br>Serge Lukyanov | App Store: 4.8/5<br>Google Play: 4.7/5 |
-| [Renshuu](https://www.renshuu.org/) | Japanese study | $4.17/month | Undisclosed | Michael Hominick | App Store: 4.9/5<br>Google Play: 4.9/5 |
-| [Tandem](https://tandem.net/) | Peer language exchange | $3.33/month | Undisclosed | Arnd Aschentrup<br>Tobias Dickmeis<br>Matthias Kleimann | App Store: 4.6/5<br>Google Play: 4.1/5 |
-| [Unedo](https://unedo.com/) | Intermediate Spanish games and cultural stories | $6.25/month | Undisclosed | Olivier Peyre<br>Sonia Salvador | App Store: 4.8/5 |
+| [HelloTalk](https://www.hellotalk.com/) | Native-speaker exchange | Subscription · $79.99/year | ≈$2m MRR | Zackery Ngai | [Play Store](https://play.google.com/store/apps/details?id=com.hellotalk&hl=en_US&gl=US): 3.3/5 |
+| [HelloChinese](https://www.hellochinese.cc/) | Mandarin course | Subscription · $69.99/year | ≈$380,000 MRR | Li Chong (李崇); Vera (Xiaoli) Zhang | [Play Store](https://play.google.com/store/apps/details?gl=US&hl=en_US&id=com.hellochinese): 4.8/5 |
+| [Tandem](https://tandem.net/) | Peer language exchange | Subscription · $39.99/year | ≈$280,000 MRR | Arnd Aschentrup; Matthias Kleimann; Tobias Dickmeis | [Play Store](https://play.google.com/store/apps/details?gl=US&hl=en&id=net.tandem): 4.1/5 |
+| [SuperChinese](https://www.superchinese.com/) | Mandarin course with HSK progression | Subscription · $69.99/year | ≈$240,000 MRR | Allen (Tang Xi, 唐希); Wendy | [Play Store](https://play.google.com/store/apps/details?id=com.superchinese): 4.9/5 |
+| [Teuida](https://www.teuida.net/) | Simulated real-world speaking practice | Subscription · $59.99/year | ≈$176,763 MRR | Ji Woong Jang (장지웅) | [Play Store](https://play.google.com/store/apps/details?id=net.teuida.teuida): 4.7/5 |
+| [Drops](https://languagedrops.com/) | Visual vocabulary games | Subscription · $39.99/year | ≈$120,000 MRR | [Daniel Farkas](https://x.com/farkasdan); Mark Szulyovszky | [Play Store](https://play.google.com/store/apps/details?hl=en_US&id=com.languagedrops.drops.international): 4.3/5 |
+| [DuoCards](https://duocards.com/) | Multilingual vocabulary and flashcard media | Subscription · $64.9/year | ≈$110,000 MRR | Petr Herálecký; Radim Poloch | [Play Store](https://play.google.com/store/apps/details?id=com.duocards.app): 4.6/5 |
+| [Cake](https://www.cakecorp.com/en/index.html) | English/Korean entertainment clips | Subscription · $74.99/year | ≈$65,000 MRR |  | [Play Store](https://play.google.com/store/apps/details?id=me.mycake&hl=en_US&gl=US): 4.7/5 |
+| [Bright](https://brightmobileapps.com/) | Vocabulary-first practice | Subscription · $79.99/year | ≈$55,000 MRR | Dmitrii Basalkin | [Play Store](https://play.google.com/store/apps/details?id=com.engbright&hl=en_US&gl=US): 4.8/5 |
+| [Beelinguapp](https://beelinguapp.com/) | Bilingual reading/audio | Subscription · $19.99/year | ≈$35,000 MRR | Eva Drago | [Play Store](https://play.google.com/store/apps/details?id=com.david.android.languageswitch&hl=en_US&gl=US): 4.1/5 |
+| [Lingvist](https://lingvist.com/) | Adaptive vocabulary | Subscription · $55.99/year | ≈$20,000 MRR | Mait Müntel; Ott Jalakas; Tanel Hiir | [Play Store](https://play.google.com/store/apps/details?gl=US&hl=en&id=io.lingvist.android): 4.6/5 |
+| [HeyJapan](https://heyjapan.net/) | Japanese self-study course | Subscription · $43.99/year | ≈$10,000 MRR | Nguyễn Văn Trình | [Play Store](https://play.google.com/store/apps/details?id=com.eup.heyjapan): 4.7/5 |
+| [Renshuu](https://www.renshuu.org/) | Japanese study | Subscription · $3.99/month | ≈$10,000 MRR | Michael Hominick | [Play Store](https://play.google.com/store/apps/details?id=com.renshuu.renshuu_org&hl=en_US&gl=US): 4.9/5 |
+| [ChineseSkill](https://www.chineseskill.com/) | Mandarin course and character study | Subscription · $59.99/year | Undisclosed | Ethan Wang (王主龙); Jie Zhang (张洁) | [Play Store](https://play.google.com/store/apps/details?id=com.chineseskill): 4.7/5 |
+| [Clozemaster](https://www.clozemaster.com/) | Contextual vocabulary | Subscription · $69.99/year | Undisclosed | Mike | [Play Store](https://play.google.com/store/apps/details?id=com.clozemaster.v2&hl=en_US&gl=US): 4.6/5 |
+| [Dreaming](https://www.dreaming.com/) | Comprehensible-input video | Subscription · $7.99/month | Undisclosed | Laurence Wong; Pablo Roman Humanes | [Play Store](https://play.google.com/store/apps/details?hl=en_US&id=com.dreamingspanish.app&gl=US): 4.1/5<br>[Trustpilot](https://www.trustpilot.com/review/dreamingspanish.com): 3.5/5 |
+| [Falou](https://apps.apple.com/us/app/falou-fast-language-learning/id1460579936) | Speaking-first practice | Subscription · $29.99/year | Undisclosed | Gabriel Higuchi; Gabriel Santos; Matheus Medina; Vitor Marques | [App Store](https://apps.apple.com/us/app/falou-fast-language-learning/id1460579936): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.moymer.falou&hl=en_US&gl=US): 4.7/5 |
+| [FluentU](https://www.fluentu.com/) | Authentic-video immersion | Subscription · $143.99/year | Undisclosed | Alan Park | [Play Store](https://play.google.com/store/apps/details?id=com.fluentflix.fluentu&hl=en_US&gl=US): 3.5/5<br>[Trustpilot](https://www.trustpilot.com/review/fluentu.com): 4.8/5 |
+| [Glossika](https://ai.glossika.com/) | Sentence-based fluency | Subscription · $129.99/year | Undisclosed | Michael (Mike) Campbell | [Play Store](https://play.google.com/store/apps/details?id=com.glossika.video&hl=en_US&gl=US): 1.9/5 |
+| [HiNative](https://apps.apple.com/us/app/hinative-language-learning/id923920480) | Native-speaker Q&amp;A | Subscription · $34.99/year | Undisclosed | Yangyang Xi | [Play Store](https://play.google.com/store/apps/details?id=com.lang8.hinative&hl=en_US&gl=US): 4.3/5 |
+| [LingoClip](https://lingoclip.com/) | Song-based language learning | Subscription · $29.99/year | Undisclosed | Fernando Díaz Luque; Marcela Berrío Vélez; Ángel Fernández de Terán Ruiz | [Play Store](https://play.google.com/store/apps/details?id=com.elasthink.lyricstraining): 4.6/5 |
+| [LingQ](https://www.lingq.com/) | Reading and listening | Subscription · $119.99/year | Undisclosed | Mark Kaufmann; Steve Kaufmann | [Play Store](https://play.google.com/store/apps/details?id=com.linguist&hl=en_US&gl=US): 4.5/5 |
+| [Unedo](https://unedo.com/terms-and-conditions) | Intermediate Spanish games and cultural stories | Subscription · $99.99/year | Undisclosed | Olivier Peyre; Sonia Salvador | |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [Speak](https://www.speak.com/) | $7.00/month | >$8.33M/month annualized sales equivalent (reported Nov–Dec 2025) | Connor Zwick<br>Andrew Hsu | App Store: 4.8/5<br>Google Play: 4.7/5 |
-| [Praktika](https://praktika.ai/) | $4.17/month | $620K estimated net app-store revenue (Aug 2026; Android; indexed-only) | Adam Turaev<br>Anton Marin<br>Ilya Chernyakov | App Store: 4.7/5<br>Google Play: 4.6/5 |
-| [ELSA Speak](https://elsaspeak.com/) | $5.92/month | $580.6K estimated IAP revenue (30-day period labelled Sep 2026; App Store/Google Play) | Vu Van<br>Xavier Anguera | App Store: 4.8/5<br>Google Play: 4.5/5 |
-| [Pingo AI](https://pingo.ai/) | $7.00/month | $200K MRR (founder-reported; July 2025) | Michael Xing<br>Morrie Schonfeld | App Store: 4.6/5<br>Google Play: 4.6/5 |
-| [Kleo](https://www.meetkleo.com/) | Undisclosed | Undisclosed | Michiyo Kawasaki | App Store: 4.9/5 |
-| [Langotalk](https://www.langotalk.org/) | $3.33/month | Undisclosed | Ariel Verber | App Store: 4.6/5<br>Google Play: 4.2/5 |
-| [Langua / LanguaTalk](https://languatalk.com/) | $12.50/month | Undisclosed | Alex Redfern<br>Don Pottinger | App Store: 4.6/5<br>Google Play: 4.3/5 |
-| [Loora](https://www.loora.com/) | $5.00/month | Undisclosed (ARR described as tens of millions; Sep 2026) | Roy Mor<br>Yonti Levin | App Store: 4.9/5<br>Google Play: 4.9/5 |
-| [Talkpal](https://talkpal.ai/) | $6.25/month | Undisclosed | David Gegechkori<br>Dimitri Dekanozishvili | App Store: 4.7/5<br>Google Play: 4.5/5 |
-| [Univerbal](https://www.univerbal.app/) | $9.00/month | Undisclosed | Philipp Hadjimina<br>Samuel Bissegger<br>David Niederberger | App Store: 4.6/5<br>Google Play: 4.2/5 |
-
-## 4. Notes and limitations
-
-The canonical SQL contains 17 tables, 11 views, 8 explicit indexes and 1 trigger; historical provenance points to exact Git records rather than hidden legacy tables. Receipt metadata provides commands, URLs, known UTC and hashes. Raw receipts are retained privately; a hash identifies their bytes but does not expose them to the reader.
-
-**Selection.** HelloTalk and Seedlang now have official operating-business qualification. Eggbun is a confirmed language specialist but not selected under the ceiling; its Asian-language learning mode is already represented. italki is likewise a qualified alternative omitted under the ceiling: its official company LinkedIn profile establishes its language focus without bypassing the refused company website. New directory leads have bounded official reads, with unresolved operator focus left pending rather than invented exclusions. Language-specific variants are consolidated; Bunpro/Bunpo, PingoLearn/Pingo AI and the two Langua apps are not conflated.
-
-**BetterSpeak, requested coverage.** Its terms identify HubX as the direct contracting developer. HubX’s own business description covers multi-category apps/games, internal studios and publishing; BetterSpeak is therefore excluded by the specialist-operator rule, not because of a diversified parent alone. Valid historical app, pricing and revenue observations remain in SQL. [Terms](https://betterspeak.com/terms) · [HubX business](https://hubx.co/).
-
-**Prices.** USD monthly equivalents may require annual advance payment; checkout eligibility, taxes and renewal terms were not tested. Duolingo’s US iOS $83.99 annual IAP gives $7.00/month. Seedlang’s displayed $59.98 annual charge gives $5.00/month after rounding, not the site’s $4.99 teaser. Other compatible observations retain their actual historical dates. Unknown pricing is not free or quote-only.
-
-**Revenue.** The current window is 31 October 2024–31 October 2026, based on the economic period—not fetch date. A verified annual period ending within that window remains eligible even when it began earlier; no missing fiscal closing date is invented. Period-average subscription revenue, company sales, nonprofit revenue and MRR are explicitly different. Annual sales divided by 12 are average monthly sales, not MRR. Promova’s $40M company sales for 2024 are preserved from a founder interview; Lingoda’s €62.63M for 1 January–31 December 2024 is a secondary registry-derived figure, converted at the documented 2024 average EUR/USD1.0824. Its full 2024 filing was not read. [Promova source](https://www.bloomberglinea.com/tecnologia/innovacion/como-brasil-se-volvio-clave-para-esta-startup-ucraniana-que-ensena-idiomas-con-ia/) · [Lingoda source](https://handelsregister.ai/de/organizations/berlin/erbringung-von-allen-anderen-unterrichtsdienstleistungen-a-n-g/lingoda-gmbh-1a7d441974924d29846d0330c50bfbfc).
-
-**Undated amounts.** Langua’s attributed >$260K MRR and Pingo’s $6M ARR lack an established economic date and are not promoted to current figures. Pingo’s displayed $200K MRR remains the historical July 2025 founder claim. Historical SensorTower cards show BetterSpeak and Pingo separately at $400K iOS / $100K Android each; Unedo iOS is < $5K. These are estimated store revenue, not MRR, with literal “Last Month” and no inferred calendar month.
-
-**Directory limits.** On 31 October, actual SensorTower internal searches succeeded for 12 brands and four subjects. Drops then returned the plan request limit at 19:14:35 UTC; remaining queries and exact profiles were deferred, not falsely marked attempted. A fresh exact Duolingo iOS profile verifies the Worldwide store-revenue card, but no exact numeric amount/calendar month was accessible. Historical exact profile evidence is distinct from fresh acquisition. Twelve Google Play internal searches and Loora’s App Store search succeeded; Langua and Langotalk Apple searches returned technical errors. Successful exact listing reads do not retroactively turn failed internal searches into successes.
-
-**Interpretation and remaining work.** Twenty criteria have evidence and 16 are displayed; 50 concise sourced syntheses are partial rather than exhaustive. Companion apps are not credited with the full web service: Lingoda’s mobile app supports practice/booking, while live classes are evidenced on the web. Historical feature evidence and unresolved review/profile obligations remain visible in SQL. The Worker credential was unavailable; no Worker execution, login or access-boundary bypass is claimed. This is a substantive correction with explicitly blocked/deferred work, not an exhaustive completion certificate.
+| [Praktika](https://praktika.ai/) | Subscription · $59.99/year | ≈$4.58m MRR | [Adam Turaev](https://x.com/adampraktika); Anton Marin; Ilya Chernyakov | [Play Store](https://play.google.com/store/apps/details?id=ai.praktika.android&hl=en_US&gl=US): 4.6/5 |
+| [Speak](https://www.speak.com/) | Subscription · $83.99/year | ≈$4m MRR | [Andrew Hsu](https://x.com/adhsu); [Connor Zwick](https://x.com/connorzwick) | [App Store](https://apps.apple.com/us/app/speak-language-learning/id1286609883): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.selabs.speak&hl=en_US&gl=US): 4.7/5 |
+| [Loora](https://www.loora.ai/) | Subscription · $59.99/year | ≈$2m MRR | Roy Mor; Yonti Levin | [Play Store](https://play.google.com/store/apps/details?id=com.loora.app&hl=en_US&gl=US): 4.9/5 |
+| [ELSA Speak](https://elsaspeak.com/) | Subscription · $71/year | ≈$560,000 MRR | Vu Van; Xavier Anguera | [Play Store](https://play.google.com/store/apps/details?id=us.nobarriers.elsa&hl=en_US&gl=US): 4.6/5 |
+| [Talkpal](https://talkpal.ai/) | Subscription · $119.99/year | ≈$420,000 MRR | David Gegechkori; Dimitri Dekanozishvili | [Play Store](https://play.google.com/store/apps/details?id=ai.talkpal&hl=en_US&gl=US): 4.6/5 |
+| [Pingo AI](https://pingo.ai/) | Subscription · $83.99/year | ≈$340,000 MRR | Michael Xing; Morrie Schonfeld | [App Store](https://apps.apple.com/us/app/language-learning-pingo-ai/id6738882620): 4.6/5<br>[Play Store](https://play.google.com/store/apps/details?gl=US&hl=en&id=com.picoai.languageapp.android): 4.6/5 |
+| [Langua / LanguaTalk](https://languatalk.com/) | Subscription · $149.99/year | $308,000 MRR | Alex Redfern; [Don Pottinger](https://twitter.com/donpottinger) | [Play Store](https://play.google.com/store/apps/details?id=com.strukturedkaos.languatalkapp&hl=en_US&gl=US): 4.3/5<br>[Trustpilot](https://www.trustpilot.com/review/languatalk.com): 4/5 |
+| [TalkMe](https://apps.apple.com/us/app/talkme-speak-learn-english/id6449895215) | Subscription · $99.99/year | ≈$110,000 MRR | Yujun Dai; Zijian Jia | [Play Store](https://play.google.com/store/apps/details?hl=en_US&id=com.talkme.ai.language): 4.6/5 |
+| [Langotalk](https://www.langotalk.org/) | Subscription · $39.99/year | Undisclosed | Ariel Verber | [App Store](https://apps.apple.com/us/app/langotalk-ai-language-tutor/id6449473489): 4.6/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.langotalk.app&hl=en_US&gl=US): 4.1/5 |
+| [Univerbal](https://www.univerbal.app/) | Subscription · $107.99/year | Undisclosed | David Niederberger; Philipp Hadjimina; Samuel Bissegger | [App Store](https://apps.apple.com/us/app/univerbal-ai-language-learning/id6443595452): 4.6/5<br>[Play Store](https://play.google.com/store/apps/details?gl=us&id=com.chatexpo): 4.2/5 |
