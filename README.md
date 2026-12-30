@@ -25,7 +25,7 @@ Public register of business audit reports selected for publication.
 
 - [US Homeowner Project-Request Marketplace Research Audit](audit/batiment-habitat-logiciels-metiers/audit-us-home-project-request-marketplaces.md)
 - [US Locksmith Business Software Competitor Audit](audit/batiment-habitat-logiciels-metiers/audit-us-locksmith-software-competitors.md)
-- [US Window, Door and Renovation Business Models Research Audit](audit/batiment-habitat-logiciels-metiers/audit-us-window-door-renovation-business-models.md)
+- [US Window, Door and Renovation Business Models Research Audit](audit/batiment-habitat-logiciels-metiers/audit-us-window-door-renovation-business-models.md) (revised 30 December 2026)
 - [US Window and Door Software Competitor Audit](audit/batiment-habitat-logiciels-metiers/audit-us-window-door-software-competitors.md)
 
 ### Communication, Documents, and Productivity
