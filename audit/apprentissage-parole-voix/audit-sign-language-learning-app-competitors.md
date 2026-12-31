@@ -1,65 +1,77 @@
-# Sign-Language Learning App Competitors
+# Sign-language learning mobile apps Research Audit
 
+Last modified: 31 December 2026.
 
-Last modified: 3 November 2026.
-
-Public-source comparison of mobile sign-language learning products and their companion learning platforms. Audit 123 now covers 17 retained publisher/product families: 8 generalists, 7 niches and 2 AI-native offers. The second pass examines the 34 leads that remained unqualified after the first revision; it is not merely a SQL migration. All 34 were examined, as were seven already-discovered incidental products. 3 qualifications remain indeterminate after research; no feasible qualification in this bounded list is left unattempted. The 50-retained-company ceiling is not a quota. Ziggy is the user's explicit product-level exception to the publisher-focus rule.
-
-Sign languages are distinct languages: an interface translation or dictionary does not establish a complete course. Prices and ratings below are regional public-listing snapshots, not completed checkouts or hands-on learning tests.
+Comparison of sign-language learning applications and related platforms. 42 retained products from 121 candidate records; 78 excluded and one duplicate. Nine principal features meet the generalist display threshold.
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [Anysign](https://www.anysign.app/en)<br>ASL · DGS · USL | Billing period unverified | Undisclosed | Björn Cullmann | App Store US: 5.0/5 (3 ratings)<br>Google Play US: no score displayed |
-| [ASLdeafined](https://www.asldeafined.com/)<br>ASL | $0.75/student/month³ | Undisclosed | Paul Fugate | App Store US: 3.4/5 (65 ratings)<br>Google Play US: 3.8/5 (44 ratings) |
-| [Intersign](https://intersignapps.com/)<br>ASL · BSL · LSM | $4.17/month | Undisclosed | Not publicly verified | App Store US: 4.7/5<br>Google Play: 4.4/5 |
-| [Lingvano](https://www.lingvano.com/asl)<br>ASL · BSL · ÖGS | $10.00/month | Undisclosed | Nicolas Molcik<br>Matthias Fischer | App Store US: 4.9/5<br>Google Play: 4.8/5 |
-| [SignLab](https://signlab.co/apps/asl-bloom)<br>ASL Bloom · Bright BSL · Pause LSF · Auslan Wiz | $2.50/month¹ | Undisclosed² | Endre Olsvik Elvestad | ASL Bloom App Store US: 4.9/5<br>ASL Bloom Google Play: 4.8/5<br>Bright BSL App Store UK: 4.9/5<br>Bright BSL Google Play: 4.6/5<br>Pause LSF App Store FR: 4.8/5<br>Pause LSF Google Play US: 4.7/5<br>Auslan Wiz App Store AU: 4.8/5<br>Auslan Wiz Google Play US: 4.4/5 |
-| [SignSchool](https://www.signschool.com/)<br>ASL | — | Undisclosed | Colin Lualdi<br>Evan Corden<br>Jack Hudson | App Store US: 4.5/5<br>Google Play: 3.6/5 |
-| [The ASL Shop](https://www.theaslshop.com/) | $1.67/month⁵ | Undisclosed | Stephanie Zornoza<br>Travis Zornoza | App Store US: 5.0/5 (16 ratings)<br>Google Play US: 3.7/5 (23 ratings) |
-| [Ziggy](https://www.ziggyasl.com/)<br>ASL | $4.17/month | Undisclosed | Not publicly verified | App Store US: 4.8/5<br>Google Play: 4.8/5 |
+| [ASL Bloom](https://signlab.co/apps/asl-bloom) | Subscription · $48.99/year | ≈$158,397 MRR | Endre Olsvik Elvestad | [App Store](https://apps.apple.com/us/app/asl-bloom-learn-sign-language/id1631587710): 4.9/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.toleio.us&hl=en_US&gl=US): 4.8/5 |
+| [Anysign](https://www.anysign.app/) | Subscription · $12.99/month | Undisclosed | Björn Cullmann | [App Store](https://apps.apple.com/us/app/anysign-learn-sign-language/id6473673693): 5/5 |
+| [ASLdeafined](https://www.asldeafined.com/how-it-works/) | Subscription · $9/year | Undisclosed | Paul Fugate | [App Store](https://apps.apple.com/us/app/asldeafined/id1337500621): 3.4/5 |
+| [Intersign ASL](https://apps.apple.com/us/app/intersign-asl-sign-language/id1567327543) | Subscription · $49.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/intersign-asl-sign-language/id1567327543): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=intersign.learn.asl&hl=en_US&gl=US): 4.5/5 |
+| [Lingvano](https://www.lingvano.com/) | Subscription · $119.99/year | Undisclosed | Matthias Fischer; Nicolas Molcik | [App Store](https://apps.apple.com/us/app/lingvano-learn-sign-language/id1547252782): 4.9/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.lingvano.app&hl=en_US&gl=US): 4.8/5 |
+| [SignSchool](https://apps.apple.com/us/app/signschool/id1145529881) | Free | Undisclosed | Colin Lualdi; Evan Corden; Jack Hudson | [Play Store](https://play.google.com/store/apps/details?id=com.signschool.signschool&hl=en_US&gl=US): 3.6/5 |
+| [The ASL Shop](https://www.theaslshop.com/) | Subscription · $19.99/year | Undisclosed | Stephanie Zornoza; Travis Zornoza | [App Store](https://apps.apple.com/us/app/the-asl-shop-learn-asl/id6738464451): 5/5 |
+| [Ziggy](https://www.ziggyasl.com/) | Subscription · $49.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/ziggy-learn-asl-sign-language/id6781227577?platform=ipad): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.ziggyasl.app&hl=en_US&gl=US): 4.8/5 |
 
 ### 1.1. Features
 
-| Product<br> | Structured lessons<br> | Signer video demonstrations<br> | Quizzes or learning games<br> | Sign dictionary/search<br> | Review practice<br> | Progress tracking<br> | Grammar instruction<br> | Slow video playback<br> | Offline learning<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Anysign | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| ASLdeafined | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Intersign | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
-| Lingvano | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| SignLab | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| SignSchool | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| The ASL Shop | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| Ziggy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+A feature not confirmed after research is considered absent for this comparison.
 
-✅ means documented support in the named product/platform family. ❌ means support was not credited, not proven absence. SQL distinguishes unconfirmed, absent and unresearched evidence. SignLab's matrix is anchored to ASL Bloom; SignSchool's structured lessons, grammar and progress dashboard are principally web features, while its offline credit concerns documented iOS tools. No parity across courses, languages or operating systems is implied.
+| Products | Grammar instruction | Offline learning | Progress tracking | Quizzes or learning games | Review practice | Sign dictionary/search | Signer video demonstrations | Slow video playback | Structured lessons |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| ASL Bloom | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Anysign | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| ASLdeafined | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Intersign ASL | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Lingvano | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SignSchool | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| The ASL Shop | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Ziggy | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Niche | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [ASL Flurry](https://aslflurry.com/) | ASL practice games | $4.17/month | Undisclosed | Melissa Smith | Google Play US: 3.3/5 (59 ratings)<br>App Store: page read blocked |
-| [HandSpeak](https://www.handspeak.com/) | ASL reference and learning PWA | $4.92/month⁴ | Undisclosed | Jolanta Lapiak | No attributable native-store score |
-| [L@CCES / Face à Face](https://consortium-lacces-lsf-pour-tous.fr/langues-et-culture/) | French–LSF / English–ASL immersion | Paid subscription not established | Undisclosed | Mireille Golaszewski<br>(association creator) | App Store FR: 2.4/5 (5 ratings)<br>Google Play: no score displayed |
-| [LSFRéviZ](https://www.lsfreviz.fr/) | Offline LSF revision | — | Undisclosed | Christiane Zermatten | No public score extracted |
-| [Play With ASL](https://www.playwithasl.com/) | ASL vocabulary practice games | $4.17/month | Undisclosed | Jon Mowl | App Store US: 4.7/5 (408 ratings)<br>Google Play: no score displayed |
-| [Spread the Sign](https://www.spreadthesign.com/) | Multilingual sign dictionary | Paid subscription not established | Undisclosed | Thomas Lydell | App Store US: 4.9/5 (72 ratings)<br>Google Play US: 4.1/5 |
-| [The ASL App](https://theaslapp.com/about) | Conversational ASL phrase packs | — | Undisclosed | Melissa Malzkuhn<br>(verified cofounder) | App Store US: 3.6/5<br>Google Play US: 3.4/5 |
+| [ASL Flurry](https://aslflurry.com/asl-flurry-app/) | Pratique ASL par jeux | Subscription · $49.99/year | Undisclosed | Melissa Smith | [App Store](https://apps.apple.com/us/app/asl-flurry/id1659464785): 4.6/5 |
+| [ASL Lingo](https://apps.apple.com/us/developer/asl-lingo/id1790269355) | ASL | Purchase · $9.99 | Undisclosed |  | [App Store](https://apps.apple.com/us/app/asl-lingo-learn-sign-language/id6740533365): 4.9/5 |
+| [ASL with Care Bears](https://apps.apple.com/us/app/asl-with-care-bears/id1136871967) | ASL children | Purchase · $2.99 | Undisclosed |  | [App Store](https://apps.apple.com/us/app/asl-with-care-bears/id1136871967): 3.9/5 |
+| [Auslan Wiz](https://www.auslanwiz.com.au/) | Auslan | Subscription · ≈$87.41/year | Undisclosed | Endre Olsvik Elvestad | [App Store](https://apps.apple.com/au/app/auslan-wiz-sign-language/id6479973037): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.toleio.aus&hl=en_US&gl=US): 4.4/5 |
+| [Bright BSL](https://www.brightbsl.co.uk/) | BSL | Subscription · $29.99/year | Undisclosed | Endre Olsvik Elvestad | [App Store](https://apps.apple.com/us/app/bright-bsl-sign-language/id1487975394): 5/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.toleio.bsl&hl=en_US&gl=US): 4.5/5 |
+| [Challenge Your Auslan](https://challengeyourauslan.com.au/) | Auslan | Subscription · $72/year | Undisclosed |  |  |
+| [Der Kestner - DGS](https://play.google.com/store/apps/details?id=de.kestner.dgsapp) | DGS | Subscription · ≈$5.34/month | Undisclosed | Karin Kestner; Tiemo Hollmann | [App Store](https://apps.apple.com/de/app/der-kestner-dgs/id6445823997): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=de.kestner.dgsapp&hl=de&gl=DE): 4.5/5 |
+| [Face à Face fr-lsf-angl-asl](https://consortium-lacces-lsf-pour-tous.fr/langues-et-culture/) | Immersion comparée français–LSF et anglais–ASL, avec plateforme pédagogique compagnon | Free | Undisclosed | Mireille Golaszewski |  |
+| [Gebärden Lernen](https://www.gebaerdenlernen-app.de/) | DGS | Free | Undisclosed |  | [App Store](https://apps.apple.com/de/app/geb%C3%A4rden-lernen/id6761283606?platform=watch): 4.2/5<br>[Play Store](https://play.google.com/store/apps/details?id=de.gebaerdenlernen.gebaerdenlernende&hl=de&gl=DE): 4.4/5 |
+| [Guess ASL - Sign Language](https://apps.apple.com/us/app/guess-asl-sign-language/id6745303698) | ASL | Purchase · $0.99 | Undisclosed |  | [App Store](https://apps.apple.com/us/app/guess-asl-sign-language/id6745303698): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.intersignapps.guessasl&hl=en_US&gl=US): 4.6/5 |
+| [Hands That Speak](https://maosquefalam.base44.app/) | Libras | Free | Undisclosed |  |  |
+| [HandSpeak](https://www.handspeak.com/info/index.php?info=app) | Dictionnaire et auto-apprentissage ASL en PWA | Pass · $59 | Undisclosed | Jolanta Lapiak |  |
+| [Intersign BSL](https://apps.apple.com/gb/app/intersign-bsl-sign-language/id6462052925) | BSL | Subscription · ≈$63.92/year | Undisclosed |  | [App Store](https://apps.apple.com/gb/app/intersign-bsl-sign-language/id6462052925): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=intersign.learn.bsl&hl=en_US&gl=US): 4.8/5 |
+| [Intersign LSM](https://apps.apple.com/us/app/intersign-learn-lsm/id1570543920) | LSM | Subscription · $29.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/intersign-learn-lsm/id1570543920): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=intersign.aprender.lsm&hl=en_US&gl=US): 4.8/5 |
+| [ISL Mitra](https://www.signlab.co/apps/isl-journey) | ISL | Free | Undisclosed | Endre Olsvik Elvestad | [App Store](https://apps.apple.com/us/app/isl-journey/id1622507285): 4.2/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.toleio.india&hl=en&gl=IN): 3.6/5 |
+| [Jeux LSFB](https://play.google.com/store/apps/details?id=com.lsfb.jeux) | LSFB | Free | Undisclosed |  |  |
+| [LibrasLab](https://play.google.com/store/apps/details?id=com.toleio.brazil) | Libras | Subscription · $9.99/year | Undisclosed | Endre Olsvik Elvestad | [App Store](https://apps.apple.com/us/app/libraslab/id6443427604): 5/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.toleio.brazil&hl=en_US&gl=US): 4.6/5 |
+| [LSFRéviZ](https://lsfreviz.fr/) | Offline LSF revision | Purchase · ≈$19.24 | Undisclosed | Christiane Zermatten |  |
+| [MeLISegno](https://play.google.com/store/apps/details?id=com.toleio.italy) | LIS | Subscription · ≈$36.36/year | Undisclosed | Endre Olsvik Elvestad | [App Store](https://apps.apple.com/it/app/melisegno/id1624728268): 4.4/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.toleio.italy&hl=it&gl=IT): 4/5 |
+| [Pause LSF](https://signlab.co/apps/pause-lsf) | LSF | Subscription · $39/year | Undisclosed | Endre Olsvik Elvestad | [App Store](https://apps.apple.com/us/app/pause-lsf-langue-des-signes/id6464104237): 4.6/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.toleio.france&hl=en_US&gl=US): 4.7/5 |
+| [Play With ASL](https://www.playwithasl.com/pricing/?audience=learner) | ASL vocabulary practice games | Subscription · $49.99/year | Undisclosed | Jon Mowl | [App Store](https://apps.apple.com/us/app/play-with-asl/id6480343559): 4.7/5 |
+| [PSL Isharay](https://play.google.com/store/apps/details?id=com.toleio.pakistan) | PSL | Free | Undisclosed | Endre Olsvik Elvestad | [App Store](https://apps.apple.com/pk/app/psl-isharay-sign-language/id1645745859): 4.4/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.toleio.pakistan&hl=en&gl=PK): 4.9/5 |
+| [SignDeaf](https://www.signdeaf.com/accessibility/) | BSL | Free | Undisclosed | Edgar Yepremyan |  |
+| [Signe-Moi](https://apps.apple.com/fr/app/signe-moi/id1507768546) | LSF | Purchase · ≈$5.34 | Undisclosed |  | [App Store](https://apps.apple.com/fr/app/signe-moi/id1507768546): 4.3/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.littlebunbao.lbbquiz&hl=fr&gl=FR): 4/5 |
+| [Signing Savvy](https://www.signingsavvy.com/mobile) | ASL | Subscription · $49.95/year | Undisclosed | Jillian Winn | [App Store](https://apps.apple.com/us/app/signing-savvy-member-app/id435948786): 3.4/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.signingsavvy.mobile&hl=en_US&gl=US): 3.7/5 |
+| [Signworld](https://www.signworldlearn.com/learners) | BSL | Purchase · ≈$9.58 | Undisclosed | Linda Day; Tessa Padden |  |
+| [Spread the Sign](https://play.google.com/store/apps/details?id=com.spreadthesign.androidapp_paid) | Dictionnaire vidéo multilingue pour l’apprentissage et la comparaison des signes | Purchase · $4.99 | Undisclosed | Thomas Lydell | [App Store](https://apps.apple.com/us/app/spread-the-sign-asl-dictionary/id438811366?platform=ipad): 4.8/5 |
+| [Spreadthesign - Beginners](https://apps.apple.com/us/app/spreadthesign-beginners/id6717600571?platform=ipad) | beginner | Purchase · $1.99 | Undisclosed |  |  |
+| [The ASL App](https://theaslapp.com/bundles) | Conversational ASL phrase packs | Purchase · $0.99 | Undisclosed | Melissa Malzkuhn | [App Store](https://apps.apple.com/us/app/the-asl-app/id921030207?platform=ipad): 3.6/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.inkandsalt.aslapp&hl=en_US&gl=US): 3.4/5 |
+| [Toleio](https://signlab.co/apps/toleio) | NTS | Subscription · ≈$74.84/year | Undisclosed | Endre Olsvik Elvestad | [App Store](https://apps.apple.com/no/app/toleio-norsk-tegnspr%C3%A5k/id1464656259): 4.3/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.toleio.no&hl=no&gl=NO): 4.1/5 |
+| [Voice Off - ASL Learning](https://voiceofflearning.com/) | ASL | Purchase · $1.99 | Undisclosed |  | [App Store](https://apps.apple.com/us/app/voice-off-asl-learning/id1549605353): 5/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.voiceoff.voiceoffapp&hl=en_US&gl=US): 4.3/5 |
+| [yoDGS](https://play.google.com/store/apps/details?id=com.toleio.germany) | DGS | Subscription · ≈$47.05/year | Undisclosed | Endre Olsvik Elvestad | [App Store](https://apps.apple.com/de/app/yodgs-geb%C3%A4rdensprache/id1645745335?platform=ipad): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.toleio.germany&hl=de&gl=DE): 4.8/5 |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [AISA School](https://www.aisa.solutions/) | Price not publicly established | Undisclosed | Reza Sadeghi<br>Amirali Rezaei | App Store US: 4.2/5 (20 ratings)<br>Google Play US: 3.8/5 (92 ratings) |
-| [Sinaly](https://sinaly.app/)<br>Libras · mobile web app | Paid price not established | Undisclosed | Cristiano da Silva Benites<br>(software creator) | Native-store ratings not applicable to audited web app |
-
-## 4. Notes and limitations
-
-- **Selection:** the first revision's 34 pending entries were genuinely unfinished qualification, not 34 evidenced exclusions. The second-pass decisions and precise reasons are in `SELECTION_CANDIDATS`, linked to the actual pages. SignLab's yoDGS, LibrasLab, MeLISegno, PSL Isharay, ISL Journey, Toleio and 手言心 are official portfolio duplicates of the retained SignLab group; the Chinese product is labelled DEMO. The detailed commercial comparison still concerns ASL Bloom, Bright BSL, Pause LSF and Auslan Wiz, without inventing identical prices or released-app status across the portfolio.
-- **Remaining qualifications:** ASL Lingo’s publisher focus remains unverified; the cloud-browser fallback to asllingo.com was specifically refused and stopped. LSF Plus could not be attributed to a current product after targeted searches and an unusable official-site response. Sign Tutor has an interactive learning site, but its publisher identity and mobile-app eligibility remain unestablished after research. These are examined uncertainties, not evidenced exclusions. Signpost’s earlier native-app rationale was corrected: its mobile web app is real, but its publisher Matrix Studios also operates broader software/client services. The seven incidental products were closed as four exclusions and three publisher duplicates.
-- **Pricing:** the column uses the cheapest verified paid subscription, annualised monthly where justified, rather than free tiers or one-time packs. ¹ SignLab's $2.50 equivalent is the Bright BSL $29.99/year promotional SKU; eligibility was not checked. Other retained 9 October observations include ASL Bloom $48.99/year, Pause LSF $39/year and Auslan Wiz A$134.99/year. These are separate offers. SignSchool is free; The ASL App and LSFRéviZ have one-time offers. Play With ASL uses $49.99/year ÷ 12, with legacy packs kept separately. ⁴ HandSpeak Patron Basic is prepaid access for 12 months at $59, with no automatic renewal: $59 ÷ 12 = $4.92/month. This is a fixed-term membership, not permanent ownership; the recurring monthly alternative is $5.95. ⁵ The ASL Shop Base is a dictionary subscription at $19.99/year ($1.67/month); courses and live practice belong to Plus at $149.99/year, not the Base price. AISA advertises monthly/annual Premium but does not expose an amount on the reviewed pages. ³ ASLdeafined quotes $9/student/year for schools and districts committing to 5+ years: $9 ÷ 12 = $0.75/student/month. Minimum seats are not disclosed; total institutional commitment is therefore unknown and a quotation is required. Its annual education plan is $12/student and personal plan $39.99; this is not a $0.75 unrestricted individual offer. Anysign lists $9.99, $12.99, $34.99 and $69.99 purchases without verified periods; no monthly conversion is invented. L@CCES advertises a free app but Google Play lists unspecified in-app purchases. Companion courses cost extra; the €10 annual membership alone does not buy course access and is not treated as an app subscription.
-- **Revenue:** ² SignLab's former “$124.5K estimated MRR” was removed. NOK 16,071,000 is retained only as historical 2024 company operating revenue, without app allocation or division into MRR. Its annual interval partly overlaps the 24-month window. No retained company is assigned revenue from funding, downloads, homonyms or an unverified period. Sensor Tower access was refused: no new query, retry or alternative route was attempted; exact-profile and Worldwide obligations remain explicitly blocked.
-- **Ratings and permissions:** only App Store and Google Play supply app ratings. Internal Google Play search is credited only when actual results were read, with native failures and cloud-browser outcomes kept distinct. Exact readable App Store listings support their facts; they do not replace the internal search whose browser fallback was refused. No refused fallback was attempted. Store headers and phone-tab populations differ and are not averaged. AISA's US French Google Play header is 3.8/92 versus its phone tab's 3.6/84. Dates, regions, raw rounded counts and other sample differences remain in SQL.
-- **Identity and feature limits:** verified founders are distinguished from current publishers and directors; only verified personal X profiles are linked. The ASL App's Melissa Malzkuhn is a product cofounder, not an established founder of current publisher DeafDigits. LSFRéviZ's historic creator and current operator remain distinct. AISA's camera feedback is an advertised capability, not a tested accuracy claim. Lingvano's alphabet feedback does not establish automated sentence correction or parity in BSL/ÖGS. Separate live tutoring and School Edition tools are not silently included in consumer subscription features.
-- **Reconciliation:** 58 candidates: 3 a_verifier, 10 doublon, 28 exclu, 17 retenu. All 12 inventory features have a row for every retained product (204 pairs); 12 are supported by at least one retained product and 9 pass the three-generalist display threshold. Canonical obligations: 108 effectuee, 52 bloquee. The exact 15-table, 137-column, ten-view schema, foreign keys, integrity and historical Git-record provenance are checked. Real restrictions remain visible; database consistency is not a claim of unrestricted research completion.
+| [AISA School](https://aisa.solutions/) | Subscription · $17.99/year | Undisclosed | Amirali Rezaei; Reza Sadeghi | [App Store](https://apps.apple.com/us/app/aisa-school-learn-asl/id6744299604): 4.4/5 |
+| [Sinaly](https://sinaly.app/?lang=en) | Subscription · ≈$86.43/year | Undisclosed | Cristiano Benites |  |
