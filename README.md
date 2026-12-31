@@ -59,7 +59,7 @@ Public register of business audit reports selected for publication.
 
 - [AI Copyright Protection Agency Research Audit](audit/marketing-prospection-services-b2b/audit-ai-copyright-protection-agency-competitors.md) (revised 31 December 2026)
 - [AI-Native SEO SaaS Research Audit](audit/marketing-prospection-services-b2b/audit-ai-native-seo-competitors.md) (revised 31 December 2026)
-- [Appointment Setting Automation Research Audit](audit/marketing-prospection-services-b2b/audit-appointment-setting-automation-competitors.md)
+- [Written Appointment Setting Automation Research Audit](audit/marketing-prospection-services-b2b/audit-appointment-setting-automation-competitors.md) — revised 31 December 2026 (50 products)
 - [Barcode Competitor Research](audit/marketing-prospection-services-b2b/audit-barcode-competitors.md)
 - [Chrome AI Agent Extension Research Audit](audit/marketing-prospection-services-b2b/audit-chrome-ai-agent-extension-competitors.md)
 - [Chrome Prospecting Extension Research Audit](audit/marketing-prospection-services-b2b/audit-chrome-prospecting-extension-competitors.md)
