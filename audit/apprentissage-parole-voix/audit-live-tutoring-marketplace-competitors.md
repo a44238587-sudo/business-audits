@@ -1,115 +1,100 @@
-# Live Tutoring Marketplace Competitors Research Audit
+# Live Tutoring Marketplaces Research Audit
 
+Last modified: 29 December 2026.
 
-Last modified: 3 November 2026.
-
-Comparison of live-lesson marketplaces, matching services and teacher directories where independent teachers register or apply. Student tuition, contact access and teacher software are distinct purchases; optional software within a retained marketplace remains separately scoped. Recorded-course catalogues, standalone studio software and AI-only self-study are excluded.
-
-Bounded research covers 50 retained offers. Documented access restrictions, uncertain identities and unavailable commercial facts remain explicit; unsupported claims are not treated as verified absences.
+Comparison of live tutoring marketplaces and teacher-matching services. 50 retained products from 309 examined candidates; 259 excluded. 14 principal features meet the generalist display threshold.
 
 ## 1. Generalists
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [Varsity Tutors](https://www.varsitytutors.com/) | On request | $12,561,333.33 average monthly revenue · 2025 · Consumer, gross | Chuck Cohn | App Store US: 4.9/5<br>BBB US: 3.13/5<br>G2: 3.2/5<br>Google Play US: 3.9/5<br>Trustpilot: 4.4/5 |
-| [Superprof](https://www.superprof.com/) | Undisclosed | $5,565,000 average monthly revenue · 2025 · worldwide company | Wilfried Granier; Yann Léguillon | App Store US [2026-10-08]: 4.4/5<br>Google Play BR: 4.5/5<br>Google Play US (search card): 4.3/5<br>Trustpilot US: 3.7/5 |
-| [UrbanPro](https://www.urbanpro.com/) | Undisclosed | $119,836 average monthly revenue · FY25 · company | Bhavana Kalra; Praveen Singh; Rakesh Kalra | App Store US (Tutors): 4.6/5<br>App Store US (Learners): 4.8/5<br>Google Play US (Learners): 4.5/5<br>Google Play US (Tutors): 3.5/5<br>MouthShut: 29/100<br>Trustpilot: 4.3/5 |
-| [BusyHen](https://www.busyhen.com/) | — | Undisclosed | Unverified | No verified rating |
-| [Cafetalk](https://cafetalk.com/) | — | Undisclosed | Kotaro Hashizume; Mat | Trustpilot US: 2.8/5 |
-| [Classgap](https://www.classgap.com/en) | Undisclosed | Undisclosed | Albert Clemente (parent founder) | Trustpilot: 4/5 |
-| [FindTutors](https://www.findtutors.co.uk/) | Undisclosed | Undisclosed | Albert Clemente (parent founder) | App Store GB: 1.8/5<br>Trustpilot: 4/5<br>Verified Reviews (snapshot; currentness unverified): 4.5/5 |
-| [instateacher](https://www.instateacher.gr/) | $13.82/month · annual billing · teacher software | Undisclosed | Unverified | Aetoi tis Ekpedeysis GR: 4.9/5<br>App Store GR: 5/5 |
-| [LRNGO](https://www.lrngo.com/) | — | Undisclosed | David Brake; Mandy Liu Brake | No verified rating |
-| [MyTutor](https://www.mytutor.co.uk/) | — | Undisclosed | Bertie Hubbard; James Grant; Robert Grabiner | Trustpilot: 4.5/5 |
-| [Outschool](https://outschool.com/) | $40/month · optional credits | Undisclosed | [Amir Nathoo](https://x.com/amirnathoo/with_replies); Mikhail Seregine; Nick Grandy | App Store US: 3.2/5<br>BBB US: 1/5<br>Google Play US: 2.9/5<br>Trustpilot: 4.1/5 |
-| [Preply](https://preply.com/) | Undisclosed | Undisclosed | Dmytro Voloshyn; Kirill Bigai; Serge Lukianov | App Store US [2026-10-08]: 4.8/5<br>BBB US: 1.39/5<br>Capterra (Business headline): 4.3/5<br>Capterra (Business reviews section): 4.4/5<br>G2 (seller / Business): 3.5/5<br>Google Play NL: 4.7/5<br>Trustpilot: 4.4/5 |
-| [Spires](https://spires.co/) | Undisclosed | Undisclosed | Karol Pysniak; Leo Evans; Nicholas Green | Trustpilot GB: 4.7/5 |
-| [TeacherOn](https://www.teacheron.com/the-no-bs-guide-to-finding-a-tutor-in-2026) | Undisclosed | Undisclosed | Arun Verma | App Store GB (directory, mixed services): 5/5<br>Google Play (directory, mixed services): 4.5/5<br>Trustpilot: rating unavailable (guideline breach; fake reviews removed) |
-| [Tuteria](https://www.tuteria.com/) | Undisclosed | Undisclosed | Abiola Oyeniyi; Godwin Benson | No verified rating |
-| [Tutor Hunt](https://www.tutorhunt.com/) | $15.98/month · annual billing · exam practice | Undisclosed | John Underhill | Trustpilot UK: 4.7/5 |
-| [Tutorful](https://tutorful.co.uk/) | — | Undisclosed | Mark Hughes; Scott Woodley | App Store GB [2026-10-08]: 4.5/5<br>Trustpilot GB: 4.7/5 |
-| [TutorHail](https://www.tutorhail.com/) | Undisclosed | Undisclosed | Alvin Buye | No verified rating |
-| [TutorLab](https://www.tutorlab.uk/alternatives) | $32.18/month (annual teacher software) | Undisclosed | Harry Wright | No verified rating |
-| [TutorNow](https://tutornow.app/) | — | Undisclosed | Unverified | No verified rating |
-| [TutorOcean](https://www.tutorocean.com/) | — | Undisclosed | Will Li | App Store US [2026-10-08]: 3/5<br>Google Play US: 2.3/5 |
-| [Tutorperch](https://tutorperch.com/) | — | Undisclosed | Fiona H.; Robert S. | Trustpilot GB: 4.9/5 |
-| [Umbar](https://www.umbar.app/) | Undisclosed | Undisclosed | Unverified | App Store US: 5/5 |
-| [Wiingy](https://wiingy.com/) | Undisclosed | Undisclosed | Anshul Dua; Asit Biswal; Rajesh Pradhan | App Store US (Tutor): 3.8/5<br>App Store US (Student) [2026-10-08]: 4.4/5<br>Google Play US (teacher app): 4.2/5<br>Google Play US (student app): 4.2/5<br>Trustpilot: 4/5 |
-| [Wyzant](https://www.wyzant.com/) | — | Undisclosed | Andrew Geant; Mike Weishuhn | App Store US (Tutor): 4.7/5<br>App Store US (Student) [2026-10-08]: 4.9/5<br>BBB US: 1.4/5<br>Google Play US (Tutor): 2.8/5<br>Google Play US (Student): 4.2/5<br>Trustpilot [2026-10-08]: 1.6/5 |
+| [Varsity Tutors](https://www.varsitytutors.com/) | Quote | ≈$12.56m MRR | Chuck Cohn | [BBB](https://www.bbb.org/us/mo/clayton/profile/tutoring/varsity-tutors-llc-0734-310357898/customer-reviews): 3.13/5<br>[Play Store](https://play.google.com/store/apps/details?gl=US&hl=en_US&id=com.varsitytutors.tutoringtools): 3.8/5<br>[Trustpilot](https://www.trustpilot.com/review/varsitytutors.com): 4.5/5 |
+| [UrbanPro](https://www.urbanpro.com/) | Usage · ≈$2.71/hour | ≈$123,226 MRR | Bhavana Kalra; Praveen Singh; Rakesh Kalra | [Play Store](https://play.google.com/store/apps/details?id=com.urbanprosync&hl=en_IN&gl=IN): 4.5/5<br>[MouthShut](https://www.mouthshut.com/product-reviews/urbanpro-reviews-925738059): 29/100<br>[Trustpilot](https://www.trustpilot.com/review/urbanpro.com): 4.2/5 |
+| [Cafetalk](https://cafetalk.com/guide/?lang=d) | Purchase · ≈$3.40 | Undisclosed | Kotaro Hashizume; Mat | [Trustpilot](https://www.trustpilot.com/review/cafetalk.com): 2.8/5 |
+| [Classgap](https://www.classgap.com/en) | Purchase · $22 | Undisclosed | Albert Clemente | [Trustpilot](https://www.trustpilot.com/review/classgap.com): 3.7/5 |
+| [FindTutors](https://www.findtutors.co.uk/how-it-works/) | Subscription · ≈$12.72/year | Undisclosed | Albert Clemente | [Play Store](https://play.google.com/store/apps/details?gl=UK&hl=en_GB&id=com.tusclases.uk): 2.2/5<br>[Trustpilot](https://www.trustpilot.com/review/www.findtutors.co.uk): 4.1/5 |
+| [instateacher](https://www.instateacher.gr/about) | Subscription · ≈$159.33/year | Undisclosed |  | [Aetoi tis Ekpedeysis](https://www.aetoitisekpedeysis.eu/profile-188202-instateacher): 4.9/5 |
+| [LRNGO](https://www.lrngo.com/) | Pass · $35 | Undisclosed | David Brake; Mandy Liu Brake |  |
+| [MyTutor](https://www.mytutor.co.uk/view-tutors/English) | Usage · ≈$33.25/hour | Undisclosed | Bertie Hubbard; James Grant; Robert Grabiner | [Trustpilot](https://www.trustpilot.com/review/mytutor.co.uk): 4.5/5 |
+| [Outschool](https://outschool.com/) | Subscription · $40/month | Undisclosed | [Amir Nathoo](https://x.com/amirnathoo/with_replies); Mikhail Seregine; Nick Grandy | [App Store](https://apps.apple.com/us/app/outschool/id1594191740): 3.2/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.outschool.learner&hl=en&gl=US): 3/5<br>[Trustpilot](https://www.trustpilot.com/review/outschool.com): 4.1/5 |
+| [Preply](https://preply.com/en/how-it-works) | Usage · $12/4 lessons/28 days | Undisclosed | Dmytro Voloshyn; [Kirill Bigai](https://x.com/kirillbigai/with_replies); Serge Lukyanov | [Play Store](https://play.google.com/store/apps/details?id=com.preply&hl=en&gl=US): 4.7/5<br>[Trustpilot](https://www.trustpilot.com/review/preply.com): 4.4/5 |
+| [Spires](https://spires.co/online-tutors) | Usage · ≈$31.97/hour | Undisclosed | Karol Pysniak; Leo Evans; Nicholas Green; Shahid Lakha | [Trustpilot](https://www.trustpilot.com/review/spires.co): 4.7/5 |
+| [Superprof](https://www.superprof.com/) | Subscription · $49/month | Undisclosed | Wilfried Granier; Yann Léguillon | [Play Store](https://play.google.com/store/apps/details?id=com.superprof&hl=en&gl=US): 4.1/5<br>[Trustpilot](https://www.trustpilot.com/review/superprof.com): 3.9/5 |
+| [TeacherOn](https://www.teacheron.com/) | Free | Undisclosed | Arun Verma | [Play Store](https://play.google.com/store/apps/details?id=com.teacheron.teacheron_production&hl=en&gl=GB): 4.2/5 |
+| [Tuteria](https://v2.tuteria.com/) | Commission | Undisclosed | Abiola Oyeniyi; Godwin Benson |  |
+| [Tutor Hunt](https://www.tutorhunt.com/) | Usage · ≈$38.36/hour | Undisclosed | John Underhill | [Trustpilot](https://www.trustpilot.com/review/www.tutorhunt.com): 4.7/5 |
+| [Tutorful](https://tutorful.co.uk/terms) | Usage · ≈$38.36/hour | Undisclosed | Mark Hughes; Scott Woodley | [App Store](https://apps.apple.com/gb/app/tutorful/id1357230187?see-all=reviews&platform=iphone): 4.5/5<br>[Play Store](https://play.google.com/store/apps/details?id=uk.co.tutorful.androidapp&hl=en&gl=GB): 2.7/5<br>[Trustpilot](https://www.trustpilot.com/review/tutorful.co.uk): 4.7/5 |
+| [TutorHail](https://www.tutorhail.com/about-us) | Purchase · $7.26 | Undisclosed | Alvin Buye |  |
+| [TutorLab](https://www.tutorlab.uk/) | Subscription · ≈$370.82/year | Undisclosed | Harry Wright |  |
+| [TutorOcean](https://www.tutorocean.com/) | Purchase · $20 | Undisclosed | Matt Tang; Will Li |  |
+| [Tutorperch](https://tutorperch.com/) | Purchase · ≈$12.77 | Undisclosed | Fiona H.; Robert S. | [Trustpilot](https://www.trustpilot.com/review/tutorperch.com): 4.8/5 |
+| [Umbar](https://www.umbar.app/) | Usage · ≈$2.17/class | Undisclosed |  |  |
+| [Wiingy](https://wiingy.com/) | Usage · $28/hour of tutoring | Undisclosed | Anshul Dua; Asit Biswal; Rajesh Pradhan | [Trustpilot](https://www.trustpilot.com/review/wiingy.com): 4.2/5 |
+| [Wyzant](https://www.wyzant.com/tutors/online) | Usage · $38.15/hour | Undisclosed | Andrew Geant; Mike Weishuhn | [Play Store](https://play.google.com/store/apps/details?id=com.wyzant.studentapp&hl=en&gl=US): 4.2/5<br>[Trustpilot](https://www.trustpilot.com/review/wyzant.com): 1.6/5 |
 
 ### 1.1. Features
 
-| Product<br> | Learning AI<br> | Booking<br> | Tutor search<br> | Group lessons<br> | In-person lessons<br> | Nonrenewing purchases<br> | Messaging<br> | Payments<br> | Recurring allowance<br> | Applications open<br> | No upfront teacher fee<br> | Tutor-set prices<br> | Integrated video<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Varsity Tutors | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| Superprof | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| UrbanPro | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
-| BusyHen | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
-| Cafetalk | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Classgap | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| FindTutors | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| instateacher | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ |
-| LRNGO | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| MyTutor | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Outschool | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Preply | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Spires | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| TeacherOn | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| Tuteria | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| Tutor Hunt | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Tutorful | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ |
-| TutorHail | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
-| TutorLab | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| TutorNow | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| TutorOcean | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Tutorperch | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ |
-| Umbar | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| Wiingy | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Wyzant | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+A feature not confirmed after research is considered absent for this comparison.
 
-✅ requires a performed research action and usable supporting page. ❌ means support is not credited; verified absence, unconfirmed support and unresearched pairs remain distinct in SQL. Integrated video excludes external conferencing links. Teacher admission, rates and entry fees are separate from student booking and purchases.
+| Products | AI learning support | In-person lesson intermediation | Integrated live video classroom | Live group lessons | Live lessons without mandatory renewal | Platform booking | Platform lesson payments | Public tutor discovery | Recurring live-lesson allowance | Teacher applications open | Teacher marketplace entry without upfront fee | Teacher–learner messaging | Tutor-set student rates | Unused recurring allowance rollover |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Varsity Tutors | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| UrbanPro | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ |
+| Cafetalk | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Classgap | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| FindTutors | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| instateacher | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ |
+| LRNGO | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| MyTutor | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Outschool | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Preply | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Spires | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Superprof | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| TeacherOn | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Tuteria | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Tutor Hunt | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Tutorful | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
+| TutorHail | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ |
+| TutorLab | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| TutorOcean | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Tutorperch | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ |
+| Umbar | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Wiingy | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Wyzant | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Niche | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Ringle — live tutoring](https://www.ringleplus.com/) | Professional English conversation | — | $1,032,964.65 average monthly revenue · 2025 · Korean entity; human/AI split undisclosed | Hoon Lee; Sungpah Lee | App Store US (Adult learner, human/AI mixed): 4.7/5<br>App Store US (Multicampus learner, AI included): 5/5<br>App Store US (Teens learner): 5/5<br>App Store US (Tutor): 2.5/5<br>Google Play US (Tutor): 3.4/5<br>Google Play US (Adult learner, human/AI mixed): 4.9/5 |
-| [Filo — human tutoring](https://askfilo.com/) | Academic instant and private tutoring | Undisclosed | $137,330.3 average monthly revenue · FY2025 ended 2025-03-31 · Indian entity; human/AI split undisclosed | Imbesat Ahmad; Rohit Kumar; Shadman Anwer | App Store US (Learner, human/AI mixed): 4.8/5<br>App Store US (Tutor): 3.3/5<br>Google Play US (Learner, human/AI mixed): 4.6/5<br>Google Play IN (Tutor): 4.5/5<br>Trustpilot (domain, human/AI mixed): 4.6/5 |
-| [AmazingTalker](https://en.amazingtalker.com/) | Language-first tutoring; other subjects also reported in 2022. | Undisclosed | Undisclosed | A-May; Abner Chao | App Store US [2026-10-08]: 4.9/5<br>Google Play US: 4.5/5<br>Trustpilot: 4.6/5 |
-| [Cambly](https://www.cambly.com/) | English conversation tutoring, adult core offer | Undisclosed | Undisclosed | [Kevin Law](https://mobile.x.com/kvnlw/with_replies); Sameer Shariff | App Store US (Kids): 4.4/5<br>App Store US (Adult) [2026-10-08]: 4.5/5<br>BBB US: 1/5<br>Google Play US (Kids): 3.9/5<br>Google Play US (Adult): 4.7/5<br>Trustpilot US [2026-10-08]: 2/5 |
-| [Forbes Music Company](https://www.forbesmusic.com/) | Private music lessons and live music groups | Undisclosed | Undisclosed | Curtis Forbes | No verified rating |
-| [Forte](https://www.fortelessons.com/) | Live music teaching marketplace and independently marketed teacher studio software. | — | Undisclosed | Hunter McGranahan; Mark Murtagh | No verified rating |
-| [italki](https://www.italki.com/) | Language tutoring with paid digital learning add-on | — | Undisclosed | Kevin Chen; Yongyue Jiang | App Store US [2026-10-08]: 4.8/5<br>Capterra: 4.5/5<br>G2 (seller): 3.8/5<br>Google Play US: 4.8/5<br>Trustpilot: 4.4/5 |
-| [LanguaTalk — human tutoring](https://languatalk.com/) | Independent language lessons | — | Undisclosed | Alex Redfern; Don Pottinger | Trustpilot (mixed domain, mainly Langua AI): 4/5 |
-| [Lessonface](https://www.lessonface.com/) | Music, arts and language lessons | Undisclosed | Undisclosed | Ashford Tucker; Claire Cunningham | Trustpilot US: 4.1/5 |
-| [Moombix](https://www.moombix.com/FAQ) | Live online music lessons | Undisclosed | Undisclosed | Aleksandar Arsovski; Margret Juliana Sigurdardottir; Svana Friðriksdóttir | No verified rating |
-| [Musably](https://musably.com/) | Live music lessons | Undisclosed | Undisclosed | Unverified | No verified rating |
-| [Music To Your Door](https://www.musictoyourdoor.com.au/) | Australian music and dance teacher directory | $2.93/month · annual billing · teacher listing | Undisclosed | Unverified | No verified rating |
-| [MusicTeacher.com](https://musicteacher.com/teachers) | Live music teacher directory | Undisclosed | Undisclosed | Matthew Rusk | Trustpilot GB: 4.9/5 |
-| [Musika](https://www.musikalessons.com/) | US private music lessons | — | Undisclosed | Edward Scott Brady | No verified rating |
-| [Musiprof](https://musiprof.com/en/how-it-works) | Live music tuition | — | Undisclosed | Elijah Baker | Trustpilot CA: 4.2/5 |
-| [taddrees](https://taddrees.online/en/) | Egypt school-curriculum tutoring | ≈$7.6/month · observed tutor package | Undisclosed | Unverified | No verified rating |
-| [The Tuitionist](https://thetuitionist.com/) | Pakistan tutoring jobs and lessons | $5.42/month · tutor bidding access | Undisclosed | Hanan Asif | App Store PK: 5/5 |
-| [Thoven](https://thoven.co/) | Children’s music lessons | — | Undisclosed | Andres Martinez; Keri Erten | No verified rating |
-| [Tunelark](https://www.tunelark.com/) | Private music tutoring | — | Undisclosed | Aaron Bloom | Trustburn: 4/5<br>Trustpilot: 4.7/5 |
-| [Tutor.com — on-demand individual tutoring](https://www.tutor.com/) | Academic homework and on-demand tutoring | Undisclosed | Undisclosed | [George Cigale](https://twitter.com/gcigale) | App Store US (One-Click Tutoring): 3/5<br>App Store US (To Go): 2.4/5<br>BBB US (includes Princeton Review): 1/5<br>Trustpilot (mixed domain): 1.7/5 |
-| [TUTOROO](https://www.tutoroo.co/) | Live language teaching | — | Undisclosed | [Nicolas Vanhove](https://x.com/NicolasVanhove) | Trustpilot: 3.8/5 |
-| [Verbalplanet](https://www.verbalplanet.com/) | Live language tutoring | — | Undisclosed | Andrew Moore (reported; secondary source) | RatingFacts (snapshot; currentness unverified): 3.84/5<br>Trustpilot: 4.5/5 |
-| [Verbling](https://www.verbling.com/) | Language tutoring | — | Undisclosed | Gustav Rydstedt; Jake Jolis; Mikael Bernstein | App Store US [2026-10-08]: 3.8/5<br>BBB US: 1/5<br>G2 (seller) [2026-10-08]: 4.5/5<br>Trustpilot: 2.3/5 |
-| [welegato](https://welegato.com/) | Music teachers and accompanists in Europe and Korea | $9.22/month · annual billing · pro contact access<br>Root page unavailable at check; closure unconfirmed | Undisclosed | Unverified | No verified rating |
+| [AmazingTalker](https://en.amazingtalker.com/) | Language-first tutoring; other subjects also reported in 2022. | Bundle · $288 | Undisclosed | A-May Hsu; Abner Chao | [Play Store](https://play.google.com/store/apps/details?gl=us&id=com.amazingtalker): 4.5/5<br>[Trustpilot](https://www.trustpilot.com/review/amazingtalker.com): 4.5/5 |
+| [Cambly](https://www.cambly.com/english) | English conversation tutoring, adult core offer | Subscription · $24/month | Undisclosed | [Kevin Law](https://mobile.x.com/kvnlw/with_replies); Sameer Shariff | [App Store](https://apps.apple.com/us/app/cambly-learn-english/id564024107): 4.5/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.cambly.cambly&hl=en&gl=US): 4.7/5<br>[Trustpilot](https://www.trustpilot.com/review/cambly.com): 1.9/5 |
+| [Cambly Kids](https://www.cambly.com/kids) | English tutoring for children ages 4–15 | Usage · $17.25/30-min lesson | Undisclosed | [Kevin Law](https://mobile.x.com/kvnlw/with_replies); Sameer Shariff | [App Store](https://apps.apple.com/us/app/cambly-kids-english-learning/id1454321866?see-all=reviews): 4.4/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.cambly.cambly.kids&hl=en&gl=US): 3.8/5 |
+| [Filo](https://askfilo.com/) | Academic instant and private tutoring | Usage · $19/hour | Undisclosed | Imbesat Ahmad; Rohit Kumar; Shadman Anwer | [Trustpilot](https://www.trustpilot.com/review/askfilo.com): 4.6/5 |
+| [Forbes Music Company](https://www.forbesmusic.com/how-it-works/) | Private music lessons and live music groups | Quote | Undisclosed | Curtis Forbes |  |
+| [Forte](https://www.fortelessons.com/) | Live music teaching marketplace and independently marketed teacher studio software. | Commission | Undisclosed | Hunter McGranahan; Mark Murtagh |  |
+| [italki](https://apps.apple.com/us/app/italki-language-learning/id1140000003) | Language tutoring with paid digital learning add-on | Usage · $4/hour | Undisclosed | Kevin Chen; Yongyue Jiang | [Trustpilot](https://www.trustpilot.com/review/www.italki.com): 4.4/5 |
+| [LanguaTalk](https://languatalk.com/spanish-tutors-online) | Independent language lessons | Usage · $73.88/advertised hour | Undisclosed | Alex Redfern; Don Pottinger |  |
+| [Lessonface](https://www.lessonface.com/content/help) | Music, arts and language lessons | Usage · $15/30-minute lesson | Undisclosed | Ashford Tucker; Claire Cunningham | [Trustpilot](https://www.trustpilot.com/review/www.lessonface.com): 4.1/5 |
+| [Moombix](https://www.moombix.com/) | Live online music lessons | Subscription · $10/month | Undisclosed | Aleksandar Arsovski; Margret Juliana Sigurdardottir; Svana Friðriksdóttir |  |
+| [Musably](https://musably.com/) | Live music lessons | Usage · $20/60-minute lesson | Undisclosed |  |  |
+| [Music To Your Door](https://www.musictoyourdoor.com.au/about-us) | Australian music and dance teacher directory | Subscription · ≈$32.44/year | Undisclosed |  |  |
+| [MusicTeacher.com](https://musicteacher.com/) | Live music teacher directory | Usage · $13/30-minute lesson | Undisclosed | Matthew Rusk | [Trustpilot](https://www.trustpilot.com/review/musicteacher.com): 4.9/5 |
+| [Musika](https://www.musikalessons.com/) | US private music lessons | Usage · $32/30-minute online lesson | Undisclosed | Edward Scott Brady |  |
+| [Musiprof](https://musiprof.com/en) | Live music tuition | Usage · ≈$50.49/60-minute lesson | Undisclosed | Elijah Baker | [Trustpilot](https://www.trustpilot.com/review/musiprof.com): 4.3/5 |
+| [Ringle](https://www.ringleplus.com/en/1on1/pricing) | Professional English conversation | Usage · $136/6 lessons / 28 days | Undisclosed | Hoon Lee; Sungpah Lee | [App Store](https://apps.apple.com/us/app/ringle-1-1-online-english/id1189876556): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?gl=us&hl=en&id=com.ringle): 4.9/5 |
+| [taddrees](https://taddrees.online/en/) | Egypt school-curriculum tutoring | Usage · ≈$10.57/4 x 90-minute lessons/month | Undisclosed |  |  |
+| [The Tuitionist](https://thetuitionist.com/) | Pakistan tutoring jobs and lessons | Subscription · ≈$5.43/month | Undisclosed | Hanan Asif | [App Store](https://apps.apple.com/pk/app/the-tuitionist-online-tutors/id6759322713): 5/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.release.thetuitionist&hl=en&gl=PK): 5/5 |
+| [Thoven](https://thoven.co/) | Children’s music lessons | Purchase · $40 | Undisclosed | Andres Martinez; Keri Erten |  |
+| [Tunelark](https://www.tunelark.com/) | Private music tutoring | Usage · $38/30-minute lesson | Undisclosed | Aaron Bloom; Desmond Sadler | [Trustpilot](https://www.trustpilot.com/review/tunelark.com): 4.7/5 |
+| [Tutor.com](https://www.tutor.com/) | Academic homework and on-demand tutoring | Subscription · $39.99/month | Undisclosed | [George Cigale](https://twitter.com/gcigale) | [Trustpilot](https://www.trustpilot.com/review/tutor.com): 1.7/5 |
+| [TUTOROO](https://www.tutoroo.co/) | Live language teaching | Usage · $20/hour | Undisclosed | [Nicolas Vanhove](https://x.com/NicolasVanhove) | [Trustpilot](https://www.trustpilot.com/review/www.tutoroo.co): 3.8/5 |
+| [Verbalplanet](https://www.verbalplanet.com/) | Live language tutoring | Usage · $13.12/50-minute lesson | Undisclosed | Andrew Moore | [Trustpilot](https://www.trustpilot.com/review/verbalplanet.com): 4.6/5 |
+| [Verbling](https://www.verbling.com/teach) | Language tutoring | Usage · $34.4/60-minute lesson | Undisclosed | Gustav Rydstedt; Jake Jolis; Mikael Bernstein | [Trustpilot](https://www.trustpilot.com/review/verbling.com): 2.4/5 |
+| [Virtu.Academy](https://www.virtu.academy/) | Private live online music lessons | Usage · $49/30-minute lesson | Undisclosed | Benjamin Steger; Bryan Rubin | [Trustpilot](https://www.trustpilot.com/review/virtu.academy): 3.7/5 |
+| [welegato](https://welegato.com/en/) | Music teachers and accompanists in Europe and Korea | Subscription · ≈$105.71/year | Undisclosed |  | [App Store](https://apps.apple.com/de/app/welegato-musiklehrer-finden/id6832262905): 5/5 |
 
 ## 3. AI-Native
 
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [EduSeek AI](https://eduseek.ai/) | Undisclosed | Undisclosed | Igor Aksinin; Sreejumon Purayil | No verified rating |
-
-## 4. Notes and limitations
-
-The current SQL has 50 retained offers, 14 selected principal criteria, 700 candidate–criterion records and 50 product syntheses. 14 criteria have at least one recorded positive result; 13 criteria currently meet the three-generalist display threshold. Counts reflect the retained comparison; below-threshold criteria remain in SQL. This prioritized panel is bounded and non-exhaustive. SQL retains 9 pending qualifications and 170 panel exclusions; exclusion from this panel does not establish that an offer is outside the market.
-
-Ratings retain named store geography and historical dates where applicable. Different Business/seller and student/teacher scopes are labelled; header aggregates are preferred to duplicate device-filter views, and no ratings are averaged. Student lesson prices, teacher fees, commitments, renewal rules, credit expiry, geographic restrictions and refund conditions are retained in the product-specific SQL syntheses. A dash in the monthly-tier column denotes a documented non-subscription or one-time route; an unknown monthly amount remains undisclosed.
-
-Annual turnover divided by 12 is average monthly revenue, not MRR. Gross tutoring delivery revenue and platform intermediation revenue are different bases and must not be averaged. Unknown currency codes, periods and first payable quantities are not reconstructed from symbols or marketing examples.
-
-Sensor Tower observations retain platform, geography, period and currency limits in SQL. Unnormalized store-revenue bounds are not USD MRR and are not summed. Performed checks and recorded access or identity limits remain in SQL. Native-platform availability remains unresolved for 25 retained offers after recorded checks; this does not establish app absence. Unknown prices, economic periods and restricted sources remain explicit.
+| [EduSeek AI](https://eduseek.ai/) | Subscription · $25/month | Undisclosed | Igor Aksinin; Sreejumon Purayil |  |
