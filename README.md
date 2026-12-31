@@ -30,7 +30,7 @@ Public register of business audit reports selected for publication.
 
 ### Communication, Documents, and Productivity
 
-- [Chatbot Competitor Research Audit](audit/communication-documents-productivite/audit-agentic-chatbot-competitors.md)
+- [Business Chatbot Builders and Customer Service Research Audit](audit/communication-documents-productivite/audit-agentic-chatbot-competitors.md)
 - [Agentic Email Competitor Audit](audit/communication-documents-productivite/audit-agentic-email-competitors.md)
 - [Business Phone Lines Research Audit](audit/communication-documents-productivite/audit-business-phone-competitors.md)
 - [Document Request and Collection Competitor Research](audit/communication-documents-productivite/audit-document-collection-competitors.md)
