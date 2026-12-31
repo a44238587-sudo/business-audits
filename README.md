@@ -37,7 +37,7 @@ Public register of business audit reports selected for publication.
 - [Compact Note-Recording Devices and Apps Research Audit](audit/communication-documents-productivite/audit-note-recording-devices-and-apps-competitors.md)
 - [Online Form Builder Competitor Research](audit/communication-documents-productivite/audit-online-form-builder-competitors.md)
 - [Mobile Document Scanner Apps Research Audit](audit/communication-documents-productivite/audit-pdf-competitors.md) (revised 31 December 2026)
-- [Mobile Physical Scanner Control App Research Audit](audit/communication-documents-productivite/audit-scanner-control-app-competitors.md)
+- [Mobile Physical Scanner Control Research Audit](audit/communication-documents-productivite/audit-scanner-control-app-competitors.md) (revised 31 December 2026)
 - [Second-Number Telephony Research Audit](audit/communication-documents-productivite/audit-second-number-competitors.md)
 - [Smartphone Virtual Keyboard Apps Research Audit](audit/communication-documents-productivite/audit-smartphone-virtual-keyboard-app-competitors.md)
 - [Spam Call Blocking Apps Research Audit](audit/communication-documents-productivite/audit-spam-call-blocking-app-competitors.md)
