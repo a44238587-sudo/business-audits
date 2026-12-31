@@ -1,159 +1,93 @@
-# Chatbot Competitor Research Audit
+# Business chatbot builders and customer service Research Audit
 
+Last modified: 31 December 2026.
 
-Last modified: 3 November 2026.
-
-The broadened scope covers business chatbots, including AI answers, deterministic flows, conversational forms and action-taking agents; action-taking is optional. This comparison retains 45 products: 18 generalists and 27 niches. The canonical candidate inventory contains 358 candidates; exclusions and unresolved leads remain in the evidence.
-
-The feasible required research for the retained offers is complete, with access and tool limitations recorded; unresolved discovery leads are not presented as fully researched competitors.
-
-Revenue uses admissible figures with a known economic period inside the 24-month window, preserving product/company scope. Actual MRR takes precedence over verified ARR ÷ 12. Annual company estimates are explicitly labeled monthly revenue proxies, not verified MRR. Rows are ordered by the displayed monthly figure, then annual-only company figures, then undisclosed revenue; these different metrics are not economically interchangeable. Different periods are not averaged. Pricing may require annual payment, extra seats or usage charges; the entry price does not include every matrix feature.
-
-Rules: Commercial audits · Research template · Detailed SQL evidence.
-
-> [!TIP]
-> **PROMISING IDEA · Market Assessment**
->
-> - **Barrier:** The market is competitive; a focused product must deliver reliable actions, a simple setup and an affordable price.
-> - **Example:** An elegant, inexpensive chatbot connected to MCP tools could serve a specific customer-service niche, potentially with a Shopify integration. This is the proposed direction, not an implemented or validated integration.
-> - **Market access:** The user's assessment is strongly positive: substantial money is still being made in this category, and well-executed chatbots remain an excellent way to deliver customer service. Token consumption creates an ongoing operating cost and a clear basis for charging; the user considers customers' willingness and capacity to pay evident.
-> - **Verdict:** A very promising opportunity, as explicitly classified by the user. Pursue a focused, elegant and affordable MCP-connected chatbot, with Shopify as a possible entry point. This conclusion records the user's commercial judgment; the competitor comparison and its evidence remain below.
+Comparison of business chatbot builders and automated customer-service platforms. 50 retained competitors from 358 candidates; 307 excluded and one duplicate. Annual revenue is expressed as a monthly equivalent, not reported recurring revenue.
 
 ## 1. Generalists
 
-Focused chatbot-building and operating platforms spanning business knowledge, customer conversations and automation.
-
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Public sources<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| [Sierra](https://sierra.ai/) | On request | $16,666,667 MRR equivalent (company) | [Bret Taylor](https://x.com/btaylor); [Clay Bavor](https://x.com/claybavor) | G2: 4.5/5 | [^sierra] |
-| [Chatbase](https://www.chatbase.co/) | $40/month | $863,632 MRR | [Yasser Elsaid](https://x.com/yasser_elsaid_) | Capterra: 4.3/5<br>G2: 4.8/5<br>Trustpilot: 3.9/5 | [^chatbase] |
-| [Voiceflow](https://www.voiceflow.com/) | Unverified | $825,000/month estimated revenue proxy | [Braden Ream](https://x.com/ReamBraden); Andrew Lawrence; Tyler Han; [Michael Hood](https://x.com/Mike_Hoody) | G2: 4.5/5<br>Trustpilot: 4.1/5 | [^voiceflow] |
-| [CustomGPT.ai](https://customgpt.ai/) | $89/month | $216,667/month estimated revenue proxy | Alden Do Rosario | Capterra: 3.3/5<br>G2: 4.0/5<br>Trustpilot: 4.3/5 | [^customgpt-ai] |
-| [DocsBot](https://docsbot.ai/) | $40.83/month | Over $83,333 MRR equivalent | [Aaron Edwards](https://x.com/uglyrobot) | G2: 4.3/5 | [^docsbot] |
-| [FastBots](https://fastbots.ai/) | $33/month | About $65,000 MRR | Jason West | G2: 4.5/5 | [^fastbots] |
-| [Typebot](https://typebot.com/) | $39/month | $38,441 MRR | Baptiste Arnaud | G2: 4.6/5 | [^typebot] |
-| [Chatling](https://chatling.ai/) | $20.83/month | $27,500/month estimated revenue proxy | Ali Mahdi | G2: 4.7/5<br>Trustpilot: 4.3/5 | [^chatling] |
-| [Yellow.ai](https://yellow.ai/) | On request | MRR undisclosed; $34,800,000 annual company revenue | Raghu Ravinutala; Jaya Kishore Reddy; Rashid Khan | G2: 4.4/5<br>Trustpilot: 2.9/5 | [^yellow-ai] |
-| [Botmaker](https://botmaker.com/en/) | $149/month | Undisclosed | [Alejandro Zuzenberg](https://twitter.com/alezuzen/with_replies); Hernán Liendo; Alexandre Hohagen; Julio Zaguini | G2: 4.5/5<br>Trustpilot: 2.9/5 | [^botmaker] |
-| [Botpress](https://botpress.com/) | $150/month | Undisclosed | Sylvain Perron; Justin Watson | Capterra: 4.5/5<br>G2: 4.5/5 | [^botpress] |
-| [ChatBot](https://www.chatbot.com/) | $19/month | Undisclosed | Mariusz Cieply; Jakub Sitarz; Maciej Jarzebowski; Szymon Klimczak | Unverified | [^chatbot] |
-| [ChatBotKit](https://chatbotkit.com/) | $25/month | Undisclosed | Petko D. Petkov | Unverified | [^chatbotkit] |
-| [ChatLab](https://www.chatlab.com/) | $18/month | Undisclosed | Marcin Rabiej | Trustpilot: 4.6/5 | [^chatlab] |
-| [Quickchat AI](https://quickchat.ai/) | $7.50/month | Undisclosed | Dominik Posmyk; Piotr Grudzień | Unverified | [^quickchat-ai] |
-| [Rasa](https://rasa.com/) | On request | Undisclosed | Alan Nichol; Alex Weidauer | G2: 4.0/5 | [^rasa] |
-| [Thinkstack](https://www.thinkstack.ai/) | $13.33/month | Undisclosed | Rajesh Bhattacharjee; Basudev Saha | G2: 5.0/5 | [^thinkstack] |
-| [Tiledesk](https://tiledesk.com/) | $138.64/month | Undisclosed | Andrea Sponziello; Michele Pomposo | Capterra: 4.6/5<br>G2: 4.8/5<br>Trustpilot: 4.3/5 | [^tiledesk] |
+| Products | Price | Revenue | Founders / X | Customer ratings |
+| :---: | :---: | :---: | :---: | :---: |
+| [Sierra](https://sierra.ai/product) | Quote | ≈$33.33m MRR | Bret Taylor; Clay Bavor |  |
+| [Yellow.ai](https://yellow.ai/) | Usage · $0.99/resolution | ≈$1.93m MRR | Jaya Kishore Reddy; Raghu Ravinutala; Rashid Khan | [Trustpilot](https://www.trustpilot.com/review/yellow.ai): 2.9/5 |
+| [Chatbase](https://www.chatbase.com/pricing) | Subscription · $384/year | ≈$833,333 MRR | [Yasser Elsaid](https://x.com/yasser_elsaid_) | [Trustpilot](https://www.trustpilot.com/review/chatbase.co): 4.1/5 |
+| [Voiceflow](https://www.voiceflow.com/) | Quote | ≈$825,000 MRR | Andrew Lawrence; Braden Ream; Michael Hood; Tyler Han | [Trustpilot](https://www.trustpilot.com/review/www.voiceflow.com): 4.1/5 |
+| [CustomGPT.ai](https://customgpt.ai/) | Subscription · $1068/year | ≈$216,667 MRR | Alden Do Rosario | [Trustpilot](https://www.trustpilot.com/review/customgpt.ai): 4.3/5 |
+| [DocsBot](https://docsbot.ai/) | Subscription · $490/year | ≈$83,333 MRR | [Aaron Edwards](https://x.com/uglyrobot) |  |
+| [FastBots](https://fastbots.ai/) | Subscription · $396/year | $65,000 MRR | Jason West |  |
+| [UChat](https://uchat.au/) | Subscription · $15/month | ≈$64,167 MRR | Matthew Miao; Peter Liu | [G2](https://www.g2.com/products/uchat/reviews): 4.8/5 |
+| [Tiledesk](https://tiledesk.com/) | Subscription · ≈$1591.42/year | ≈$40,006 MRR | Andrea Sponziello; Michele Pomposo | [Trustpilot](https://www.trustpilot.com/review/tiledesk.com): 4.3/5 |
+| [Typebot](https://typebot.com/) | Subscription · $39/month | $38,441 MRR | Baptiste Arnaud | [Trustpilot](https://www.trustpilot.com/review/www.typebot.io): 2.8/5 |
+| [Chatling](https://chatling.ai/) | Subscription · $250/year | ≈$27,500 MRR | Ali Mahdi | [Trustpilot](https://www.trustpilot.com/review/chatling.ai): 4.3/5 |
+| [AGO](https://www.useago.com/platform/) | Usage · ≈$534.75/month | Undisclosed | Damien Mourot; Maxime Thoonsen |  |
+| [Botmaker](https://botmaker.com/en/) | Subscription · $149/month | Undisclosed | [Alejandro Zuzenberg](https://twitter.com/alezuzen/with_replies); Alexandre Hohagen; Hernán Liendo; Julio Zaguini | [Trustpilot](https://www.trustpilot.com/review/botmaker.com): 3.3/5 |
+| [Botpress](https://botpress.com/en) | Subscription · $1800/year | Undisclosed | Justin Watson; Sylvain Perron |  |
+| [ChatBot](https://www.chatbot.com/) | Subscription · $228/year | Undisclosed | Jakub Sitarz; Maciej Jarzebowski; Mariusz Cieply; Szymon Klimczak |  |
+| [ChatBotKit](https://chatbotkit.com/) | Subscription · $25/month | Undisclosed | Petko D. Petkov |  |
+| [Cognigy](https://www.cognigy.com/product) | Subscription · $43080/year | Undisclosed | Benjamin Mayr; Philipp Heltewig; Sascha Poggemann | [G2](https://www.g2.com/products/nice-cognigy/reviews): 4.6/5<br>[Trustpilot](https://www.trustpilot.com/review/cognigy.com): 3.2/5 |
+| [Quickchat AI](https://quickchat.ai/) | Subscription · $90/year | Undisclosed | Dominik Posmyk; Piotr Grudzień |  |
+| [Rasa](https://rasa.com/about) | Quote | Undisclosed | Alan Nichol; Alex Weidauer |  |
+| [SnatchBot](https://snatchbot.me/) | Subscription · $470/year | Undisclosed | Avi Ben Ezra; Henri Ben Ezra | [G2](https://www.g2.com/products/snatchbot/reviews): 4.6/5 |
+| [YourGPT](https://yourgpt.ai/) | Subscription · $468/year | Undisclosed | Rohit Joshi; Sahil Kumar | [G2](https://www.g2.com/products/yourgpt-chatbot/reviews): 4.7/5<br>[Trustpilot](https://www.trustpilot.com/review/yourgpt.ai): 3.7/5 |
 
 ### 1.1. Features
 
-The full inventory contains 69 features. All 3,105 retained product-feature pairs were reviewed against the available evidence. Source-linked research covers 69 distinct features and 3,105/3,105 retained product-feature pairs; 69 features have verified support for at least one retained product. The visible matrix contains all 54 features supported by at least three retained generalists. 15 other supported features remain below this generalist threshold or are supported only by niches.
+A feature not confirmed after research is considered absent for this comparison.
 
-✅ requires a present feature linked to a usable source and a performed, correctly attributed research action. ❌ means support is not credited: it can be unconfirmed or supported only by preserved historical proof with incomplete action linkage; it is not proof of absence. Plan, channel, deployment and implementation restrictions remain in SQL. Claims were not independently runtime-tested.
-
-| Product<br> | Business knowledge<br> | Custom tool actions<br> | Multistep workflows<br> | Human handoff<br> | Conversation analytics<br> | Team permissions<br> | Website chat widget<br> | Social messaging<br> | Voice / telephone agent<br> | Agent or management API<br> | Native business integrations<br> | Knowledge file ingestion<br> | Knowledge website ingestion<br> | Automatic source refresh<br> | Remote MCP tools<br> | Cross-session customer memory<br> | Persistent customer contacts<br> | Conversation context / state<br> | Audit logs<br> | SSO / SAML<br> | Agent evaluation / simulation<br> | Tool execution traces<br> | Code execution<br> | Booking actions<br> | Refund / subscription actions<br> | Event-triggered automation<br> | Scheduled agent runs / reports<br> | Knowledge self-learning<br> | Speech input<br> | Branding customization<br> | Data residency / private hosting<br> | Conversation history export<br> | Conversation summaries<br> | Lead capture / CRM updates<br> | Multi-model selection<br> | Helpdesk ticket creation<br> | Budget / credit caps<br> | Customer identification<br> | Source / audience filtering<br> | Data encryption<br> | No model training on customer data<br> | Agent / management MCP server<br> | PII redaction<br> | Request rate limiting<br> | Image understanding in chat<br> | Multilingual responses<br> | Operator Copilot<br> | Agent versioning<br> | Audio / video knowledge ingestion<br> | Answer source citations<br> | Human inbox operations<br> | Customer satisfaction surveys<br> | Knowledge gap detection<br> | Regression test suites<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Sierra | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Chatbase | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ |
-| Voiceflow | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| CustomGPT.ai | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| DocsBot | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| FastBots | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ |
-| Typebot | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Chatling | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| Yellow.ai | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Botmaker | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| Botpress | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| ChatBot | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
-| ChatBotKit | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| ChatLab | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| Quickchat AI | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| Rasa | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Thinkstack | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
-| Tiledesk | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Products | Agent evaluation / simulation | Agent or management API | Branding customization | Business knowledge | Conversation analytics | Cross-session customer memory | Custom tool actions | Helpdesk ticket creation | Human handoff | Lead capture / CRM updates | Multilingual responses | Multistep workflows | Native business integrations | Operator Copilot | Remote MCP tools | Social messaging | SSO / SAML | Team permissions | Voice / telephone agent | Website chat widget |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Sierra | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| Yellow.ai | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Chatbase | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Voiceflow | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| CustomGPT.ai | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| DocsBot | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| FastBots | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| UChat | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Tiledesk | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Typebot | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Chatling | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ |
+| AGO | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Botmaker | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Botpress | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| ChatBot | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| ChatBotKit | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Cognigy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Quickchat AI | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Rasa | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SnatchBot | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| YourGPT | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## 2. Niches
 
-Focused offers for customer support, ecommerce, social messaging, lead generation and conversational forms. The same source, period and pricing qualifications apply.
-
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> | Public sources<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Decagon](https://decagon.ai/) | Enterprise customer experience | Unverified | $8,333,333/month annualized estimate | Jesse Zhang; Ashwin Sreenivas | G2: 4.8/5 | [^decagon] |
-| [PolyAI](https://poly.ai/) | Enterprise customer service | Unverified | $2,916,667/month estimated revenue proxy | [Nikola Mrkšić](https://x.com/nikola_mrksic); Shawn Wen; Eddy Su | Capterra: 5.0/5<br>G2: 5.0/5 | [^polyai] |
-| [Respond.io](https://respond.io/) | Messaging and sales | $79/month | $2,916,667 MRR equivalent (company) | Gerardo Salandra; Hassan Ahmed; Iaroslav Kudritskiy | G2: 4.8/5 | [^respond-io] |
-| [Siena AI](https://www.siena.cx/) | Commerce customer experience | $750/month | $491,667/month estimated revenue proxy | Andrei Negrau; Lisa Popovici | G2: 4.8/5 | [^siena-ai] |
-| [Fini](https://www.usefini.com/) | Customer support | — | $191,667/month estimated revenue proxy | Deepak Singla; Hakim Khalafi | G2: 4.8/5 | [^fini] |
-| [eesel AI](https://www.eesel.ai/) | Helpdesk automation | $249.17/month | $73,333/month estimated revenue proxy | Amogh Sarda; Julien Zmiro | G2: 4.6/5<br>Trustpilot: 3.2/5 | [^eesel-ai] |
-| [My AskAI](https://myaskai.com/) | Helpdesk support | ~$133/month | About $40,000 MRR | Alex Rainey; Mike Heap | G2: 4.5/5 | [^my-askai] |
-| [SiteGPT](https://sitegpt.ai/) | Website support | $39/month | Over $20,000 MRR | Bhanu Teja Pachipulusu; Sai Dheeraj Pachipulusu | G2: 4.9/5 | [^sitegpt] |
-| [LivePerson](https://www.liveperson.com/) | Enterprise customer conversations | On request | MRR undisclosed; $243,742,000 annual company revenue | [Robert LoCascio](https://twitter.com/RobLoCascio/with_replies) | G2: 4.3/5<br>Trustpilot: 1.3/5 | [^liveperson] |
-| [Ada](https://www.ada.cx/) | Customer service | Unverified | Undisclosed | Mike Murchison; David Hariri | G2: 4.6/5 | [^ada] |
-| [Botsify](https://botsify.com/) | Agency chatbot builder | $124.17/month | Undisclosed | Shaikh Muhammad Usama Noman | Trustpilot: 3.7/5 | [^botsify] |
-| [Chatfuel](https://chatfuel.com/) | Social messaging | $18/month | Undisclosed | Dmitry Dumik; Artem Ptashnick | Capterra: 4.3/5<br>G2: 4.4/5<br>Trustpilot: 3.2/5 | [^chatfuel] |
-| [Chatwoot](https://www.chatwoot.com/) | Customer support | $19/month | Undisclosed | Pranav Raj; Sojan Jose; Nithin Thomas | G2: 4.5/5 | [^chatwoot] |
-| [Collect.chat](https://collect.chat/) | Conversational forms and lead generation | $14/month | Undisclosed | Shyjal Raazi; Aslam Abbas | Trustpilot: 3.7/5 | [^collect-chat] |
-| [Crisp](https://crisp.chat/en/) | Customer support | $45/month | Undisclosed | Baptiste Jamin; Valerian Saliou | G2: 4.5/5<br>Trustpilot: 2.0/5 | [^crisp] |
-| [Fin](https://fin.ai/) | Customer experience | $29/month | Undisclosed | Eoghan McCabe; Des Traynor; Ciaran Lee; David Barrett | Capterra: 4.6/5<br>G2: 4.5/5<br>Trustpilot: 2.9/5 | [^fin] |
-| [Forethought](https://forethought.ai/) | Customer support | On request | Undisclosed | Deon Nicholas; [Sami Ghoche](https://x.com/samighoche/with_replies) | G2: 4.3/5<br>Trustpilot: 2.5/5 | [^forethought] |
-| [Gorgias](https://www.gorgias.com/) | Ecommerce support | $10/month | Undisclosed | Romain Lapeyre; Alex Plugaru | G2: 4.6/5<br>Trustpilot: 2.1/5 | [^gorgias] |
-| [Humara](https://www.humara.com/) | Telecom conversational sales | Unverified | Undisclosed | Tom Cox | Unverified | [^humara] |
-| [Kommunicate](https://www.kommunicate.io/) | Customer support | $34/month | Undisclosed | Devashish Mamgain; Adarsh Kumar | Trustpilot: 3.8/5 | [^kommunicate] |
-| [Landbot](https://landbot.io/) | Conversational lead generation | $35.78/month | Undisclosed | Jiaqi Pan; Cris Villar; Fernando Guirao; Fran Conejos | G2: 4.7/5<br>Trustpilot: 2.1/5 | [^landbot] |
-| [Lyro](https://www.getlyro.ai/) | Customer support | $32.50/month | Undisclosed | Tytus Gołas; Marcin Wiktor | Capterra: 4.7/5<br>G2: 4.6/5<br>Trustpilot: 3.7/5 | [^lyro] |
-| [Manychat](https://manychat.com/) | Social messaging | $14/month | Undisclosed | Mike Yan; Antony Gorin | Trustpilot: 2.1/5 | [^manychat] |
-| [Replicant](https://www.replicant.com/) | Enterprise customer service | On request | Undisclosed | [Gadi Shamia](https://x.com/gadishamia); Benjamin Gleitzman | G2: 4.7/5 | [^replicant] |
-| [SiteSpeakAI](https://sitespeak.ai/) | Website support and lead generation | $24.17/month | Undisclosed | Herman Schutte | Unverified | [^sitespeakai] |
-| [Userdesk](https://userdesk.io/) | Website support and lead generation | $15.83/month | Undisclosed | Luca Restagno | Unverified | [^userdesk] |
-| [Wonderchat](https://wonderchat.io/) | Website support and conversion | $124/month | Undisclosed | Vera Sun; Luke Tan | G2: 4.9/5 | [^wonderchat] |
-
-## 4. Notes and limitations
-
-The evidence preserves the full 69-feature inventory, original source metrics and dates, exact queries, native/fallback outcomes and unresolved obligations.
-
-All 17 retained prior offers received a current pricing and full-feature review. The strict obligation view records 284 performed, 176 blocked and 39 unmatched contexts; every unmatched context reuses an actual recorded action across stages or subject/product scope, rather than an omitted search. The 135 exact pricing/review/revenue queries and all verified-founder X queries were performed. Internal review-directory searches failed; separately readable profiles and dated ratings do not turn these failures into successful searches. The Worker fallback was unavailable. Detailed blockers, historical proof and query context remain in SQL.
-
-Material limits: the matrix is evidence-qualified rather than a tier-entitlement checklist. Fin, ChatBot and Lyro retain their parent/product distinctions; broader-platform review scores are identified in each note. Yellow.ai and LivePerson annual company revenue is not MRR, and Decagon’s annualized estimate is not ARR. Unknown prices stay “Unverified”; genuine quote-only terms use “On request”; usage-only offers with no fixed monthly fee use “—”. Directory access failures, zero-review placeholders and homonyms never create a customer score.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+| Products | Niche | Price | Revenue | Founders / X | Customer ratings |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| [LivePerson](https://www.liveperson.com/) | Enterprise customer conversations | Quote | ≈$17.3m MRR | [Robert LoCascio](https://twitter.com/RobLoCascio/with_replies) | [Trustpilot](https://www.trustpilot.com/review/www.liveperson.com): 1.3/5 |
+| [Fin](https://fin.ai/) | Customer experience | Subscription · $49/month | ≈$8.33m MRR | Ciaran Lee; David Barrett; Des Traynor; Eoghan McCabe | [Trustpilot](https://www.trustpilot.com/review/fin.ai): 3.2/5 |
+| [Respond.io](https://respond.io/ai-agents) | Messaging and sales | Subscription · $1908/year | ≈$2.92m MRR | Gerardo Salandra; Hassan Ahmed; Iaroslav Kudritskiy |  |
+| [Siena AI](https://www.siena.cx/) | Commerce customer experience | Quote | ≈$491,667 MRR | Andrei Negrau; Lisa Popovici |  |
+| [Robylon](https://www.robylon.ai/platform/overview) | Customer support | Subscription · $25/month | ≈$166,667 MRR | Dinesh Goel; Mayank Shekhar | [G2](https://www.g2.com/products/robylon-ai-robylon-ai/reviews): 5/5<br>[Trustpilot](https://www.trustpilot.com/review/robylon.ai): 3.7/5 |
+| [eesel AI](https://www.eesel.ai/) | Helpdesk automation | Subscription · $2990/year | ≈$73,333 MRR | Amogh Sarda; Julien Zmiro | [Trustpilot](https://www.trustpilot.com/review/eesel.ai): 3.2/5 |
+| [Quidget](https://response.supportyourapp.com/) | Customer support | Usage · $0.5/AI resolution | ≈$73,333 MRR |  | [Trustpilot](https://www.trustpilot.com/review/quidget.ai): 4/5 |
+| [My AskAI](https://myaskai.com/) | Helpdesk support | Subscription · $199/month | $40,000 MRR | Alex Rainey; Mike Heap |  |
+| [SiteGPT](https://sitegpt.ai/) | Website support | Subscription · $468/year | $20,000 MRR | Bhanu Teja Pachipulusu; Sai Dheeraj Pachipulusu |  |
+| [Ada](https://www.ada.cx/platform/) | Customer service | Quote | Undisclosed | David Hariri; Mike Murchison | [Trustpilot](https://www.trustpilot.com/review/ada.support): 1.7/5 |
+| [Botsify](https://botsify.com/) | Agency chatbot builder | Subscription · $1490/year | Undisclosed | Shaikh Muhammad Usama Noman | [Trustpilot](https://www.trustpilot.com/review/botsify.com): 3.7/5 |
+| [Chatfuel](https://chatfuel.com/en/pricing) | Social messaging | Subscription · $216/year | Undisclosed | Artem Ptashnick; Dmitry Dumik | [Trustpilot](https://www.trustpilot.com/review/chatfuel.com): 2.3/5 |
+| [Chatwoot](https://www.chatwoot.com/pricing) | Customer support | Subscription · $19/month | Undisclosed | Nithin Thomas; Pranav Raj; Sojan Jose |  |
+| [Collect.chat](https://collect.chat/) | Conversational forms and lead generation | Subscription · $168/year | Undisclosed | Aslam Abbas; Shyjal Raazi |  |
+| [CommBox](https://www.commbox.io/pricing/) | Omnichannel customer engagement | Usage · $0.7/conversation | Undisclosed | Eli Israelov; Yaniv Hakim | [G2](https://www.g2.com/products/commbox/reviews): 4.7/5<br>[Trustpilot](https://www.trustpilot.com/review/www.commbox.io): 3.7/5 |
+| [Crisp](https://crisp.chat/en/) | Customer support | Subscription · $45/month | Undisclosed | Baptiste Jamin; Valerian Saliou | [Trustpilot](https://www.trustpilot.com/review/crisp.chat): 1.9/5 |
+| [Decagon](https://decagon.ai/) | Enterprise customer experience | Quote | Undisclosed | Ashwin Sreenivas; Jesse Zhang |  |
+| [Fini](https://www.usefini.com/) | Customer support | Usage · $0.89/resolution | Undisclosed | Deepak Singla; Hakim Khalafi | [Trustpilot](https://www.trustpilot.com/review/usefini.com): 3.7/5 |
+| [Forethought](https://forethought.ai/) | Customer support | Quote | Undisclosed | Deon Nicholas; [Sami Ghoche](https://x.com/samighoche/with_replies) | [Trustpilot](https://www.trustpilot.com/review/forethought.ai): 2.5/5 |
+| [Gorgias](https://www.gorgias.com/) | Ecommerce support | Subscription · $40/month | Undisclosed | Alex Plugaru; Romain Lapeyre | [Trustpilot](https://www.trustpilot.com/review/www.gorgias.com): 2.1/5 |
+| [Kommunicate](https://www.kommunicate.io/) | Customer support | Subscription · $408/year | Undisclosed | Adarsh Kumar; Devashish Mamgain | [Trustpilot](https://www.trustpilot.com/review/kommunicate.io): 3.8/5 |
+| [Landbot](https://landbot.io/) | Conversational lead generation | Subscription · $432/year | Undisclosed | Cris Villar; Fernando Guirao; Fran Conejos; Jiaqi Pan | [Trustpilot](https://www.trustpilot.com/review/landbot.io): 2.1/5 |
+| [Lyro](https://www.tidio.com/ai-agent/) | Customer support | Subscription · $390/year | Undisclosed | Marcin Wiktor; Tytus Gołas | [Trustpilot](https://www.trustpilot.com/review/www.tidio.com): 3.5/5 |
+| [Manychat](https://manychat.com/) | Social messaging | Subscription · $168/year | Undisclosed | Antony Gorin; Mike Yan | [Trustpilot](https://www.trustpilot.com/review/manychat.com): 2/5 |
+| [SiteSpeakAI](https://sitespeak.ai/) | Website support and lead generation | Subscription · $290/year | Undisclosed | Herman Schutte |  |
+| [tawk.to](https://www.tawk.to/) | Website customer support | Subscription · $290/year | Undisclosed | Robert D'Assisi; Shankar Karuppiah | [G2](https://www.g2.com/products/tawk-to/reviews): 4.5/5<br>[Trustpilot](https://www.trustpilot.com/review/tawk.to): 2/5 |
+| [Wati](https://www.wati.io/) | Social messaging and commerce | Subscription · $588/year | Undisclosed | Bianca Ho; Ken Yeung | [G2](https://www.g2.com/products/wati/reviews): 4.6/5<br>[Trustpilot](https://www.trustpilot.com/review/wati.io): 2.8/5 |
+| [Wonderchat](https://wonderchat.io/) | Website support and conversion | Subscription · $390/year | Undisclosed | Luke Tan; Vera Sun |  |
+| [Zendesk](https://www.zendesk.com/service/ai/ai-agents/) | Customer support | Subscription · $660/year | Undisclosed | Alexander Aghassipour; Mikkel Svane; Morten Primdahl | [G2](https://www.g2.com/products/zendesk-ai/reviews): 5/5<br>[Trustpilot](https://www.trustpilot.com/review/www.zendesk.com): 1.7/5 |
