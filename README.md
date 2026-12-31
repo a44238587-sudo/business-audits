@@ -33,7 +33,7 @@ Public register of business audit reports selected for publication.
 - [Business Chatbot Builders and Customer Service Research Audit](audit/communication-documents-productivite/audit-agentic-chatbot-competitors.md)
 - [Agentic Email Competitor Audit](audit/communication-documents-productivite/audit-agentic-email-competitors.md)
 - [Business Phone Lines Research Audit](audit/communication-documents-productivite/audit-business-phone-competitors.md)
-- [Document Request and Collection Competitor Research](audit/communication-documents-productivite/audit-document-collection-competitors.md)
+- [Document Request and Collection Research Audit](audit/communication-documents-productivite/audit-document-collection-competitors.md) (revised 31 December 2026)
 - [Compact Note-Recording Devices and Apps Research Audit](audit/communication-documents-productivite/audit-note-recording-devices-and-apps-competitors.md)
 - [Online Form Builder Competitor Research](audit/communication-documents-productivite/audit-online-form-builder-competitors.md)
 - [Mobile Document Scanner Research Audit](audit/communication-documents-productivite/audit-pdf-competitors.md)
