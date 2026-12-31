@@ -11,7 +11,7 @@ Public register of business audit reports selected for publication.
 ### Learning, Speech, and Voice
 
 - [Calculator and Math-Solver Apps Research Audit](audit/apprentissage-parole-voix/audit-calculator-math-solver-app-competitors.md) (revised 23 December 2026)
-- [Recorded Course Distribution Marketplaces Research Audit](audit/apprentissage-parole-voix/audit-course-marketplace-competitors.md)
+- [Recorded Course Distribution Marketplaces Research Audit](audit/apprentissage-parole-voix/audit-course-marketplace-competitors.md) (revised 29 December 2026)
 - [English Accent and Pronunciation Improvement Apps Research Audit](audit/apprentissage-parole-voix/audit-english-accent-improvement-app-competitors.md) (revised 23 December 2026)
 - [Homework-Help Apps Including Brainly Research Audit](audit/apprentissage-parole-voix/audit-homework-help-app-competitors.md) (revised 29 December 2026)
 - [Foreign Language Learning Apps Research Audit](audit/apprentissage-parole-voix/audit-language-learning-app-competitors.md) (revised 23 December 2026)
