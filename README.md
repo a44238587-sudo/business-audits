@@ -62,7 +62,7 @@ Public register of business audit reports selected for publication.
 - [Written Appointment Setting Automation Research Audit](audit/marketing-prospection-services-b2b/audit-appointment-setting-automation-competitors.md) — revised 31 December 2026 (50 products)
 - [Barcode Competitor Research](audit/marketing-prospection-services-b2b/audit-barcode-competitors.md)
 - [Chrome AI Agent Extension Research Audit](audit/marketing-prospection-services-b2b/audit-chrome-ai-agent-extension-competitors.md)
-- [Chrome Prospecting Extension Research Audit](audit/marketing-prospection-services-b2b/audit-chrome-prospecting-extension-competitors.md)
+- [Chrome Prospecting Extension Research Audit](audit/marketing-prospection-services-b2b/audit-chrome-prospecting-extension-competitors.md) — revised 31 December 2026, 50 offers, 17 criteria.
 - [Customer Review Collection Research Audit](audit/marketing-prospection-services-b2b/audit-customer-review-collection-competitors.md)
 - [Social Publishing Market Research Audit](audit/marketing-prospection-services-b2b/audit-social-publishing-market.md)
 
