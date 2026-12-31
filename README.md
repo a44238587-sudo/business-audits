@@ -76,7 +76,7 @@ Public register of business audit reports selected for publication.
 - [Meal-Photo Calorie and Macronutrient Estimation Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-calorie-tracking-competitors.md) (revised 31 December 2026)
 - [Food Ingredient Scanner Apps — Superseded Scope](audit/sante-sommeil-alimentation-habitudes/audit-food-ingredient-scanner-app-competitors.md)
 - [Recipe Saving and Organization Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-recipe-saving-app-competitors.md) (revised 31 December 2026)
-- [Screen Time Apps Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-screen-time-app-competitors.md)
+- [Screen Time Apps Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-screen-time-app-competitors.md) (revised 31 December 2026)
 - [Sleep Tracking and Measurement Apps Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-sleep-app-competitors.md)
 
 ### Mobile Utilities and Safety
