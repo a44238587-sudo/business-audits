@@ -57,7 +57,7 @@ Public register of business audit reports selected for publication.
 
 ### Marketing, Prospecting, and B2B Services
 
-- [AI Copyright Protection Agency Research Audit](audit/marketing-prospection-services-b2b/audit-ai-copyright-protection-agency-competitors.md)
+- [AI Copyright Protection Agency Research Audit](audit/marketing-prospection-services-b2b/audit-ai-copyright-protection-agency-competitors.md) (revised 31 December 2026)
 - [AI-Native SEO SaaS Research Audit](audit/marketing-prospection-services-b2b/audit-ai-native-seo-competitors.md)
 - [Appointment Setting Automation Research Audit](audit/marketing-prospection-services-b2b/audit-appointment-setting-automation-competitors.md)
 - [Barcode Competitor Research](audit/marketing-prospection-services-b2b/audit-barcode-competitors.md)
