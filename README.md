@@ -73,7 +73,7 @@ Public register of business audit reports selected for publication.
 ### Health, Sleep, Nutrition, and Habits
 
 - [Sleep Audio Apps and Software Competitor Audit](audit/sante-sommeil-alimentation-habitudes/audit-bedtime-story-app-competitors.md)
-- [Meal-Photo Calorie and Macronutrient Estimation Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-calorie-tracking-competitors.md)
+- [Meal-Photo Calorie and Macronutrient Estimation Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-calorie-tracking-competitors.md) (revised 31 December 2026)
 - [Food Ingredient Scanner Apps — Superseded Scope](audit/sante-sommeil-alimentation-habitudes/audit-food-ingredient-scanner-app-competitors.md)
 - [Recipe Saving and Organization Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-recipe-saving-app-competitors.md)
 - [Screen Time Apps Research Audit](audit/sante-sommeil-alimentation-habitudes/audit-screen-time-app-competitors.md)
