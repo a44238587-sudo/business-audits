@@ -1,131 +1,116 @@
 # Meal-Photo Calorie and Macronutrient Estimation Research Audit
 
+Last modified: 31 December 2026.
 
-Last modified: 3 November 2026.
-
-> [!NOTE]
-> **Market Assessment**
->
-> - **Scope:** phone apps that photograph a meal and estimate its calories/macronutrients, including Cal AI. Barcode-only ingredient scoring is outside this request.
-> - **Barrier:** photo logging is already offered by specialist newcomers and established nutrition trackers. Portion correction, transparent pricing and sustained use matter more than simply adding a camera button.
-> - **Evidence:** [MyFitnessPal's March 2026 announcement](https://rss.globenewswire.com/news-release/2026/03/02/3247439/0/en/myfitnesspal-acquires-cal-ai-expanding-on-its-position-as-the-leading-player-in-digital-nutrition-tracking.html) reports over $40 million of Cal AI trailing-12-month sales. That is neither MRR nor the acquisition price.
-> - **Verdict:** documented commercial activity and crowded distribution; no conclusion that photo estimates are clinically accurate, and no classification of this idea as a tarpit or a promising opportunity.
+Comparison of mobile applications that estimate calories and macronutrients from meal photos. 50 retained competitors from 194 candidates; 141 excluded and three duplicates. Revenue derived from annual sales is expressed as a monthly equivalent, not reported recurring revenue.
 
 ## 1. Generalists
 
-### Competitor Selection
-
-Action **147** consolidates the corrected former **21/50** request, obsolete ingredient action **99** and Cali reconciliation **135**. **44 products** are retained once: **35 generalists and 9 niches**, below the maximum of 50. The meal-photo workflow is AI-based throughout, so a separate AI-native group would repeat these products. Nutrition-focused operators and distinct store identities are assessed separately from their parent companies.
-
-The requested **Olive Food Scanner by Julio Pliego** was rechecked against its [official offer](https://olivefoodscanner.com/): packaged-product barcode and ingredient scoring does not establish meal-photo calorie estimation. It is excluded here. The separate Giga Studios Olive remains a different qualification lead. Cal AI, Cali and Formo are three distinct products.
-
-Prices below are the lowest observed period-labelled paid subscriptions, normalized monthly; a listed SKU is not a guaranteed offer to every new subscriber. `Unverified` means the minimum could not be established; `—` means no app subscription applies. Ratings are separate mobile-store observations, not pooled company reviews.
-
-| Product<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: |
-| [Journable](https://www.journable.com/) | $3.33/month | $80,000 MRR (Mar 2026) | Steve Hoyek<br>Georges El Khoury | App Store: 4.8/5<br>Google Play: 4.7/5 |
-| [Foodnoms](https://foodnoms.com) | $3.33/month | $50,000 historical MRR | Ryan Wesley (formerly Ryan Ashcraft) | App Store: 4.7/5 |
-| [Mahlzait](https://www.mahlzait.de/) | $2.79/month | $2,215 reported MRR | Ruslan Adilgereev | App Store (DE): 4.7/5 |
-| [Caldef AI](https://caldefapp.com/) | Unverified | $280 net MRR | Cedric Drilon Isubol | — |
-| [AI Calorie Calculator](https://calorie-calculator.app/) | — | Undisclosed | Amirul Azizi Anuar | App Store: 4.8/5<br>Google Play: 4.2/5 |
-| [asken (Japan)](https://www.asken.jp) | $2.32/month | Undisclosed | 天辰 次郎 | App Store (JP): 4.4/5 |
-| [Cal AI](https://www.calai.app/) | Unverified | Undisclosed | Zach Yadegari<br>Henry Langmack<br>Blake Anderson<br>Jake Castillo | App Store: 4.8/5<br>Google Play: 4.6/5 |
-| [Cali - AI Nutrition Tracker](https://caliaiapp.com/en) | $1.92/month | Undisclosed | Not verified | App Store: 4.6/5 |
-| [Calomeal / カロミル](https://www.calomeal.com/) | $1.52/month | Undisclosed | Shigeyuki Tanahashi<br>Kodai Aman | App Store (JP): 4.5/5<br>Google Play: 4/5 |
-| [Calorik](https://www.calorik.ai/) | $2.50/month | Undisclosed | Brad<br>Taylor | App Store: 4.9/5 |
-| [Caltrac](https://caltrac.ai/) | — | Undisclosed | Not verified | — |
-| [Cronometer](https://cronometer.com) | $5.00/month | Undisclosed | Aaron Davidson<br>Spencer D’Amelio<br>Brian Doherty | App Store: 4.8/5<br>Google Play: 4.5/5 |
-| [Dine4Fit / Kalorické Tabulky](https://www.dine4fit.com/?lang=en) | $2.92/month | Undisclosed | Tomáš Pětivoký | App Store: 4.7/5<br>Google Play: 4.3/5 |
-| [fatsecret](https://www.fatsecret.com) | $3.25/month | Undisclosed | Lenny Moses<br>Rodney Moses | App Store: 4.7/5<br>Google Play: 4.5/5 |
-| [Fddb](https://fddb.info) | $1.21/month | Undisclosed | Thomas Bohlmann | App Store: 4.6/5<br>Google Play: 4.5/5 |
-| [Fitatu](https://www.fitatu.com/en) | Unverified | Undisclosed | Wojciech Wrzaskała<br>Dominik Golenia | App Store: 4.8/5<br>Google Play: 4.5/5 |
-| [FitBee](https://fitbee.app/) | $5.00/month | Undisclosed | Not verified | App Store: 4.8/5 |
-| [Fitia](https://fitia.app/) | $4.50/month | Undisclosed | Piero Linares<br>Ulises Olave | App Store: 4.9/5<br>Google Play: 4.9/5 |
-| [Foodvisor](https://www.foodvisor.io/) | $14.99/month | Undisclosed | Charles Boes<br>Yann Giret<br>Gabriel Samain<br>Aurore Tran | App Store: 4.6/5<br>Google Play: 4.7/5 |
-| [Formo - Calorie Counter](https://priorityapps.dev/) | $1.50/month | Undisclosed | Ruslan Moroziuk<br>Illia Nakonechnyi | — |
-| [Hoot](https://www.hootfitness.com/) | $1.67/month | Undisclosed | Patrick McCarthy | App Store: 4.8/5 |
-| [Lifesum](https://lifesum.com) | $8.33/month | Undisclosed | Tove Westlund<br>Martin Wählby<br>Marcus Gners<br>Henrik Torstensson | App Store: 4.6/5<br>Google Play: 4.4/5 |
-| [Lose It!](https://www.loseit.com) | $6.67/month | Undisclosed | Charles Teague<br>[JJ Allaire](https://x.com/fly_upside_down)<br>Paul DiCristina | App Store: 4.8/5<br>Google Play: 4.6/5 |
-| [MyFitnessPal](https://www.myfitnesspal.com) | $4.17/month | Undisclosed | Mike Lee<br>Albert Lee | App Store: 4.7/5<br>Google Play: 4.4/5 |
-| [MyFoodData](https://www.myfooddata.com) | $2.50/month | Undisclosed | Paul House | App Store: 4.5/5<br>Google Play: 4.7/5 |
-| [MyNetDiary](https://www.mynetdiary.com) | $5.00/month | Undisclosed | Sergey Oreshko<br>Vasili Smaliak | App Store: 4.8/5<br>Google Play: 4.7/5 |
-| [NutriShot AI](https://www.nutrishotai.com/) | $2.50/month | Undisclosed | Quest | App Store: 4.8/5<br>Google Play: 4.6/5 |
-| [Nutrola](https://nutrola.app/) | Unverified | Undisclosed | Not verified | App Store: 4.5/5<br>Google Play: 4/5 |
-| [OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | — | Undisclosed | Simon Oppowa | App Store: 4.3/5<br>Google Play: 3.5/5 |
-| [PlateAI by MyNetDiary](https://www.plateai.com/) | $5.00/month | Undisclosed | Not verified | App Store: 4.7/5<br>Google Play: 3.7/5 |
-| [PlateLens](https://platelens.app/) | $2.92/month | Undisclosed | Not verified | App Store: 4.7/5 |
-| [SnapCalorie](https://www.snapcalorie.com/) | $12.42/month | Undisclosed | Wade Norris<br>Scott Baron | App Store: 4.7/5<br>Google Play: 4.6/5 |
-| [Trackbie](https://trackbie.com/) | Unverified | Undisclosed | Not verified | — |
-| [Welling AI Nutrition Assistant](https://www.welling.ai/) | $4.92/month | Undisclosed | Philip Man<br>Irwin Billing | App Store: 4.8/5<br>Google Play: 4.3/5 |
-| [YAZIO](https://www.yazio.com/en) | $1.99/month | Undisclosed | Sebastian Weber<br>[Florian Weißenstein](https://x.com/flobox) | App Store: 4.7/5<br>Google Play: 4.1/5 |
+| [Nutracheck](https://www.nutracheck.com/Blog/MostRecent/New-Feature-Photo-Tracker) | Subscription · $29.99/year | ≈$1.99m MRR | Paul Cookson; Rachel Hartley; Tim Vryenhoef | [App Store](https://apps.apple.com/us/app/calorie-counter-ai-tracker/id444924121): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?hl=en&id=com.nutratech.app.android): 4.3/5 |
+| [Fitatu](https://www.fitatu.com/en/help/what-is-the-%22ai-calorie-estimation-from-a-photo%22-feature) | Subscription · $47.9/year | ≈$402,889 MRR | Dominik Golenia; Wojciech Wrzaskała | [App Store](https://apps.apple.com/us/app/fitatu-ai-calorie-counter/id1011095795): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.fitatu.tracker): 4.6/5 |
+| [Journable](https://www.journable.com/) | Subscription · $39.99/year | ≈$80,000 MRR | Georges El Khoury; Steve Hoyek | [App Store](https://apps.apple.com/us/app/journable-ai-calorie-counter/id6477719720): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.journable.app&hl=en_US&gl=US): 4.7/5 |
+| [Mahlzait](https://www.mahlzait.de/) | Subscription · ≈$42.77/year | $3,947 MRR | Ruslan Adilgereev | [App Store](https://apps.apple.com/de/app/calorie-counter-ai-mahlzait/id6747400456): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.promptit.mytemple&hl=de&gl=DE): 4.7/5 |
+| [AI Calorie Calculator](https://calorie-calculator.app/) | Free | Undisclosed | Amirul Azizi Anuar | [Play Store](https://play.google.com/store/apps/details?id=com.azizi.calorie_calculator&hl=en_US&gl=US): 4.8/5 |
+| [Asken](https://www.asken.jp) | Subscription · ≈$27.17/year | Undisclosed | Hiroshi Nakajima (中島 洋); Jiro Amatatsu (天辰 次郎); Mikiko Michie (道江 美貴子) | [App Store](https://apps.apple.com/jp/app/id687287242): 4.4/5<br>[Play Store](https://play.google.com/store/apps/details?gl=JP&hl=ja&id=jp.co.greenhouse.asken): 4.3/5 |
+| [Cal AI](https://www.calai.app/) | Subscription · $19.99/year | Undisclosed | Blake Anderson; Henry Langmack; Jake Castillo; Zach Yadegari | [App Store](https://apps.apple.com/us/app/cal-ai-calorie-tracker/id6480417616): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.viraldevelopment.calai&hl=en_US&gl=US): 4.5/5 |
+| [Caldef AI](https://caldefapp.com/) | Subscription · ≈$18.72/year | Undisclosed | Cedric Drilon Isubol | [Play Store](https://play.google.com/store/apps/details?id=com.cedricdev.diettracker&hl=en&gl=PH): 4.9/5 |
+| [CalFix](https://www.calfix.app/) | Subscription · $29.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/calfix-ai-calorie-tracker/id6746759222): 4.6/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.mtlab.calfix&hl=en&gl=US): 4.7/5 |
+| [Cali - AI Nutrition Tracker](https://caliaiapp.com/en) | Subscription · $29.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/cali-ai-nutrition-tracker/id6757074222): 4.6/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.romov.CaliAI&hl=en_US&gl=US): 5/5 |
+| [Calomeal / カロミル](https://www.calomeal.com/) | Subscription · ≈$2.96/month | Undisclosed | Kodai Aman; Shigeyuki Tanahashi | [App Store](https://apps.apple.com/jp/app/%E3%82%AB%E3%83%AD%E3%83%9F%E3%83%AB-%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88-%E3%82%AB%E3%83%AD%E3%83%AA%E3%83%BC-pfc%E7%AE%A1%E7%90%86%E3%81%AE%E5%81%A5%E5%BA%B7%E3%82%A2%E3%83%97%E3%83%AA/id963055562): 4.5/5<br>[Play Store](https://play.google.com/store/apps/details?gl=jp&hl=ja&id=com.calomeal.android): 4.2/5 |
+| [Calorik](https://www.calorik.ai/) | Subscription · $29.99/year | Undisclosed | Brad; Taylor McGann | [App Store](https://apps.apple.com/us/app/calorik-ai-calorie-tracker/id6478976568): 4.9/5 |
+| [Calsia](https://www.calsia.com/) | Subscription · $34.99/year | Undisclosed | Tomáš Pětivoký | [App Store](https://apps.apple.com/us/app/calsia-calorie-counter/id477039928): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=cz.psc.android.kaloricketabulky&gl=US&hl=en): 4.1/5 |
+| [CalZen](https://calzen.ai/en/) | Subscription · $39.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/calzen-ai-food-calorie-counter/id6733236996): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=ai.calzen.caloriecounter&hl=en_US&gl=US): 4.7/5 |
+| [Carbon Diet Coach](https://help.joincarbon.com/en/articles/16182813-log-meals-faster-with-carbon-s-smart-logger) | Subscription · $99.99/year | Undisclosed | Keith Kraker; Layne Norton | [App Store](https://apps.apple.com/us/app/carbon-macro-coach-tracker/id1437820611): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.joincarbon.nutrition): 4.7/5 |
+| [Cronometer](https://cronometer.com/) | Subscription · $59.99/year | Undisclosed | Aaron Davidson; Brian Doherty; Spencer D’Amelio | [App Store](https://apps.apple.com/us/app/cronometer-calorie-counter/id1145935738): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.cronometer.android.gold&hl=en): 4.6/5 |
+| [fatsecret](https://www.fatsecret.com) | Subscription · $34.99/year | Undisclosed | Lenny Moses; Rodney Moses | [App Store](https://apps.apple.com/us/app/calorie-counter-by-fatsecret/id347184248): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.fatsecret.android&gl=US&hl=en): 4.5/5 |
+| [Fddb](https://fddb.info) | Subscription · ≈$21.38/year | Undisclosed | Thomas Bohlmann | [App Store](https://apps.apple.com/de/app/id1105332761): 4.6/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.fddb&gl=DE&hl=de): 4.5/5 |
+| [FitBee](https://fitbee.app/) | Subscription · $59.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/fitbee-calorie-macro-counter/id6443979108): 4.8/5 |
+| [Fitia](https://fitia.app/) | Subscription · $53.99/year | Undisclosed | Piero Linares; Ulises Olave | [App Store](https://apps.apple.com/us/app/fitia-calorie-counter-diet/id1448277011): 4.9/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.nutrition.technologies.Fitia&hl=en_US&gl=US): 4.8/5 |
+| [Foodnoms](https://foodnoms.com) | Subscription · $39.99/year | Undisclosed | Ryan Wesley (formerly Ryan Ashcraft) | [App Store](https://apps.apple.com/us/app/nutrition-tracker-foodnoms/id1479461686): 4.7/5 |
+| [Foodvisor](https://apps.apple.com/us/app/foodvisor-ai-calorie-counter/id1064020872) | Subscription · $23.99/year | Undisclosed | Aurore Tran; Charles Boes; Gabriel Samain; Yann Giret | [App Store](https://apps.apple.com/us/app/foodvisor-ai-calorie-counter/id1064020872): 4.6/5<br>[Play Store](https://play.google.com/store/apps/details?id=io.foodvisor.foodvisor&hl=en_US&gl=US): 4.7/5 |
+| [Formo - Calorie Counter](https://priorityapps.dev/) | Subscription · $17.99/year | Undisclosed | Illia Nakonechnyi; Ruslan Moroziuk | [App Store](https://apps.apple.com/us/app/formo-calorie-counter/id6757469661): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.priorityapps.formo&hl=en_US&gl=US): 4.7/5 |
+| [Fud AI](https://apps.apple.com/us/app/fud-ai-calorie-tracker/id6758935726) | Subscription · $69.99/year | Undisclosed | [Apoorv Darshan](https://x.com/apoorvdarshan) | [App Store](https://apps.apple.com/us/app/fud-ai-calorie-tracker/id6758935726): 4.9/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.apoorvdarshan.calorietracker&hl=en&gl=US): 4.9/5 |
+| [Hoot](https://www.hootfitness.com/) | Subscription · $39.99/year | Undisclosed | Patrick McCarthy | [App Store](https://apps.apple.com/us/app/hoot-ai-calorie-tracker/id6747111753): 4.8/5 |
+| [Lifesum](https://lifesum.com) | Subscription · $99.99/year | Undisclosed | Henrik Torstensson; Marcus Gners; Martin Wählby; Tove Westlund | [App Store](https://apps.apple.com/us/app/lifesum-ai-calorie-counter/id286906691): 4.6/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.sillens.shapeupclub): 4.4/5 |
+| [Lose It!](https://apps.apple.com/us/app/lose-it-calorie-counter/id297368629) | Subscription · $79.99/year | Undisclosed | Charles Teague; [JJ Allaire](https://x.com/fly_upside_down); Paul DiCristina | [App Store](https://apps.apple.com/us/app/lose-it-calorie-counter/id297368629): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.fitnow.loseit): 4.6/5 |
+| [MyFitnessPal](https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718) | Subscription · $49.99/year | Undisclosed | Albert Lee; Mike Lee | [App Store](https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.myfitnesspal.android): 4.4/5 |
+| [MyFoodData](https://www.myfooddata.com) | Subscription · $29.99/year | Undisclosed | Paul House | [App Store](https://apps.apple.com/us/app/myfooddata-nutrition-app/id6741780771): 4.5/5<br>[Play Store](https://play.google.com/store/apps/details?hl=en-US&id=com.myfooddata.userpage.twa): 4.8/5 |
+| [MyNetDiary](https://www.mynetdiary.com) | Subscription · $59.99/year | Undisclosed | Sergey Oreshko; Vasili Smaliak | [App Store](https://apps.apple.com/us/app/calorie-counter-mynetdiary/id287529757): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.fourtechnologies.mynetdiary.ad): 4.7/5 |
+| [NutriShot AI](https://www.nutrishotai.com/) | Subscription · $29.99/year | Undisclosed | Quest Henkart | [App Store](https://apps.apple.com/us/app/nutrishot-ai-calorie-counter/id6746112511): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=app.forkcast.mobile&hl=en_US&gl=US): 4.4/5 |
+| [Nutrola](https://nutrola.app/) | Subscription · $39.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/nutrola-ai-calorie-counter/id6752298588): 4.5/5<br>[Play Store](https://play.google.com/store/apps/details?id=app.nutrola&hl=en_US&gl=US): 4/5 |
+| [OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | Free | Undisclosed | Simon Oppowa | [App Store](https://apps.apple.com/us/app/opennutritracker/id6451490901): 4.2/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.opennutritracker.ont.opennutritracker): 3.4/5 |
+| [PlateAI by MyNetDiary](https://www.plateai.com/) | Subscription · $59.99/year | Undisclosed | Sergey Oreshko; Vasili Smaliak | [App Store](https://apps.apple.com/us/app/mynetdiary-plateai-ai-coach/id6739812031): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.mynetdiary.plateai&hl=en_US&gl=US): 3.9/5 |
+| [PlateLens](https://platelens.app/) | Subscription · $34.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/platelens-ai-calorie-counter/id6758055385): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=app.platelens.app&hl=en_US&gl=US): 4.5/5 |
+| [SnapCalorie](https://www.snapcalorie.com/) | Subscription · $9.99/year | Undisclosed | Scott Baron; Wade Norris | [App Store](https://apps.apple.com/us/app/snapcalorie-ai-calorie-counter/id1574239307): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.snapcalorie.alpha002&hl=en_US&gl=US): 4.6/5 |
+| [Stupid Simple Macro Tracker](https://apps.apple.com/us/app/stupid-simple-macro-tracker/id1210995590) | Purchase · $99.99 | Undisclosed | Steve Weatherly | [App Store](https://apps.apple.com/us/app/stupid-simple-macro-tracker/id1210995590): 4.6/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.venninteractive.macros&hl=en_US&gl=US): 4.1/5 |
+| [Welling AI Nutrition Assistant](https://www.welling.ai/) | Subscription · $59/year | Undisclosed | Irwin Billing; Philip Man; Shayantan Debbarman | [App Store](https://apps.apple.com/us/app/welling-ai-nutrition-assistant/id6503678413): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.welling.Welling&hl=en_US&gl=US): 4.2/5 |
+| [YAZIO](https://www.yazio.com/en) | Subscription · $11.9/year | Undisclosed | [Florian Weißenstein](https://x.com/flobox); Sebastian Weber | [App Store](https://apps.apple.com/us/app/ai-calorie-tracker-by-yazio/id946099227): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.yazio.android): 4.5/5 |
 
 ### 1.1. Features
 
-✅ = documented support; ❌ = support not credited. SQL distinguishes verified absence from unconfirmed support. Features may require a paid plan or differ by platform; a photo workflow can still require manual portion confirmation. Only capabilities supported by at least three generalists appear below.
+A feature not confirmed after research is considered absent for this comparison.
 
-| Product<br> | Photo AI<br> | Photo portion estimation<br> | Editable photo estimates<br> | Macros<br> | Text AI<br> | Voice<br> | Barcode<br> | Manual entry<br> | Health sync<br> | Export / reports<br> | iOS<br> | Android<br> |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Journable | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ |
-| Foodnoms | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Mahlzait | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| Caldef AI | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ |
-| AI Calorie Calculator | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
-| asken (Japan) | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| Cal AI | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Cali - AI Nutrition Tracker | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Calomeal / カロミル | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| Calorik | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ |
-| Caltrac | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ |
-| Cronometer | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Dine4Fit / Kalorické Tabulky | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| fatsecret | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Fddb | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Fitatu | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| FitBee | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Fitia | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Foodvisor | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
-| Formo - Calorie Counter | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| Hoot | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| Lifesum | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Lose It! | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| MyFitnessPal | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| MyFoodData | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| MyNetDiary | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| NutriShot AI | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| Nutrola | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| OpenNutriTracker | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| PlateAI by MyNetDiary | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
-| PlateLens | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| SnapCalorie | ✅ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| Trackbie | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | ✅ |
-| Welling AI Nutrition Assistant | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| YAZIO | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| Products | Adaptive calorie targets | AI nutrition advice | Barcode | Coaching | Editable photo estimates | Export / reports | Food search | Health sync | Human nutrition support | Macros | Manual entry | Photo AI | Photo portion estimation | Text AI | Voice | Web diary |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Nutracheck | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| Fitatu | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Journable | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Mahlzait | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| AI Calorie Calculator | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Asken | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Cal AI | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Caldef AI | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
+| CalFix | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Cali - AI Nutrition Tracker | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Calomeal / カロミル | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Calorik | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Calsia | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| CalZen | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Carbon Diet Coach | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Cronometer | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| fatsecret | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Fddb | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| FitBee | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| Fitia | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Foodnoms | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Foodvisor | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Formo - Calorie Counter | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ |
+| Fud AI | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Hoot | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Lifesum | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Lose It! | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| MyFitnessPal | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
+| MyFoodData | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| MyNetDiary | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| NutriShot AI | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| Nutrola | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| OpenNutriTracker | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| PlateAI by MyNetDiary | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| PlateLens | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| SnapCalorie | ❌ | ❌ | ❌ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Stupid Simple Macro Tracker | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Welling AI Nutrition Assistant | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| YAZIO | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 
 ## 2. Niches
 
-| Product<br> | Niche<br> | First paid tier/month<br> | Revenue<br> | Founders / X<br> | Customer ratings<br> |
+| Products | Niche | Price | Revenue | Founders / X | Customer ratings |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| [BodyFast](https://www.bodyfast.app/en/) | Fasting and AI meal tracking | $2.92/month | Undisclosed | Patrick Hammer<br>Matthias Schmeißer | App Store: 4.7/5<br>Google Play: 4.6/5 |
-| [Carb Manager](https://www.carbmanager.com/) | Keto and low-carb | $2.50/month | Undisclosed | Mandy Davis | App Store: 4.8/5<br>Google Play: 4.8/5 |
-| [Fastic](https://fastic.com/en) | Fasting and low-friction nutrition | $9.33/month | Undisclosed | Sebastian Wettcke<br>Phillip Wayman<br>Benjamin Bak<br>Tobias Börner<br>Thomas Adam | App Store: 4.8/5<br>Google Play: 4.4/5 |
-| [Healthify / HealthifyMe](https://www.healthifyme.com/) | Indian foods and coaching | $2.08/month | Undisclosed | Tushar Vashisht<br>Mathew Cherian<br>Sachin Shenoy | App Store: 4.6/5<br>Google Play: 4.3/5 |
-| [MacroFactor Nutrition](https://macrofactor.com/macrofactor/) | Adaptive macro coaching | $6.00/month | Undisclosed | Greg Nuckols<br>Lyndsey Nuckols<br>Cory Davis<br>Rebecca Kekelishvili | App Store: 4.8/5<br>Google Play: 4.8/5 |
-| [MacrosFirst](https://www.macrosfirst.com/) | Macro-first coach clients | $6.67/month | Undisclosed | Jacob Bockelmann | App Store: 4.9/5<br>Google Play: 4.8/5 |
-| [My Keto Scanner](https://myketotracker.com/) | Keto and net-carb tracking | Unverified | Undisclosed | Not verified | App Store: 4.7/5<br>Google Play: 4.4/5 |
-| [My Macros+](https://www.getmymacros.com/) | Bodybuilding and IIFYM | $2.50/month | Undisclosed | Jason Loewy | Google Play: 4.6/5 |
-| [Zero: Fasting & Food Tracker](https://zerolongevity.com/) | Fasting and protein-focused food tracking | $7.50/month | Undisclosed | Mike Maser<br>[Kevin Rose](https://www.x.com/kevinrose) | App Store: 4.8/5<br>Google Play: 3.8/5 |
+| [BodyFast](https://www.bodyfast.app/en/) | Fasting and AI meal tracking | Subscription · $34.99/year | Undisclosed | Matthias Schmeißer; Patrick Hammer | [App Store](https://apps.apple.com/us/app/bodyfast-intermittent-fasting/id1189568780): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.bodyfast): 4.7/5 |
+| [Carb Manager](https://www.carbmanager.com/) | Keto and low-carb | Subscription · $29.99/year | Undisclosed | Mandy Davis | [App Store](https://apps.apple.com/us/app/carb-manager-macro-keto-app/id410089731): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.wombatapps.carbmanager): 4.8/5 |
+| [Healthify](https://www.healthifyme.com/) | Indian foods and coaching | Subscription · $24.99/year | Undisclosed | Mathew Cherian; Sachin Shenoy; Tushar Vashisht | [App Store](https://apps.apple.com/us/app/healthify-ai-calorie-tracker/id943712366): 4.6/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.healthifyme.basic): 4.2/5 |
+| [Keto Kit](https://www.ketokit.app/) | Keto nutrition | Subscription · $39.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/keto-kit-keto-diet-tracker/id1466180330): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.lazyketo.recipeapp&hl=en_US&gl=US): 4.5/5 |
+| [MacroFactor Nutrition](https://macrofactor.com/macrofactor/) | Adaptive macro coaching | Subscription · $71.99/year | Undisclosed | Cory Davis; Greg Nuckols; Lyndsey Nuckols; Rebecca Kekelishvili | [App Store](https://apps.apple.com/us/app/macrofactor-macro-tracker/id1553503471): 4.8/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.sbs.diet&hl=en_US&gl=US): 4.8/5 |
+| [MacrosFirst](https://www.macrosfirst.com/) | Macro-first coach clients | Subscription · $71.99/year | Undisclosed | Jacob Bockelmann | [App Store](https://apps.apple.com/us/app/macrosfirst-macro-tracker/id1253012487): 4.9/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.ha.prepsmart&hl=en_US&gl=US): 4.8/5 |
+| [My Macros+](https://www.getmymacros.com/) | Bodybuilding and IIFYM | Subscription · $19.99/year | Undisclosed | Jason Loewy | [App Store](https://apps.apple.com/us/app/my-macros-macro-tracker/id475249619): 4.7/5<br>[Play Store](https://play.google.com/store/apps/details?id=mymacros.com.mymacros&hl=en_US&gl=US): 4.5/5 |
+| [NutriCam](https://nutricam.app/) | Micronutrient tracking | Subscription · $34.99/year | Undisclosed |  | [App Store](https://apps.apple.com/us/app/nutricam-ai-nutrient-tracker/id6745231558): 4.7/5 |
+| [RP Diet Coach](https://apps.rpstrength.com/diet) | Sports nutrition | Subscription · $99.99/year | Undisclosed | Mike Israetel; Nick Shaw | [App Store](https://apps.apple.com/us/app/rp-diet-coach-planner/id1330041267): 4.4/5<br>[Play Store](https://play.google.com/store/apps/details?id=com.rp.rpdiet&hl=en_US&gl=US): 3.6/5 |
 
-## 4. Notes and limitations
+## 3. AI-Native
 
-The SQL reloads in an empty SQLite database with exactly **15 tables, 137 columns and 10 views**; no retired evidence table or legacy dump remains. Compatible historical facts/actions keep exact Git-record provenance and their original dates. The 13 October native reads are distinguished from those earlier observations.
-
-**Coverage:** 194 recorded candidate identities: 44 retained, 80 excluded, 3 aliases merged and **67 unresolved leads**. 22 distinct features researched across 44 retained products (**968 cells**; 22 additional historical cells for the pending Noom candidate are preserved); 21 features have verified support for at least one product; **12** selected features are displayed in the generalist matrix. 71 separate mobile-rating observations. This is a corrected-scope comparison with explicit coverage gaps, not a claim that every discovery lead has been fully qualified.
-
-### Material limitations
-
-- **Revenue:** Journable's approximately $80,000 MRR is a March 2026 founder statement; Foodnoms' $50,000 statement has no verified exact economic date. Mahlzait's $2,215 is a RevenueCat-connected dashboard snapshot dated 4 October; Caldef's $280 is founder-reported net MRR dated 17 September. None is presented as independently audited current revenue. GetLatka's 2024 company sales estimates for Cronometer, Fitia and SnapCalorie are preserved separately and not relabelled as product MRR.
-- **Sensor Tower:** inherited cloud quota and native exact-profile HTTP 429 blocks prevented this revision's subject, company and Worldwide profile checks. No retry or bypass was made. Unknown-provider captures are not substitutes: Cali's separate $30K and $46K monthly estimates lack month/geography/basis; Formo's $200K Sensor Tower-labelled capture and $100K unknown-provider capture cannot be averaged or read as growth.
-- **Prices:** annual commitments, regional currencies and unknown SKU eligibility remain in SQL. Fddb's €13 annual offer is promotional. Fastic's $9.33 equivalent requires a three-month commitment. Calomeal's $1.52 is a vital-sign add-on, while nutrition Premium is about $3.03. Historical EUR/JPY conversion uses the 7 October ECB reference, not a current exchange rate. SnapCalorie's historical optional paid plan requires current-plan reconciliation; its current site advertises free core logging. Cal AI, Caldef, Fitatu, My Keto Scanner, Nutrola and Trackbie still lack a verified minimum subscription.
-- **Workflow and platforms:** MyFitnessPal requires the user to choose foods/servings after recognition. OpenNutriTracker's experimental optional AI recognises foods but discards model-generated weights; users set portions and nutrition comes from its food database. Noom remains pending: generic current AI-logging copy does not establish the specific meal-photo workflow, and its dedicated photo-help read returned HTTP 403. Earlier claims are preserved without upgrading them to verified current support. Caltrac advertises Android; its exact current Play package remains unresolved. Do not infer full feature parity across iOS and Android.
-- **Identity and geography:** Cali is Corefit Ltd.'s app, distinct from Cal AI; its terms restrict service to Israel despite international store listings. Publisher names are not treated as founders. Formo's named founders are those of the matching company in a registry republisher, not independently verified sole app creators. First names alone remain first names; unverified personal X accounts are not linked.
-- **Ratings and remaining qualification:** only App Store and Google Play scores are used. Locale, acquisition date, abbreviated counts and header/phone differences are retained separately. NutriShot's Play score is an older May 2026 cached snapshot. Missing aggregates are not zero ratings. New discovery leads and several operator-main-business questions remain unresolved; a mixed app portfolio alone is not grounds for exclusion. Twelve native pages were unusable; authenticated Worker credentials were unavailable, so no Worker attempt was fabricated.
+| Products | Price | Revenue | Founders / X | Customer ratings |
+| :---: | :---: | :---: | :---: | :---: |
+| [Calo AI (caloai.fit)](https://caloai.fit/) | Subscription · $49/year | Undisclosed |  |  |
+| [Foodakl](https://foodakl.com/) | Subscription · $39.99/year | Undisclosed |  | [App Store](https://apps.apple.com/ae/app/foodakl-food-log-with-friends/id6806566830): 5/5 |
