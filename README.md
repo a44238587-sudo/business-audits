@@ -108,6 +108,8 @@ Public register of business audit reports selected for publication.
 
 - [Large Language Model API Credit Programmes Research Audit](audit/opportunites/audit-llm-api-credits.md) (validated 1 January 2027, 17 providers)
 
+- [Image Generation API Credit Programmes Research Audit](audit/opportunites/audit-image-generation-api-credits.md) (validated 1 January 2027, 21 providers)
+
 ## Publishing
 
 Publish only the final reports selected for public release. Keep the register up to date as reports are added or withdrawn. Review each report's links before publication. Working notes, raw evidence, and SQL files belong with the private source materials.
