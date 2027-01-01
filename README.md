@@ -102,6 +102,10 @@ Public register of business audit reports selected for publication.
 - [Post-booking Travel Refund and Savings Recovery Research Audit](audit/voyage-mobilite-assurances/audit-travel-refund-savings-recovery-competitors.md)
 - [Airline Directory: Reservation Holds Before Payment](audit/voyage-mobilite-assurances/onward-ticket-airline-directory.md)
 
+### API Credits
+
+- [Speech-to-text API Credit Programmes Research Audit](audit/opportunites/audit-stt-api-credits.md) (validated 1 January 2027, 14 providers)
+
 ## Publishing
 
 Publish only the final reports selected for public release. Keep the register up to date as reports are added or withdrawn. Review each report's links before publication. Working notes, raw evidence, and SQL files belong with the private source materials.
